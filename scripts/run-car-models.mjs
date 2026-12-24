@@ -24,7 +24,7 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 
 const rootDir = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const UA = "PerchanceCarModelsBot/1.0 (headless generator; contact: generator owner)";
+const UA = "PerchanceCarModelsBot/1.0 (https://github.com/kylekczmrk-git/perchance-batch-runner; contact: kylekczmrk-git via GitHub)";
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 
@@ -120,14 +120,14 @@ function simScore(a, b) { // a,b: {makeKey, arch, L, W, H, year}
 
 // ---------- existing output (resume) ----------
 const outPath = path.join(rootDir, "data/car-models.json");
-let store = { v: 1, generated: null, cars: {} };
+let store = { v: 2, generated: null, cars: {} };
 try {
   const prev = JSON.parse(await fsp.readFile(outPath, "utf8"));
-  if (prev && prev.cars) store = prev;
+  if (prev && prev.cars && prev.v === 2) store = prev; // v1 output lacked imagery/analysis - regenerate
 } catch (_) {}
 const forceAll = process.env.FORCE === "all";
 if (forceAll) store.cars = {};
-const doneRefs = new Set(Object.keys(store.cars).filter(r => store.cars[r] && store.cars[r].v === 1));
+const doneRefs = new Set(Object.keys(store.cars).filter(r => store.cars[r] && store.cars[r].v === 2));
 
 // ---------- roster ----------
 const roster = Object.keys(PHYS).map(ref => {
@@ -144,29 +144,80 @@ const total = roster.length;
 console.log(`Roster: ${total} cars, ${doneRefs.size} already generated`);
 
 // ---------- reference imagery lookup (per unique model core) ----------
+const httpStats = {};
+function bumpStat(k) { httpStats[k] = (httpStats[k] || 0) + 1; }
+let lastApiAt = 0;
 async function fetchJson(url) {
-  const r = await fetch(url, { headers: { "User-Agent": UA, "Accept": "application/json" } });
-  if (!r.ok) throw new Error("HTTP " + r.status);
-  return r.json();
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const waitMs = Math.max(0, 350 - (Date.now() - lastApiAt));
+    if (waitMs > 0) await sleep(waitMs);
+    try {
+      const r = await fetch(url, { headers: { "User-Agent": UA, "Accept": "application/json" } });
+      lastApiAt = Date.now();
+      bumpStat("api_" + r.status);
+      if (r.ok) return r.json();
+      if (r.status === 429 || r.status === 502 || r.status === 503 || r.status === 504) {
+        const ra = parseInt(r.headers.get("retry-after") || "", 10);
+        const backoff = Number.isFinite(ra) ? Math.min(ra * 1000, 30000) : Math.min(1000 * Math.pow(2, attempt + 1), 30000);
+        await sleep(backoff + Math.floor(Math.random() * 400));
+        continue;
+      }
+      throw new Error("HTTP " + r.status);
+    } catch (e) {
+      lastApiAt = Date.now();
+      bumpStat("api_err");
+      if (attempt === 4) throw e;
+      await sleep(Math.min(1000 * Math.pow(2, attempt + 1), 20000) + Math.floor(Math.random() * 400));
+    }
+  }
+  throw new Error("fetchJson exhausted");
+}
+function searchCore(core) {
+  const drop = { "type": 1, "nismo": 1, "v-spec": 1, "vspec": 1, "ii": 1, "iii": 1, "spec": 1, "limited": 1, "edition": 1, "trd": 1, "gr": 1, "rs": 1, "st": 1, "si": 1 };
+  const toks = String(core || "").split(/\s+/).filter(Boolean);
+  const kept = toks.filter(t => {
+    const lt = t.toLowerCase();
+    if (drop[lt]) return false;
+    if (/^[A-Za-z]{1,2}\d{2,3}$/.test(t)) return false;
+    if (/^[A-Za-z]+'s$/i.test(t)) return false;
+    return true;
+  });
+  return kept.length >= 2 ? kept.join(" ") : String(core || "");
 }
 async function wikiImageForCore(core) {
-  const u = "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=" + encodeURIComponent(core)
-    + "&gsrlimit=5&prop=pageimages&pithumbsize=800&format=json";
-  const j = await fetchJson(u);
-  const pages = j && j.query && j.query.pages ? Object.values(j.query.pages) : [];
-  const coreToks = core.toLowerCase().split(/\s+/);
-  let best = null, bestScore = -1;
-  for (const p of pages) {
-    if (!p.thumbnail || !p.thumbnail.source) continue;
-    const titleToks = String(p.title).toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
-    const score = coreToks.filter(t => titleToks.includes(t)).length / Math.max(1, coreToks.length);
-    if (score > bestScore) { bestScore = score; best = { page: "https://en.wikipedia.org/wiki/" + encodeURIComponent(String(p.title).replace(/ /g, "_")), url: p.thumbnail.source, title: p.title }; }
+  const sc = searchCore(core);
+  const titleCands = [...new Set([sc, sc + " (car)", core])];
+  try {
+    const u = "https://en.wikipedia.org/w/api.php?action=query&prop=pageimages&pithumbsize=800&titles=" + encodeURIComponent(titleCands.join("|")) + "&format=json";
+    const j = await fetchJson(u);
+    const pages = j && j.query && j.query.pages ? Object.values(j.query.pages) : [];
+    for (const p of pages) {
+      if (p.thumbnail && p.thumbnail.source) return { page: "https://en.wikipedia.org/wiki/" + encodeURIComponent(String(p.title).replace(/ /g, "_")), url: p.thumbnail.source, title: p.title };
+    }
+  } catch (_) {}
+  for (const q of [...new Set([sc, core])]) {
+    try {
+      const u = "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=" + encodeURIComponent(q)
+        + "&gsrlimit=8&prop=pageimages&pithumbsize=800&format=json";
+      const j = await fetchJson(u);
+      const pages = j && j.query && j.query.pages ? Object.values(j.query.pages) : [];
+      const coreToks = sc.toLowerCase().split(/\s+/);
+      const makeTok = coreToks[0] || "";
+      let best = null, bestScore = -1;
+      for (const p of pages) {
+        if (!p.thumbnail || !p.thumbnail.source) continue;
+        const titleToks = String(p.title).toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+        const score = coreToks.filter(t => titleToks.includes(t)).length / Math.max(1, coreToks.length);
+        if (score > bestScore) { bestScore = score; best = { page: "https://en.wikipedia.org/wiki/" + encodeURIComponent(String(p.title).replace(/ /g, "_")), url: p.thumbnail.source, title: p.title, _make: titleToks.includes(makeTok) }; }
+      }
+      if (best && (bestScore >= 0.4 || (bestScore >= 0.3 && best._make))) { delete best._make; return best; }
+    } catch (_) {}
   }
-  return bestScore >= 0.4 ? best : null;
+  return null;
 }
 async function commonsImageForCore(core) {
   const u = "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrlimit=6&gsrsearch="
-    + encodeURIComponent(core + " car") + "&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=800&format=json";
+    + encodeURIComponent(searchCore(core) + " car filetype:bitmap") + "&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=800&format=json";
   const j = await fetchJson(u);
   const pages = j && j.query && j.query.pages ? Object.values(j.query.pages) : [];
   for (const p of pages) {
@@ -207,10 +258,28 @@ async function licenceForFiles(fileTitles) {
 const browser = await chromium.launch({ args: ["--no-sandbox"] });
 const page = await browser.newPage();
 await page.setContent("<!doctype html><title>car-models</title><body></body>");
+async function fetchImageDataUrl(url) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const r = await fetch(url, { headers: { "User-Agent": UA, "Accept": "image/*" } });
+      bumpStat("img_" + r.status);
+      if (r.ok) {
+        const buf = Buffer.from(await r.arrayBuffer());
+        const mime = (r.headers.get("content-type") || (url.includes(".png") ? "image/png" : "image/jpeg")).split(";")[0];
+        return "data:" + mime + ";base64," + buf.toString("base64");
+      }
+      if (r.status === 429 || r.status >= 500) { await sleep(1500 * (attempt + 1)); continue; }
+      return null;
+    } catch (e) { bumpStat("img_err"); await sleep(1200 * (attempt + 1)); }
+  }
+  return null;
+}
 async function analyseImage(url) {
+  const dataUrl = await fetchImageDataUrl(url);
+  if (!dataUrl) return { conf: 0, error: "fetch" };
   try {
     return await page.evaluate(async (u) => {
-      const img = new Image(); img.crossOrigin = "anonymous";
+      const img = new Image();
       await new Promise((res, rej) => { img.onload = res; img.onerror = rej; img.src = u; });
       const W = 160, H = Math.max(1, Math.round(160 * img.naturalHeight / img.naturalWidth));
       const cv = document.createElement("canvas"); cv.width = W; cv.height = H;
@@ -257,14 +326,14 @@ async function analyseImage(url) {
       if (cabinSpan) conf += 0.4;
       if (bw / bh >= 1.2 && bw / bh <= 3.4) conf += 0.2;
       return { conf: Math.round(conf * 100) / 100, aspect: Math.round((bw / bh) * 100) / 100, colour, cabinSpan };
-    }, url);
-  } catch (_) { return { conf: 0 }; }
+    }, dataUrl);
+  } catch (_) { bumpStat("analyse_err"); return { conf: 0, error: "decode" }; }
 }
 page.setDefaultTimeout(60000);
 
-function gitCommit(msg) {
+function gitCommit(msg, files) {
   try {
-    execSync(`git add data/car-models.json && git commit -m "${msg} [skip ci]" && git push`, { cwd: rootDir, stdio: "inherit" });
+    execSync("git add " + (files || "data/car-models.json") + " && git commit -m \"" + msg + " [skip ci]\" && git push", { cwd: rootDir, stdio: "inherit" });
     return true;
   } catch (e) { console.log("commit skipped: " + String(e.message || e).slice(0, 160)); return false; }
 }
@@ -280,28 +349,41 @@ async function writeSummary(done, t0time, fbCounts) {
   const rows = ["## Car model generation progress", "",
     `**${done} / ${total} cars (${pct}%)**  |  elapsed ${fmt(elapsed)}  |  estimated remaining: ${fmt(eta)}`, "",
     "```", `[${bar}] ${pct}%`, "```", "",
-    `Fallbacks so far: image ${fbCounts.image || 0} · model-variant ${fbCounts["model-variant"] || 0} · similar-variant ${fbCounts["similar-variant"] || 0} · generic ${fbCounts.generic || 0}`].join("\n");
+    `Fallbacks so far: image ${fbCounts.image || 0} · model-variant ${fbCounts["model-variant"] || 0} · similar-variant ${fbCounts["similar-variant"] || 0} · generic ${fbCounts.generic || 0}`, "HTTP stats: " + JSON.stringify(httpStats)].join("\n");
   try { await fsp.writeFile(summaryPath, rows); } catch (_) {}
   console.log(`PROGRESS ${done}/${total} (${pct}%) elapsed ${fmt(elapsed)} eta ${fmt(eta)}`);
 }
 
-// ---------- per-core imagery (cache by groupKey) ----------
+// ---------- per-core imagery (cache by groupKey), batches of 10 ----------
 const pending = roster.filter(c => !doneRefs.has(c.ref));
 const cores = new Map();
 for (const c of pending) { if (!cores.has(c.groupKey)) cores.set(c.groupKey, { core: c.core, groupKey: c.groupKey, ref: null, feat: null }); }
-console.log(`Pending cars: ${pending.length}; unique model cores needing imagery: ${cores.size}`);
-let coreIdx = 0;
-for (const entry of cores.values()) {
-  coreIdx++;
-  let img = null;
-  try { img = await wikiImageForCore(entry.core); } catch (_) {}
-  if (!img) { try { img = await commonsImageForCore(entry.core); } catch (_) {} }
-  if (img && img.url) {
-    const clean = String(img.url).split("?")[0];
-    entry.ref = { page: img.page, url: clean, title: img.title || null, licence: img.licence || null };
+const imgPath = path.join(rootDir, "data/car-images.json");
+let imgStore = { v: 1, generated: null, cores: {} };
+try { const prevImg = JSON.parse(await fsp.readFile(imgPath, "utf8")); if (prevImg && prevImg.cores) imgStore = prevImg; } catch (_) {}
+let resumedHits = 0;
+for (const e of cores.values()) { const saved = imgStore.cores[e.groupKey]; if (saved) { e.ref = saved.ref || null; e.attempted = true; if (e.ref) resumedHits++; } }
+const todoCores = [...cores.values()].filter(e => !e.attempted);
+console.log("Pending cars: " + pending.length + "; unique model cores: " + cores.size + "; imagery todo: " + todoCores.length + " (resumed " + (cores.size - todoCores.length) + ")");
+const CORE_BATCH = 10;
+let coreHits = resumedHits;
+for (let start = 0; start < todoCores.length; start += CORE_BATCH) {
+  const batch = todoCores.slice(start, start + CORE_BATCH);
+  for (const entry of batch) {
+    let img = null;
+    try { img = await wikiImageForCore(entry.core); } catch (_) {}
+    if (!img) { try { img = await commonsImageForCore(entry.core); } catch (_) {} }
+    if (img && img.url) { entry.ref = { page: img.page, url: String(img.url).split("?")[0], title: img.title || null, licence: img.licence || null }; coreHits++; }
+    imgStore.cores[entry.groupKey] = { core: entry.core, ref: entry.ref || null };
+    await sleep(150);
   }
-  if (coreIdx % 25 === 0) console.log(`imagery ${coreIdx}/${cores.size}`);
-  await sleep(120);
+  imgStore.generated = new Date().toISOString();
+  await fsp.mkdir(path.join(rootDir, "data"), { recursive: true });
+  await fsp.writeFile(imgPath, JSON.stringify(imgStore));
+  const doneCoresB = (cores.size - todoCores.length) + start + batch.length;
+  const pctB = Math.round(doneCoresB * 100 / Math.max(1, cores.size));
+  console.log("IMAGERY BATCH " + (Math.floor(start / CORE_BATCH) + 1) + ": cores " + doneCoresB + "/" + cores.size + " (" + pctB + "%), hits " + coreHits + " HTTP " + JSON.stringify(httpStats));
+  gitCommit("Car imagery batch " + (Math.floor(start / CORE_BATCH) + 1) + " (" + doneCoresB + "/" + cores.size + " cores, " + coreHits + " hits)", "data/car-images.json");
 }
 // licences for wiki-sourced images (batch)
 const needLic = [];
@@ -325,6 +407,9 @@ for (const e of cores.values()) e.feat = e.ref ? (featByUrl.get(e.ref.url) || nu
 // ---------- donor pool for similar-variant fallback ----------
 const archOf = (c) => classifyArchetype(c.name, c.dims, cores.get(c.groupKey) && cores.get(c.groupKey).feat);
 const donors = pending.filter(c => { const e = cores.get(c.groupKey); return e && e.feat && e.feat.conf >= 0.5; })
+  .map(c => ({ ref: c.ref, makeKey: c.makeKey, arch: archOf(c), L: c.dims.L, W: c.dims.W, H: c.dims.H, year: c.year, cabinSpan: cores.get(c.groupKey).feat.cabinSpan, colour: cores.get(c.groupKey).feat.colour }));
+
+const donors2 = pending.filter(c => { const e = cores.get(c.groupKey); return e && e.feat && e.feat.conf >= 0.3 && e.feat.cabinSpan; })
   .map(c => ({ ref: c.ref, makeKey: c.makeKey, arch: archOf(c), L: c.dims.L, W: c.dims.W, H: c.dims.H, year: c.year, cabinSpan: cores.get(c.groupKey).feat.cabinSpan, colour: cores.get(c.groupKey).feat.colour }));
 
 // ---------- build params per car ----------
@@ -352,22 +437,20 @@ for (const c of pending) {
     const centre = Math.abs(centreImg - centreDef) <= Math.abs((1 - centreImg) - centreDef) ? centreImg : 1 - centreImg;
     cabin = [Math.max(0.05, centre - len / 2), Math.min(0.97, centre + len / 2)];
   };
-  if (feat && feat.conf >= 0.5 && feat.cabinSpan) { applySpan(feat.cabinSpan); fallback = "image"; conf = feat.conf; colourHint = feat.colour; }
+  if (feat && feat.conf >= 0.35 && feat.cabinSpan) { applySpan(feat.cabinSpan); fallback = "image"; conf = feat.conf; colourHint = feat.colour; }
   else {
-    // sibling variant (same group) with confident analysis?
-    const sib = pending.find(o => o.groupKey === c.groupKey && o.ref !== c.ref && cores.get(o.groupKey).feat && cores.get(o.groupKey).feat.conf >= 0.5);
-    if (sib) { applySpan(cores.get(sib.groupKey).feat.cabinSpan); fallback = "model-variant"; basedOn = sib.ref; conf = 0.45; colourHint = cores.get(sib.groupKey).feat.colour; }
-    else if (donors.length) {
+    const pool = donors.length ? donors : donors2;
+    if (pool.length) {
       const me = { makeKey: c.makeKey, arch, L: c.dims.L, W: c.dims.W, H: c.dims.H, year: c.year };
       let best = null, bestS = 1e9;
-      for (const d of donors) { const s = simScore(me, d); if (s < bestS) { bestS = s; best = d; } }
-      if (best && best.cabinSpan) { applySpan(best.cabinSpan); fallback = "similar-variant"; basedOn = best.ref; conf = 0.3; colourHint = best.colour; }
+      for (const d of pool) { const s = simScore(me, d); if (s < bestS) { bestS = s; best = d; } }
+      if (best && best.cabinSpan) { applySpan(best.cabinSpan); fallback = "similar-variant"; basedOn = best.ref; conf = donors.length ? 0.3 : 0.25; colourHint = best.colour; }
     }
   }
   if (!colourHint && feat && feat.colour && fallback !== "generic") colourHint = feat.colour;
   const wheelD = Math.round(tpl.wheelD * (0.96 + rnd() * 0.08) * 100) / 100;
   store.cars[c.ref] = {
-    v: 1, ref: c.ref, name: c.name, arch, fallback, basedOn, conf,
+    v: 2, ref: c.ref, name: c.name, arch, fallback, basedOn, conf,
     img: entry && entry.ref ? { page: entry.ref.page, url: entry.ref.url, licence: entry.ref.licence } : null,
     car: { L: c.dims.L, W: c.dims.W, H: c.dims.H, wheelbase: Math.round(c.dims.L * tpl.wbFrac * 100) / 100 },
     cabin: [Math.round(cabin[0] * 100) / 100, Math.round(cabin[1] * 100) / 100],
@@ -378,13 +461,13 @@ for (const c of pending) {
   };
   fbCounts[fallback] = (fbCounts[fallback] || 0) + 1;
   doneCount++;
-  if (doneCount % 150 === 0 || pending.indexOf(c) === pending.length - 1) {
+  if (doneCount % 10 === 0) { await writeSummary(doneCount, t0time, fbCounts); }
+  if (doneCount % 50 === 0 || pending.indexOf(c) === pending.length - 1) {
     chunkCount++;
-    await flush(`Car models chunk ${chunkCount} (${doneCount}/${total})`);
-    await writeSummary(doneCount, t0time, fbCounts);
+    await flush("Car models chunk " + chunkCount + " (" + doneCount + "/" + total + ")");
   }
 }
 await flush(null);
 await writeSummary(doneCount, t0time, fbCounts);
-console.log(`DONE ${doneCount}/${total} fallbacks=${JSON.stringify(fbCounts)}`);
+console.log("DONE " + doneCount + "/" + total + " fallbacks=" + JSON.stringify(fbCounts) + " http=" + JSON.stringify(httpStats));
 if (Object.keys(store.cars).length === 0) { console.error("No car models generated"); process.exit(1); }
