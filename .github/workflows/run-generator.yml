@@ -1,0 +1,70 @@
+name: Run a generator batch
+
+on:
+  workflow_dispatch:
+    inputs:
+      track_id:
+        description: "Track id (must match a folder under inputs/)"
+        required: true
+        type: string
+        default: "oulton-park"
+
+permissions:
+  contents: write
+
+jobs:
+  run-generator:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GENERATOR: trees
+      TRACK_ID: ${{ inputs.track_id }}
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Unpack package (first run only)
+        run: |
+          if [ -f perchance-batch-runner.zip ]; then
+            unzip -o perchance-batch-runner.zip
+            rm perchance-batch-runner.zip
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Import runner package [skip ci]"
+            git push
+          fi
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Cache Playwright browsers
+        id: pw-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-${{ hashFiles('package.json') }}
+
+      - name: Install dependencies
+        run: |
+          npm install --no-audit --no-fund
+          if [ "${{ steps.pw-cache.outputs.cache-hit }}" != "true" ]; then
+            npx playwright install --with-deps chromium
+          fi
+
+      - name: Run generator (headless Chromium via Playwright)
+        run: node scripts/run-generator.mjs
+
+      - name: Commit outputs back to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No output changes to commit."
+          else
+            git commit -m "Trees: ${TRACK_ID} [skip ci]"
+            git push
+          fi
