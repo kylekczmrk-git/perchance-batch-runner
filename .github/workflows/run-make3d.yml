@@ -1,0 +1,136 @@
+name: Run Make3D batch
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "make3d-package*.zip"
+      - "make3d-inputs/**"
+
+permissions:
+  contents: write
+
+jobs:
+  run-make3d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Unpack Make3D package (when a zip is present)
+        run: |
+          shopt -s nullglob
+          zips=(make3d-package*.zip)
+          if [ ${#zips[@]} -gt 0 ]; then
+            for z in "${zips[@]}"; do
+              echo "Unpacking $z"
+              unzip -o "$z" -x ".github/*"
+              rm "$z"
+            done
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Import Make3D package [skip ci]"
+            git push
+          fi
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Cache Playwright browsers
+        id: pw-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-${{ hashFiles('package.json') }}
+
+      - name: Install dependencies
+        run: |
+          npm install --no-audit --no-fund
+          if [ "${{ steps.pw-cache.outputs.cache-hit }}" != "true" ]; then
+            npx playwright install --with-deps chromium
+          fi
+
+      - name: Run Make3D for every track with a bundle in data/ or make3d-inputs/
+        run: |
+          fmt() { printf "%dm%02ds" $(($1 / 60)) $(($1 % 60)); }
+          tracks=$( {
+            for f in data/*-simulation.json; do [ -e "$f" ] && basename "$f" -simulation.json; done
+            for d in make3d-inputs/*/; do [ -d "$d" ] && basename "$d"; done
+          } | sort -u )
+          total=$(printf "%s\n" "$tracks" | grep -c .)
+          start=$(date +%s)
+          done_count=0
+          : > make3d-failures.txt
+          : > progress-lines.md
+          write_summary() {
+            local elapsed=$(($(date +%s) - start))
+            local pct=0 filled=0 bar="" eta="-"
+            if [ "$total" -gt 0 ]; then
+              pct=$((done_count * 100 / total))
+              filled=$((done_count * 20 / total))
+              for i in $(seq 1 20); do if [ "$i" -le "$filled" ]; then bar="${bar}#"; else bar="${bar}-"; fi; done
+              if [ "$done_count" -gt 0 ]; then
+                local avg=$((elapsed / done_count))
+                eta=$(fmt $((avg * (total - done_count))))
+              fi
+            fi
+            {
+              echo "## Make3D batch progress"
+              echo ""
+              echo "**${done_count} / ${total} tracks (${pct}%)**  |  elapsed $(fmt $elapsed)  |  estimated remaining: $eta"
+              echo ""
+              echo '```'
+              echo "[${bar}] ${pct}%"
+              echo '```'
+              echo ""
+              echo "| Track | Result |"
+              echo "| --- | --- |"
+              cat progress-lines.md
+            } > "$GITHUB_STEP_SUMMARY"
+          }
+          write_summary
+          if [ "$total" -eq 0 ]; then echo "No tracks found (no bundles in data/ or make3d-inputs/)."; fi
+          for track in $tracks; do
+            echo "=== Make3D: $track ==="
+            if TRACK_ID="$track" node scripts/run-make3d.mjs; then
+              echo "| $track | done |" >> progress-lines.md
+              result="done"
+            else
+              echo "$track" >> make3d-failures.txt
+              echo "| $track | FAILED |" >> progress-lines.md
+              result="FAILED"
+              echo "FAILED: $track (continuing)"
+            fi
+            done_count=$((done_count + 1))
+            write_summary
+            elapsed=$(($(date +%s) - start))
+            avg=$((elapsed / done_count))
+            echo "PROGRESS: ${done_count}/${total} (${result}: ${track}) elapsed $(fmt $elapsed), avg $(fmt $avg)/track, estimated remaining $(fmt $((avg * (total - done_count))))"
+          done
+          write_summary
+          echo "Failures:"; cat make3d-failures.txt || true
+
+      - name: Commit Make3D outputs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No output changes to commit."
+          else
+            git commit -m "Make3D batch outputs [skip ci]"
+            git push
+          fi
+
+      - name: Report failures
+        run: |
+          if [ -s make3d-failures.txt ]; then
+            echo "These tracks had stage failures:"
+            cat make3d-failures.txt
+            exit 1
+          fi
