@@ -14,6 +14,7 @@
 // centroid relative to the left-of-travel normal at s=0 (PIT_SIGN token).
 // Env: TRACK_ID. Exit code 1 if any stage failed (outputs still written).
 import { chromium } from "playwright";
+import { execSync } from "node:child_process";
 import { promises as fsp } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -40,6 +41,19 @@ if (!registration || !bundleText) {
 }
 const bundle = JSON.parse(bundleText);
 const C = bundle.centreline.sigma5Centreline, N = C.length;
+
+// Resume support: if all four outputs already exist in data/ (e.g. committed
+// by an earlier timed-out run), skip this track instead of regenerating.
+const outKinds = ["buildings", "terrain", "trackside", "trees"];
+let alreadyDone = true;
+for (const kind of outKinds) {
+  const t = await tryRead(`data/${TRACK_ID}-${kind}.json`);
+  if (!t || t.length < 100) { alreadyDone = false; break; }
+}
+if (alreadyDone) {
+  console.log(`SKIP ${TRACK_ID}: all 4 Make3D outputs already in data/`);
+  process.exit(0);
+}
 
 const genDir = path.join(rootDir, "generators");
 const codes = {};
@@ -136,6 +150,16 @@ for (const [p, c] of textOutputs) {
   await fsp.mkdir(path.dirname(dest), { recursive: true });
   await fsp.writeFile(dest, c);
   console.log(`wrote data/${path.basename(p)} (${c.length} bytes)`);
+}
+// Commit after EVERY track so a job timeout mid-batch cannot lose finished
+// work (the workflow's final commit step then becomes a no-op). Best-effort:
+// checkout persists credentials, so git push works here; failures are logged
+// and the final workflow commit still catches everything.
+try {
+  execSync(`git add data/ && git commit -m "Make3D outputs: ${TRACK_ID} [skip ci]" && git push`, { cwd: rootDir, stdio: "inherit" });
+  console.log(`committed outputs for ${TRACK_ID}`);
+} catch (e) {
+  console.log(`per-track commit skipped for ${TRACK_ID}: ${String(e.message || e).slice(0, 200)}`);
 }
 if (failures.length) {
   console.error(`FAILED stages for ${TRACK_ID}: ${failures.join(", ")}`);

@@ -1,12 +1,1040 @@
 {
   "generated": "2026-12-24",
-  "note": "Tracks built headlessly in this repo (perchance-batch-runner). RT3 merges these into its track list; data files live in data/<id>-<kind>.json. make3d:true enables facade textures/pitched roofs; satFrame enables the satellite underlay.",
+  "note": "Entire completed-track bundle (94 tracks) for the headless Make3D pass. RT3 merges these into its track list; data files live in data/<id>-<kind>.json. make3d:true enables facade textures/pitched roofs; satFrame enables the satellite underlay. Shipped in make3d-package-v2.zip (includes make3d-inputs/ for every track listed).",
   "tracks": [
+    {
+      "id": "aghadowey-race-circuit",
+      "label": "Aghadowey Race Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 55.0352788,
+        "lon0": -6.5872502,
+        "kx": 63723,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "ahvenisto-race-circuit",
+      "label": "Ahvenisto Race Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 61.0021116,
+        "lon0": 24.4149161,
+        "kx": 53905,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "aintree-motor-racing-circuit",
+      "label": "Aintree Motor Racing Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 53.4760178,
+        "lon0": -2.9368355,
+        "kx": 66179,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "algarve-international-circuit",
+      "label": "Algarve International Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 37.2312837,
+        "lon0": -8.6282141,
+        "kx": 88533,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "anderstorp-raceway",
+      "label": "Anderstorp Raceway",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 57.2648848,
+        "lon0": 13.6032716,
+        "kx": 60129,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "anglesey-circuit",
+      "label": "Anglesey Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 53.1901438,
+        "lon0": -4.4980164,
+        "kx": 66624,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "autodrom-most",
+      "label": "Autodrom Most",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 50.5187988,
+        "lon0": 13.6018682,
+        "kx": 70701,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "autodromo-di-pergusa",
+      "label": "Autodromo di Pergusa",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 37.5147776,
+        "lon0": 14.3061865,
+        "kx": 88199,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "autodromo-enzo-e-dino-ferrari",
+      "label": "Autodromo Enzo e Dino Ferrari",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 44.340758,
+        "lon0": 11.7136255,
+        "kx": 79526,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "autodromo-nazionale-monza",
+      "label": "Autodromo Nazionale Monza",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 45.6216101,
+        "lon0": 9.2887728,
+        "kx": 77769,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "automotodrom-grobnik",
+      "label": "Automotodrom Grobnik",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 45.3828214,
+        "lon0": 14.5083347,
+        "kx": 78100,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "balaton-park-circuit",
+      "label": "Balaton Park Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 47.0063723,
+        "lon0": 18.2039839,
+        "kx": 75826,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "barber-motorsports-park",
+      "label": "Barber Motorsports Park",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 33.5325327,
+        "lon0": -86.6192987,
+        "kx": 92689,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "bedford-autodrome",
+      "label": "Bedford Autodrome",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 52.2332833,
+        "lon0": -0.4729954,
+        "kx": 68101,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "bishopscourt-racing-circuit",
+      "label": "Bishopscourt Racing Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 54.3067803,
+        "lon0": -5.5812933,
+        "kx": 64876,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "blyton-park",
+      "label": "Blyton Park",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 53.4577866,
+        "lon0": -0.6927534,
+        "kx": 66207,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "brands-hatch",
+      "label": "Brands Hatch",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 51.3567044,
+        "lon0": 0.2623837,
+        "kx": 69515.998,
+        "ky": 110540
+      }
+    },
+    {
+      "id": "brno-circuit",
+      "label": "Brno Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 49.2054913,
+        "lon0": 16.4518967,
+        "kx": 72649,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "cadwell-park",
+      "label": "Cadwell Park",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 53.3089715,
+        "lon0": -0.063896,
+        "kx": 66439,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "canadian-tire-motorsport-park",
+      "label": "Canadian Tire Motorsport Park",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 44.0489974,
+        "lon0": -78.6742234,
+        "kx": 79921,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "castle-combe-circuit",
+      "label": "Castle Combe Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 51.4893692,
+        "lon0": -2.2111334,
+        "kx": 69237,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "charlotte-motor-speedway",
+      "label": "Charlotte Motor Speedway",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 35.3512098,
+        "lon0": -80.6831494,
+        "kx": 90693,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-bugatti",
+      "label": "Circuit Bugatti",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 47.9532342,
+        "lon0": 0.2134473,
+        "kx": 74471,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-de-barcelona-catalunya",
+      "label": "Circuit de Barcelona-Catalunya",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 41.5694076,
+        "lon0": 2.2579047,
+        "kx": 83191,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-de-charade",
+      "label": "Circuit de Charade",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 45.7417164,
+        "lon0": 3.0334041,
+        "kx": 77602,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-de-dijon-prenois",
+      "label": "Circuit de Dijon-Prenois",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 47.3626639,
+        "lon0": 4.8989204,
+        "kx": 75318,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-de-la-sarthe",
+      "label": "Circuit de la Sarthe",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 47.9376501,
+        "lon0": 0.2256662,
+        "kx": 74494,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-de-ledenon",
+      "label": "Circuit de Lédenon",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 43.9235497,
+        "lon0": 4.506689,
+        "kx": 80090,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-de-monaco",
+      "label": "Circuit de Monaco",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 43.7366008,
+        "lon0": 7.425785,
+        "kx": 80341,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-de-nevers-magny-cours",
+      "label": "Circuit de Nevers Magny-Cours",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 46.8637624,
+        "lon0": 3.1646579,
+        "kx": 76028,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-de-spa-francorchamps",
+      "label": "Circuit de Spa-Francorchamps",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 50.4369686,
+        "lon0": 5.968565,
+        "kx": 70823,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-estoril",
+      "label": "Circuit Estoril",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 38.7506191,
+        "lon0": -9.3937976,
+        "kx": 86718,
+        "ky": 111195
+      }
+    },
     {
       "id": "circuit-mont-tremblant",
       "label": "Circuit Mont-Tremblant",
       "make3d": true,
-      "satFrame": { "lat0": 46.1898773, "lon0": -74.6100133, "kx": 76977, "ky": 111195 }
+      "satFrame": {
+        "lat0": 46.1898773,
+        "lon0": -74.6100133,
+        "kx": 76977,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-of-the-americas",
+      "label": "Circuit of The Americas",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 30.1347421,
+        "lon0": -97.6337493,
+        "kx": 96167,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-paul-armagnac",
+      "label": "Circuit Paul Armagnac",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 43.7700585,
+        "lon0": -0.040327,
+        "kx": 80296,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-paul-ricard",
+      "label": "Circuit Paul Ricard",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 43.2538648,
+        "lon0": 5.7909184,
+        "kx": 80986,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-ricardo-tormo",
+      "label": "Circuit Ricardo Tormo",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 39.4855191,
+        "lon0": -0.6306141,
+        "kx": 85819,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-zandvoort",
+      "label": "Circuit Zandvoort",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 52.3881024,
+        "lon0": 4.5458902,
+        "kx": 67863,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-zolder",
+      "label": "Circuit Zolder",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 50.9904007,
+        "lon0": 5.2575633,
+        "kx": 69992,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuito-de-jerez",
+      "label": "Circuito de Jerez",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 36.7084563,
+        "lon0": -6.0325931,
+        "kx": 89144,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuito-de-navarra",
+      "label": "Circuito de Navarra",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 42.5600899,
+        "lon0": -2.1654069,
+        "kx": 81903,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "circuito-del-jarama",
+      "label": "Circuito del Jarama",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 40.616044,
+        "lon0": -3.5869259,
+        "kx": 84407,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "croft-circuit",
+      "label": "Croft Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 54.4553421,
+        "lon0": -1.5579943,
+        "kx": 64642,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "daytona-international-speedway",
+      "label": "Daytona International Speedway",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 29.1850721,
+        "lon0": -81.0687023,
+        "kx": 97079,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "detroit-street-circuit",
+      "label": "Detroit Street Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 42.3292915,
+        "lon0": -83.0400753,
+        "kx": 82205,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "donington-park",
+      "label": "Donington Park",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 52.8305795,
+        "lon0": -1.3747939,
+        "kx": 67181,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "east-fortune-race-circuit",
+      "label": "East Fortune Race Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 56.0000998,
+        "lon0": -2.7086719,
+        "kx": 62179,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "eurospeedway-lausitz",
+      "label": "EuroSpeedway Lausitz",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 51.5319522,
+        "lon0": 13.9289695,
+        "kx": 69172,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "goodwood-motor-circuit",
+      "label": "Goodwood Motor Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 50.8592291,
+        "lon0": -0.7598687,
+        "kx": 70189,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "hockenheimring",
+      "label": "Hockenheimring",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 49.3300095,
+        "lon0": 8.5754557,
+        "kx": 72466,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "hungaroring",
+      "label": "Hungaroring",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 47.582996,
+        "lon0": 19.2494223,
+        "kx": 75003,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "indianapolis-motor-speedway",
+      "label": "Indianapolis Motor Speedway",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 39.7946991,
+        "lon0": -86.234874,
+        "kx": 85436,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "kirkistown-circuit",
+      "label": "Kirkistown Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 54.4571299,
+        "lon0": -5.4690808,
+        "kx": 64639,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "knockhill-racing-circuit",
+      "label": "Knockhill Racing Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 56.1292272,
+        "lon0": -3.5057551,
+        "kx": 61971,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "las-vegas-strip-circuit",
+      "label": "Las Vegas Strip Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 36.1168,
+        "lon0": -115.168,
+        "kx": 89825,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "lime-rock-park",
+      "label": "Lime Rock Park",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 41.9271863,
+        "lon0": -73.3832931,
+        "kx": 82729,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "llandow-circuit",
+      "label": "Llandow Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 51.4316236,
+        "lon0": -3.4978463,
+        "kx": 69324,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "long-beach-street-circuit",
+      "label": "Long Beach Street Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 33.7643682,
+        "lon0": -118.191036,
+        "kx": 92440,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "lydden-hill-race-circuit",
+      "label": "Lydden Hill Race Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 51.1782061,
+        "lon0": 1.1982838,
+        "kx": 69708,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "mallory-park",
+      "label": "Mallory Park",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 52.5984584,
+        "lon0": -1.3376675,
+        "kx": 67539,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "mantorp-park",
+      "label": "Mantorp Park",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 58.3701653,
+        "lon0": 15.2813389,
+        "kx": 58314,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "miami-international-autodrome",
+      "label": "Miami International Autodrome",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 25.9579048,
+        "lon0": -80.2372742,
+        "kx": 99977,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "michelin-raceway-road-atlanta",
+      "label": "Michelin Raceway Road Atlanta",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 34.143478,
+        "lon0": -83.8145452,
+        "kx": 92029,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "mid-ohio-sports-car-course",
+      "label": "Mid-Ohio Sports Car Course",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 40.6899694,
+        "lon0": -82.6360131,
+        "kx": 84314,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "misano-world-circuit",
+      "label": "Misano World Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 43.9614679,
+        "lon0": 12.6836308,
+        "kx": 80039,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "motorland-aragon",
+      "label": "MotorLand Aragón",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 41.0793437,
+        "lon0": -0.2034249,
+        "kx": 83819,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "motorsport-arena-oschersleben",
+      "label": "Motorsport Arena Oschersleben",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 52.028569,
+        "lon0": 11.2770909,
+        "kx": 68415,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "mugello-circuit",
+      "label": "Mugello Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 43.9974061,
+        "lon0": 11.3715405,
+        "kx": 79990,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "nurburgring-grand-prix-strecke",
+      "label": "Nürburgring Grand-Prix-Strecke",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 50.3308287,
+        "lon0": 6.9420609,
+        "kx": 70982,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "nurburgring-nordschleife",
+      "label": "Nürburgring Nordschleife",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 50.3589034,
+        "lon0": 6.962784,
+        "kx": 70940,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "oulton-park",
+      "label": "Oulton Park",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 53.1766087,
+        "lon0": -2.6160672,
+        "kx": 66719.713,
+        "ky": 110540.05
+      }
+    },
+    {
+      "id": "pembrey-circuit",
+      "label": "Pembrey Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 51.7056403,
+        "lon0": -4.320536,
+        "kx": 68908,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "portland-international-raceway",
+      "label": "Portland International Raceway",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 45.5970346,
+        "lon0": -122.6963705,
+        "kx": 77803,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "poznan-circuit",
+      "label": "Poznań Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 52.4175184,
+        "lon0": 16.8066981,
+        "kx": 67818,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "red-bull-ring",
+      "label": "Red Bull Ring",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 47.2228099,
+        "lon0": 14.7623328,
+        "kx": 75518,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "road-america",
+      "label": "Road America",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 43.7981956,
+        "lon0": -87.9964113,
+        "kx": 80258,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "rudskogen-motorsenter",
+      "label": "Rudskogen Motorsenter",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 59.3656836,
+        "lon0": 11.259666,
+        "kx": 56660,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "sachsenring",
+      "label": "Sachsenring",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 50.7916417,
+        "lon0": 12.6886754,
+        "kx": 70291,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "salzburgring",
+      "label": "Salzburgring",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 47.8224791,
+        "lon0": 13.1650378,
+        "kx": 74660,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "sandown-raceway",
+      "label": "Sandown Raceway",
+      "make3d": true,
+      "satFrame": {
+        "lat0": -37.9500387,
+        "lon0": 145.1674531,
+        "kx": 87683,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "sebring-international-raceway",
+      "label": "Sebring International Raceway",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 27.4527582,
+        "lon0": -81.3521731,
+        "kx": 98673,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "silverstone",
+      "label": "Silverstone Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 52.0698,
+        "lon0": -1.016,
+        "kx": 68352,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "slovakia-ring",
+      "label": "Slovakia Ring",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 48.0545939,
+        "lon0": 17.5666605,
+        "kx": 74325,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "snetterton-circuit",
+      "label": "Snetterton Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 52.4649,
+        "lon0": 0.9471526,
+        "kx": 67745,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "sonoma-raceway",
+      "label": "Sonoma Raceway",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 38.1626362,
+        "lon0": -122.457941,
+        "kx": 87428,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "streets-of-st-petersburg",
+      "label": "Streets of St. Petersburg",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 27.7671381,
+        "lon0": -82.631121,
+        "kx": 98391,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "teesside-autodrome",
+      "label": "Teesside Autodrome",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 54.5775733,
+        "lon0": -1.189552,
+        "kx": 64449,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "three-sisters-circuit",
+      "label": "Three Sisters Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 53.5064816,
+        "lon0": -2.6328921,
+        "kx": 66131,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "thruxton-circuit",
+      "label": "Thruxton Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 51.2101039,
+        "lon0": -1.5999134,
+        "kx": 69660,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "tt-circuit-assen",
+      "label": "TT Circuit Assen",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 52.9587136,
+        "lon0": 6.5211812,
+        "kx": 66983,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "vallelunga-circuit",
+      "label": "Vallelunga Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 42.1608057,
+        "lon0": 12.3702496,
+        "kx": 82425,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "virginia-international-raceway",
+      "label": "VIRginia International Raceway",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 36.5632799,
+        "lon0": -79.2063364,
+        "kx": 89312,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "watkins-glen-international",
+      "label": "Watkins Glen International",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 42.3363698,
+        "lon0": -76.9247029,
+        "kx": 82196,
+        "ky": 111195
+      }
+    },
+    {
+      "id": "weathertech-raceway-laguna-seca",
+      "label": "WeatherTech Raceway Laguna Seca",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 36.5842818,
+        "lon0": -121.7533846,
+        "kx": 89287,
+        "ky": 111195
+      }
     }
   ]
 }
