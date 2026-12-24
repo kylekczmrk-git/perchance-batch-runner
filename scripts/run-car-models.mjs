@@ -30,8 +30,12 @@ function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; le
 
 // ---------- load physics roster (trusted repo file) ----------
 const physTxt = await fsp.readFile(path.join(rootDir, "shared/car-physics-data.js"), "utf8");
-const ctx = {}; vm.createContext(ctx); vm.runInContext(physTxt, ctx);
-const PHYS = ctx.CAR_PHYSICS_DATA;
+const ctx = {}; vm.createContext(ctx);
+// NOTE: the data file uses top-level `const CAR_PHYSICS_DATA = ...`, which does
+// NOT attach to the vm context object — append an explicit export assignment.
+vm.runInContext(physTxt + "\n;globalThis.__CAR_PHYSICS_DATA__ = CAR_PHYSICS_DATA;", ctx);
+const PHYS = ctx.__CAR_PHYSICS_DATA__;
+if (!PHYS) throw new Error("CAR_PHYSICS_DATA not found in shared/car-physics-data.js");
 // ===PURE-START=== (pure helpers — kept together for local unit testing)
 const TWO_WORD_MAKES = ["land rover", "alfa romeo", "aston martin", "mercedes-benz", "mercedes benz", "great wall", "mg motor"];
 function parseName(name) {
