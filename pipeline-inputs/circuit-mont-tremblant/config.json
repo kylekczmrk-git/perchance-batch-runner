@@ -1,0 +1,14 @@
+{
+  "trackId": "circuit-mont-tremblant",
+  "centre": { "lat": 46.18771, "lon": -74.60994 },
+  "tileZ": 17,
+  "refetchOsm": true,
+  "classifier": { "greenMax": 13, "brightMin": 30, "brightMax": 150, "warmMax": 9999, "satMax": 9999 },
+  "regOffset": null,
+  "regAnchors": [[0, 0], [4260, 0]],
+  "streetVias": [],
+  "streetManual": [],
+  "streetBbox": [46.17, -74.63, 46.205, -74.59],
+  "streetStartS": 0,
+  "notes": "Prep run 1 (standard classifier, zero anchors, snap-only). CENTRE from 2 sources: Wikipedia coords 46.18771,-74.60994 (Q172873); OSM sports_centre way 1299826290 bbox centre 46.1875,-74.6105. Dataset length 4260 m (sectors sum); Wikipedia states 4218 m. Anchors/classifier to be revised after QA crops."
+}
