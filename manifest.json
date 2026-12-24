@@ -1,0 +1,12 @@
+{
+  "generated": "2026-12-24",
+  "note": "Tracks built headlessly in this repo (perchance-batch-runner). RT3 merges these into its track list; data files live in data/<id>-<kind>.json. make3d:true enables facade textures/pitched roofs; satFrame enables the satellite underlay.",
+  "tracks": [
+    {
+      "id": "circuit-mont-tremblant",
+      "label": "Circuit Mont-Tremblant",
+      "make3d": true,
+      "satFrame": { "lat0": 46.1898773, "lon0": -74.6100133, "kx": 76977, "ky": 111195 }
+    }
+  ]
+}
