@@ -1,0 +1,37 @@
+{
+ "trackId": "yas-marina-circuit",
+ "centre": {
+  "lat": 24.47228,
+  "lon": 54.60587
+ },
+ "tileZ": 17,
+ "refetchOsm": true,
+ "classifier": {
+  "greenMax": 13,
+  "brightMin": 30,
+  "brightMax": 150,
+  "warmMax": 9999,
+  "satMax": 9999
+ },
+ "regOffset": null,
+ "regAnchors": [
+  [
+   0,
+   0
+  ],
+  [
+   5281,
+   0
+  ]
+ ],
+ "streetVias": [],
+ "streetManual": [],
+ "streetBbox": [
+  24.45228,
+  54.58587,
+  24.49228,
+  54.62587
+ ],
+ "streetStartS": 0,
+ "notes": "Batch prep run 1 (2026-12-24): centre from nominatim (Yas Marina Circuit, Al Ihtiraf Street); standard classifier; zero anchors. Agent QA loop: check headline width + tick crops, then Q4 satMax trial if needed."
+}

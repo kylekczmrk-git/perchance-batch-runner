@@ -1,0 +1,37 @@
+{
+ "trackId": "symmons-plains-raceway",
+ "centre": {
+  "lat": -41.65935,
+  "lon": 147.25335
+ },
+ "tileZ": 17,
+ "refetchOsm": true,
+ "classifier": {
+  "greenMax": 13,
+  "brightMin": 30,
+  "brightMax": 150,
+  "warmMax": 9999,
+  "satMax": 9999
+ },
+ "regOffset": null,
+ "regAnchors": [
+  [
+   0,
+   0
+  ],
+  [
+   2410,
+   0
+  ]
+ ],
+ "streetVias": [],
+ "streetManual": [],
+ "streetBbox": [
+  -41.67935,
+  147.23335,
+  -41.63935,
+  147.27335
+ ],
+ "streetStartS": 0,
+ "notes": "Batch prep run 1 (2026-12-24): centre from overpass:way/141008363 (Symmons Plains Raceway); standard classifier; zero anchors. Agent QA loop: check headline width + tick crops, then Q4 satMax trial if needed."
+}

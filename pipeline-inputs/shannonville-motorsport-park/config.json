@@ -1,0 +1,37 @@
+{
+ "trackId": "shannonville-motorsport-park",
+ "centre": {
+  "lat": 44.22705,
+  "lon": -77.16331
+ },
+ "tileZ": 17,
+ "refetchOsm": true,
+ "classifier": {
+  "greenMax": 13,
+  "brightMin": 30,
+  "brightMax": 150,
+  "warmMax": 9999,
+  "satMax": 9999
+ },
+ "regOffset": null,
+ "regAnchors": [
+  [
+   0,
+   0
+  ],
+  [
+   4030,
+   0
+  ]
+ ],
+ "streetVias": [],
+ "streetManual": [],
+ "streetBbox": [
+  44.20705,
+  -77.18331,
+  44.24705,
+  -77.14331
+ ],
+ "streetStartS": 0,
+ "notes": "Batch prep run 1 (2026-12-24): centre from overpass:way/404430658 (Shannonville Motorsports Park); standard classifier; zero anchors. Agent QA loop: check headline width + tick crops, then Q4 satMax trial if needed."
+}

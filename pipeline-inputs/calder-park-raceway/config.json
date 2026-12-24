@@ -1,0 +1,37 @@
+{
+ "trackId": "calder-park-raceway",
+ "centre": {
+  "lat": -37.67133,
+  "lon": 144.75312
+ },
+ "tileZ": 17,
+ "refetchOsm": true,
+ "classifier": {
+  "greenMax": 13,
+  "brightMin": 30,
+  "brightMax": 150,
+  "warmMax": 9999,
+  "satMax": 9999
+ },
+ "regOffset": null,
+ "regAnchors": [
+  [
+   0,
+   0
+  ],
+  [
+   3000,
+   0
+  ]
+ ],
+ "streetVias": [],
+ "streetManual": [],
+ "streetBbox": [
+  -37.69133,
+  144.73312,
+  -37.65133,
+  144.77312
+ ],
+ "streetStartS": 0,
+ "notes": "Batch prep run 1 (2026-12-24): centre from undefined (Calder Park Raceway, Calder Freeway Offramp); standard classifier; zero anchors. Agent QA loop: check headline width + tick crops, then Q4 satMax trial if needed."
+}

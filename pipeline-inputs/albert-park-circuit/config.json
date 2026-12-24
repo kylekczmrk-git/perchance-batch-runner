@@ -1,0 +1,37 @@
+{
+ "trackId": "albert-park-circuit",
+ "centre": {
+  "lat": -37.84591,
+  "lon": 144.97039
+ },
+ "tileZ": 17,
+ "refetchOsm": true,
+ "classifier": {
+  "greenMax": 13,
+  "brightMin": 30,
+  "brightMax": 150,
+  "warmMax": 9999,
+  "satMax": 9999
+ },
+ "regOffset": null,
+ "regAnchors": [
+  [
+   0,
+   0
+  ],
+  [
+   5278,
+   0
+  ]
+ ],
+ "streetVias": [],
+ "streetManual": [],
+ "streetBbox": [
+  -37.86591,
+  144.95039,
+  -37.82591,
+  144.99039
+ ],
+ "streetStartS": 0,
+ "notes": "Batch prep run 1 (2026-12-24): centre from overpass:relation/280443 (Albert Park Circuit); standard classifier; zero anchors. Agent QA loop: check headline width + tick crops, then Q4 satMax trial if needed."
+}

@@ -19,6 +19,7 @@
 //   brightMax,warmMax,satMax}, regOffset {x,y}|null, regAnchors [[s,off]...],
 //   streetVias, streetManual, streetBbox, streetStartS.
 import { chromium } from "playwright";
+import { execSync } from "node:child_process";
 import { promises as fsp } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -132,6 +133,14 @@ for (const [p, buf] of binOutputs) {
   await route(path.join(rootDir, "pipeline-work", TRACK_ID, base), buf);
 }
 console.log("RESULT " + JSON.stringify(result));
+// Commit after EVERY track so a job timeout mid-batch cannot lose finished
+// prep work (the workflow's final commit step then becomes a no-op). Best-effort.
+try {
+  execSync(`git add data/ pipeline-work && git commit -m "Pipeline prep: ${TRACK_ID} [skip ci]" && git push`, { cwd: rootDir, stdio: "inherit" });
+  console.log(`committed prep outputs for ${TRACK_ID}`);
+} catch (e) {
+  console.log(`per-track commit skipped for ${TRACK_ID}: ${String(e.message || e).slice(0, 200)}`);
+}
 if (!textOutputs.size && !binOutputs.size) {
   console.error("Pipeline produced no outputs.");
   process.exit(1);

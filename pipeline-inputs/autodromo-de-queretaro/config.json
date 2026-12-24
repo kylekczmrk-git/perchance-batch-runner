@@ -1,0 +1,37 @@
+{
+ "trackId": "autodromo-de-queretaro",
+ "centre": {
+  "lat": 20.61915,
+  "lon": -100.4002
+ },
+ "tileZ": 17,
+ "refetchOsm": true,
+ "classifier": {
+  "greenMax": 13,
+  "brightMin": 30,
+  "brightMax": 150,
+  "warmMax": 9999,
+  "satMax": 9999
+ },
+ "regOffset": null,
+ "regAnchors": [
+  [
+   0,
+   0
+  ],
+  [
+   3200,
+   0
+  ]
+ ],
+ "streetVias": [],
+ "streetManual": [],
+ "streetBbox": [
+  20.59915,
+  -100.4202,
+  20.63915,
+  -100.3802
+ ],
+ "streetStartS": 0,
+ "notes": "Batch prep run 1 (2026-12-24): centre from overpass:way/221369835 (Pista de Atletismo Querétaro 2000); standard classifier; zero anchors. Agent QA loop: check headline width + tick crops, then Q4 satMax trial if needed."
+}

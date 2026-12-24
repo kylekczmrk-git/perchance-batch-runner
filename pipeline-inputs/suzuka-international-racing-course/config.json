@@ -1,0 +1,37 @@
+{
+ "trackId": "suzuka-international-racing-course",
+ "centre": {
+  "lat": 34.7111,
+  "lon": 136.5371
+ },
+ "tileZ": 17,
+ "refetchOsm": true,
+ "classifier": {
+  "greenMax": 13,
+  "brightMin": 30,
+  "brightMax": 150,
+  "warmMax": 9999,
+  "satMax": 9999
+ },
+ "regOffset": null,
+ "regAnchors": [
+  [
+   0,
+   0
+  ],
+  [
+   5807,
+   0
+  ]
+ ],
+ "streetVias": [],
+ "streetManual": [],
+ "streetBbox": [
+  34.6911,
+  136.5171,
+  34.7311,
+  136.5571
+ ],
+ "streetStartS": 0,
+ "notes": "Batch prep run 1 (2026-12-24): centre approx GP point (OSM search matched only Suzuka Twin Circuit 11km away, rejected; GP raceway ways untagged near point). Standard classifier; zero anchors. Agent QA loop: verify Stage A found the GP circuit (length ~5.8km), else supply exact centre."
+}

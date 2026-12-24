@@ -1,0 +1,37 @@
+{
+ "trackId": "autodromo-internacional-ayrton-senna-londrina",
+ "centre": {
+  "lat": -23.28203,
+  "lon": -51.16939
+ },
+ "tileZ": 17,
+ "refetchOsm": true,
+ "classifier": {
+  "greenMax": 13,
+  "brightMin": 30,
+  "brightMax": 150,
+  "warmMax": 9999,
+  "satMax": 9999
+ },
+ "regOffset": null,
+ "regAnchors": [
+  [
+   0,
+   0
+  ],
+  [
+   3146,
+   0
+  ]
+ ],
+ "streetVias": [],
+ "streetManual": [],
+ "streetBbox": [
+  -23.30203,
+  -51.18939,
+  -23.26203,
+  -51.14939
+ ],
+ "streetStartS": 0,
+ "notes": "Batch prep run 1 (2026-12-24): centre from nominatim (Autódromo Internacional Ayrton Senna, Rua Mauro Ferreira); standard classifier; zero anchors. Agent QA loop: check headline width + tick crops, then Q4 satMax trial if needed."
+}

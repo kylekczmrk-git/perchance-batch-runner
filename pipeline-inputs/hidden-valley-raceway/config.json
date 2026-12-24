@@ -1,0 +1,37 @@
+{
+ "trackId": "hidden-valley-raceway",
+ "centre": {
+  "lat": -12.44785,
+  "lon": 130.90616
+ },
+ "tileZ": 17,
+ "refetchOsm": true,
+ "classifier": {
+  "greenMax": 13,
+  "brightMin": 30,
+  "brightMax": 150,
+  "warmMax": 9999,
+  "satMax": 9999
+ },
+ "regOffset": null,
+ "regAnchors": [
+  [
+   0,
+   0
+  ],
+  [
+   2870,
+   0
+  ]
+ ],
+ "streetVias": [],
+ "streetManual": [],
+ "streetBbox": [
+  -12.46785,
+  130.88616,
+  -12.42785,
+  130.92616
+ ],
+ "streetStartS": 0,
+ "notes": "Batch prep run 1 (2026-12-24): centre from undefined (Hidden Valley Raceway, Hidden Valley); standard classifier; zero anchors. Agent QA loop: check headline width + tick crops, then Q4 satMax trial if needed."
+}

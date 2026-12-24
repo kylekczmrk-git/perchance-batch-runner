@@ -1,0 +1,37 @@
+{
+ "trackId": "autodromo-internacional-de-taruma",
+ "centre": {
+  "lat": -30.04859,
+  "lon": -51.01664
+ },
+ "tileZ": 17,
+ "refetchOsm": true,
+ "classifier": {
+  "greenMax": 13,
+  "brightMin": 30,
+  "brightMax": 150,
+  "warmMax": 9999,
+  "satMax": 9999
+ },
+ "regOffset": null,
+ "regAnchors": [
+  [
+   0,
+   0
+  ],
+  [
+   3016,
+   0
+  ]
+ ],
+ "streetVias": [],
+ "streetManual": [],
+ "streetBbox": [
+  -30.06859,
+  -51.03664,
+  -30.02859,
+  -50.99664
+ ],
+ "streetStartS": 0,
+ "notes": "Batch prep run 1 (2026-12-24): centre from nominatim (Autódromo Internacional de Tarumã, 5905); standard classifier; zero anchors. Agent QA loop: check headline width + tick crops, then Q4 satMax trial if needed."
+}

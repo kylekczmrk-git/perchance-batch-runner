@@ -1,0 +1,37 @@
+{
+ "trackId": "autodromo-jose-carlos-pace",
+ "centre": {
+  "lat": -23.70182,
+  "lon": -46.69692
+ },
+ "tileZ": 17,
+ "refetchOsm": true,
+ "classifier": {
+  "greenMax": 13,
+  "brightMin": 30,
+  "brightMax": 150,
+  "warmMax": 9999,
+  "satMax": 9999
+ },
+ "regOffset": null,
+ "regAnchors": [
+  [
+   0,
+   0
+  ],
+  [
+   4309,
+   0
+  ]
+ ],
+ "streetVias": [],
+ "streetManual": [],
+ "streetBbox": [
+  -23.72182,
+  -46.71692,
+  -23.68182,
+  -46.67692
+ ],
+ "streetStartS": 0,
+ "notes": "Batch prep run 1 (2026-12-24): centre from nominatim (Autódromo José Carlos Pace, 261); standard classifier; zero anchors. Agent QA loop: check headline width + tick crops, then Q4 satMax trial if needed."
+}
