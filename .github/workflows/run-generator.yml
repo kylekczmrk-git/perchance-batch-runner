@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  workflows: write
 
 jobs:
   run-batch:
@@ -30,7 +31,7 @@ jobs:
           if [ ${#zips[@]} -gt 0 ]; then
             for z in "${zips[@]}"; do
               echo "Unpacking $z"
-              unzip -o "$z"
+              unzip -o "$z" -x ".github/*"
               rm "$z"
             done
             git config user.name "github-actions[bot]"
