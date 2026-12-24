@@ -1,0 +1,13 @@
+{
+  "name": "perchance-batch-runner",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Headless (Playwright) batch runner for Perchance track-generator scripts.",
+  "scripts": {
+    "start": "node scripts/run-generator.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}

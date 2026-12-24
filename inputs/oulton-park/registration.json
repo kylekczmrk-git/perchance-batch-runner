@@ -1,0 +1,9 @@
+{
+ "frameRT3": {
+  "lat0": 53.1766087,
+  "lon0": -2.6160672,
+  "kx": 66719.713,
+  "ky": 110540.05
+ },
+ "note": "frame = bundle centreline.centroid + RT3 sat frame (verified: bundle s=0 point maps to meta start lat/lon)"
+}
