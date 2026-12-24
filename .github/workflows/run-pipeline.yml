@@ -1,0 +1,90 @@
+name: Run track pipeline batch
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "pipeline-package*.zip"
+      - "pipeline-inputs/**"
+
+permissions:
+  contents: write
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Unpack pipeline package (when a zip is present)
+        run: |
+          shopt -s nullglob
+          zips=(pipeline-package*.zip)
+          if [ ${#zips[@]} -gt 0 ]; then
+            for z in "${zips[@]}"; do
+              echo "Unpacking $z"
+              unzip -o "$z" -x ".github/*"
+              rm "$z"
+            done
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Import pipeline package [skip ci]"
+            git push
+          fi
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Cache Playwright browsers
+        id: pw-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-${{ hashFiles('package.json') }}
+
+      - name: Install dependencies
+        run: |
+          npm install --no-audit --no-fund
+          if [ "${{ steps.pw-cache.outputs.cache-hit }}" != "true" ]; then
+            npx playwright install --with-deps chromium
+          fi
+
+      - name: Run pipeline for every track in pipeline-inputs/
+        run: |
+          : > pipeline-failures.txt
+          for cfg in pipeline-inputs/*/config.json; do
+            [ -e "$cfg" ] || continue
+            track=$(basename "$(dirname "$cfg")")
+            echo "=== pipeline: $track ==="
+            if ! TRACK_ID="$track" node scripts/run-pipeline.mjs; then
+              echo "$track" >> pipeline-failures.txt
+              echo "FAILED: $track (continuing with the rest)"
+            fi
+          done
+          echo "Failures:"; cat pipeline-failures.txt || true
+
+      - name: Commit pipeline outputs and QA artefacts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ pipeline-work/
+          if git diff --cached --quiet; then
+            echo "No output changes to commit."
+          else
+            git commit -m "Pipeline batch outputs [skip ci]"
+            git push
+          fi
+
+      - name: Report failures
+        run: |
+          if [ -s pipeline-failures.txt ]; then
+            echo "These tracks failed:"
+            cat pipeline-failures.txt
+            exit 1
+          fi
