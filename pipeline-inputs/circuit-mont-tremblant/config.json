@@ -3,7 +3,7 @@
   "centre": { "lat": 46.18771, "lon": -74.60994 },
   "tileZ": 17,
   "refetchOsm": true,
-  "classifier": { "greenMax": 13, "brightMin": 30, "brightMax": 150, "warmMax": 9999, "satMax": 9999 },
+  "classifier": { "greenMax": 13, "brightMin": 30, "brightMax": 150, "warmMax": 9999, "satMax": 21 },
   "regOffset": null,
   "regAnchors": [[0, 0], [4260, 0]],
   "streetVias": [],
