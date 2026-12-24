@@ -85,14 +85,29 @@ function assembleRings(ways) { // ways: arrays of node ids -> rings (arrays of n
 const q = '[out:json][timeout:120];(way["building"](' + BBOX.join(",") + ');relation["building"](' + BBOX.join(",") + '););out body;>;out skel qt;';
 const eps = ["https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass.kumi.systems/api/interpreter", "https://overpass-api.de/api/interpreter"];
 let data = null, lastErr = "";
-for (const ep of eps) {
-  try {
-    const r = await fetch(ep, { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: "data=" + encodeURIComponent(q) });
-    if (r.ok) { data = await r.json(); break; }
-    lastErr = ep + " HTTP " + r.status;
-  } catch (e) { lastErr = ep + " " + e; }
+// Retry with backoff (2026-12-24 fix): the single-pass version lost 16/94 tracks
+// to transient Overpass HTTP errors (429/504/timeout) during the bulk run — each
+// endpoint is now tried once per round for 3 rounds, rotating order, 240s abort.
+for (let round = 0; round < 3 && !data; round++) {
+  for (let ei = 0; ei < eps.length && !data; ei++) {
+    const ep = eps[(ei + round) % eps.length];
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 240000);
+      let r;
+      try { r = await fetch(ep, { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: "data=" + encodeURIComponent(q), signal: ctrl.signal }); }
+      finally { clearTimeout(timer); }
+      if (r.ok) { data = await r.json(); break; }
+      lastErr = ep + " HTTP " + r.status;
+    } catch (e) { lastErr = ep + " " + e; }
+  }
+  if (!data && round < 2) {
+    const waitMs = 20000 * (round + 1) + Math.floor(Math.random() * 10000);
+    console.log("Overpass retry round " + (round + 1) + " in " + waitMs + "ms, last error: " + lastErr);
+    await new Promise(res => setTimeout(res, waitMs));
+  }
 }
-if (!data) throw new Error("Overpass fetch failed: " + lastErr);
+if (!data) throw new Error("Overpass fetch failed after 3 rounds: " + lastErr);
 const nodes = new Map(), ways = new Map();
 for (const e of data.elements) {
   if (e.type === "node") nodes.set(e.id, [e.lat, e.lon]);
