@@ -2,32 +2,37 @@ name: Run a generator batch
 
 on:
   workflow_dispatch:
-    inputs:
-      track_id:
-        description: "Track id (must match a folder under inputs/)"
-        required: true
-        type: string
-        default: "oulton-park"
+  schedule:
+    - cron: "0 1 * * 1" # Mondays 01:00 UTC â€” safety-net run
+  push:
+    branches: [main]
+    paths:
+      - "perchance-batch-runner*.zip"
+      - "inputs/**"
 
 permissions:
   contents: write
 
 jobs:
-  run-generator:
+  run-batch:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     env:
       GENERATOR: trees
-      TRACK_ID: ${{ inputs.track_id }}
     steps:
       - name: Check out repo
         uses: actions/checkout@v4
 
-      - name: Unpack package (first run only)
+      - name: Unpack package (when a zip is present)
         run: |
-          if [ -f perchance-batch-runner.zip ]; then
-            unzip -o perchance-batch-runner.zip
-            rm perchance-batch-runner.zip
+          shopt -s nullglob
+          zips=(perchance-batch-runner*.zip)
+          if [ ${#zips[@]} -gt 0 ]; then
+            for z in "${zips[@]}"; do
+              echo "Unpacking $z"
+              unzip -o "$z"
+              rm "$z"
+            done
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add -A
@@ -54,8 +59,18 @@ jobs:
             npx playwright install --with-deps chromium
           fi
 
-      - name: Run generator (headless Chromium via Playwright)
-        run: node scripts/run-generator.mjs
+      - name: Run trees for every track in inputs/
+        run: |
+          : > failures.txt
+          for d in inputs/*/; do
+            track=$(basename "$d")
+            echo "=== trees: $track ==="
+            if ! TRACK_ID="$track" GENERATOR="$GENERATOR" node scripts/run-generator.mjs; then
+              echo "$track" >> failures.txt
+              echo "FAILED: $track (continuing with the rest)"
+            fi
+          done
+          echo "Failures:"; cat failures.txt || true
 
       - name: Commit outputs back to the repo
         run: |
@@ -65,6 +80,15 @@ jobs:
           if git diff --cached --quiet; then
             echo "No output changes to commit."
           else
-            git commit -m "Trees: ${TRACK_ID} [skip ci]"
+            count=$(ls data/*-trees.json 2>/dev/null | wc -l)
+            git commit -m "Trees batch: ${count} track file(s) in data/ [skip ci]"
             git push
+          fi
+
+      - name: Report failures
+        run: |
+          if [ -s failures.txt ]; then
+            echo "These tracks failed:"
+            cat failures.txt
+            exit 1
           fi
