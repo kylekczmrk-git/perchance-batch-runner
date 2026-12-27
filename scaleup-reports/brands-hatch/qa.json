@@ -29,7 +29,38 @@
         "trackBoundaryRule": "every footprint kept >= 2 m clear of the measured track boundary (centreline ± widthProfileClampedM/2); footprints crossing it are clipped to a 4 m buffer (polygon-clipping difference vs the buffered ribbon) or dropped if clipping is unavailable/failed; every kept piece is re-checked against the margin",
         "trackMarginM": 2,
         "clipMarginM": 4,
-        "altSourceOption3": "Cesium OSM Buildings (Cesium ion asset 96188) can replace this source; renderer consumes {poly,h,kind} in bundle local metres either way"
+        "altSourceOption3": "Cesium OSM Buildings (Cesium ion asset 96188) can replace this source; renderer consumes {poly,h,kind} in bundle local metres either way",
+        "texturePass": "vlm-photo-informed",
+        "vlmPhoto": {
+          "archetypes": [
+            "pitgarage",
+            "paddock",
+            "grandstand"
+          ],
+          "roof_types": {
+            "pitgarage": "flat",
+            "house": "flat",
+            "barn": "flat"
+          },
+          "pit_side": "right",
+          "specials": [
+            "gantry",
+            "armco",
+            "tyre_wall",
+            "fence",
+            "hoarding"
+          ],
+          "confidence": 0.95,
+          "note": "Visible pit garages, paddock, grandstand, and safety barriers."
+        },
+        "vlmSat": {
+          "has_pit_strip": false,
+          "pit_strip_long_sheds": 0,
+          "paddock_blocks": 0,
+          "surrounding": "woodland",
+          "confidence": 0.95,
+          "note": "No visible pit strip or paddock infrastructure; surrounded by dense woodland."
+        }
       },
       "buildings": [
         {
@@ -102708,9 +102739,9 @@
     "clearanceM": 3.97,
     "gantries": 0
   },
-  "status": "pass-generic",
+  "status": "pass",
   "problems": [],
-  "vlmVerified": false,
-  "finishedAt": "2026-12-27T15:25:17.486Z",
-  "runId": "52129778331"
+  "vlmVerified": true,
+  "finishedAt": "2026-12-27T15:44:43.729Z",
+  "runId": "52132196357"
 }

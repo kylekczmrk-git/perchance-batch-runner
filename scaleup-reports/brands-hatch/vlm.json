@@ -1,14 +1,61 @@
 {
   "model": "Qwen/Qwen3-VL-8B-Instruct",
-  "photos": [],
-  "sheet": null,
+  "photos": [
+    {
+      "title": "File:IMGP0053 (47936482342).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:IMGP0053_(47936482342).jpg"
+    },
+    {
+      "title": "File:Jonathan Coggan July 2023.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Jonathan_Coggan_July_2023.png"
+    },
+    {
+      "title": "File:Brands Hatch - geograph.org.uk - 4000026.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Brands_Hatch_-_geograph.org.uk_-_4000026.jpg"
+    },
+    {
+      "title": "File:Josh Brookes Brands Hatch (25784231).jpeg",
+      "url": "https://commons.wikimedia.org/wiki/File:Josh_Brookes_Brands_Hatch_(25784231).jpeg"
+    },
+    {
+      "title": "File:RamMercedes.png",
+      "url": "https://commons.wikimedia.org/wiki/File:RamMercedes.png"
+    },
+    {
+      "title": "File:Touring car ready to be packed up - geograph.org.uk - 7894929.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Touring_car_ready_to_be_packed_up_-_geograph.org.uk_-_7894929.jpg"
+    }
+  ],
+  "sheet": "scaleup-reports/brands-hatch/contact-photos.png",
   "sat": "scaleup-reports/brands-hatch/sat-contact.png",
+  "photoVlm": {
+    "archetypes": [
+      "pitgarage",
+      "paddock",
+      "grandstand"
+    ],
+    "roof_types": {
+      "pitgarage": "flat",
+      "house": "flat",
+      "barn": "flat"
+    },
+    "pit_side": "right",
+    "specials": [
+      "gantry",
+      "armco",
+      "tyre_wall",
+      "fence",
+      "hoarding"
+    ],
+    "confidence": 0.95,
+    "note": "Visible pit garages, paddock, grandstand, and safety barriers."
+  },
   "satVlm": {
     "has_pit_strip": false,
     "pit_strip_long_sheds": 0,
     "paddock_blocks": 0,
-    "surrounding": "mixed",
-    "confidence": 0,
-    "note": "No map data available to assess features."
+    "surrounding": "woodland",
+    "confidence": 0.95,
+    "note": "No visible pit strip or paddock infrastructure; surrounded by dense woodland."
   }
 }

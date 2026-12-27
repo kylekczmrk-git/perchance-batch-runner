@@ -387,8 +387,8 @@
         "ky": 111195
       },
       "qa": {
-        "status": "pass-generic",
-        "vlmVerified": false,
+        "status": "pass",
+        "vlmVerified": true,
         "metrics": {
           "buildCount": 67,
           "propCount": 486,

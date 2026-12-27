@@ -1,0 +1,34 @@
+{
+  "runId": "52132196357",
+  "scope": "single",
+  "dryRun": false,
+  "elapsedMin": 0.3,
+  "processed": 1,
+  "addedToManifest": 0,
+  "statusCounts": {
+    "pass": 1
+  },
+  "results": [
+    {
+      "trackId": "brands-hatch",
+      "name": "Brands Hatch",
+      "startedAt": "2026-12-27T15:44:27.030Z",
+      "stages": [
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        },
+        {
+          "stage": "VLM-classification",
+          "archetypes": [
+            "pitgarage",
+            "paddock",
+            "grandstand"
+          ],
+          "confidence": 0.95
+        }
+      ],
+      "status": "pass"
+    }
+  ]
+}
