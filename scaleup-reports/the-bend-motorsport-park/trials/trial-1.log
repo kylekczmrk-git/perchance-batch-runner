@@ -1,0 +1,31 @@
+=== run-pipeline.mjs TRACK_ID=the-bend-motorsport-park exit=0 ===
+[page:error] Failed to load resource: the server responded with a status of 504 (Gateway Time-out)
+[page:error] Failed to load resource: the server responded with a status of 504 ()
+wrote pipeline-work/the-bend-motorsport-park/acc.json (134870 bytes)
+wrote pipeline-work/the-bend-motorsport-park/centreline-plan-stageA.json (23221 bytes)
+wrote pipeline-work/the-bend-motorsport-park/registration.json (569 bytes)
+wrote pipeline-work/the-bend-motorsport-park/width-measurements.json (23965 bytes)
+wrote pipeline-work/the-bend-motorsport-park/nsx-racing-line.json (364575 bytes)
+wrote data/the-bend-motorsport-park-simulation.json (978417 bytes)
+wrote pipeline-work/the-bend-motorsport-park/qa-overlay.png (2943760 bytes)
+wrote pipeline-work/the-bend-motorsport-park/qa-start-crop.png (597741 bytes)
+wrote pipeline-work/the-bend-motorsport-park/qa-width-median.png (317441 bytes)
+wrote pipeline-work/the-bend-motorsport-park/qa-width-straight-median.png (308582 bytes)
+wrote pipeline-work/the-bend-motorsport-park/qa-width-widest.png (327526 bytes)
+RESULT {"trackId":"the-bend-motorsport-park","bundlePath":"src/data/the-bend-motorsport-park-simulation.json","cycleLengthM":4944,"directionWord":"anticlockwise","turnDegRaw":360,"startSource":"pit-lane midpoint projection (median of 23 pit-way nodes within 60m)","startLL":{"lat":-35.307,"lon":139.511},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.45,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[4950,0]]},"snap":{"medianAbsM":6.87,"maxAbsM":14.68,"nullFrac":0.45},"centringRmsM":6.87,"width":{"attempted":248,"valid":30,"headline":20.75,"straightN":20,"cornerN":10,"exclusions":{"no sustained edge":193,"width>32":16,"centre not asphalt":9}},"laps":{"sigma20":106.65,"sigma5":110.02,"racingLine":98.95,"referenceSigma20":90.93},"qaFiles":["src/tools/track-pipeline/work/the-bend-motorsport-park/qa-overlay.png","src/tools/track-pipeline/work/the-bend-motorsport-park/qa-start-crop.png","src/tools/track-pipeline/work/the-bend-motorsport-park/qa-width-median.png","src/tools/track-pipeline/work/the-bend-motorsport-park/qa-width-straight-median.png","src/tools/track-pipeline/work/the-bend-motorsport-park/qa-width-widest.png"],"verification":{"turnMetresRaw":360,"turnSmoothed5":360,"turnSigma5_5":360,"directionWord":"anticlockwise","s0LatLon":{"lat":-35.306740311718414,"lon":139.51115746363374},"startLL":{"lat":-35.306745567953705,"lon":139.51115709887554},"hasNote":true,"headline":20.75,"laps":{"centrelineSigma5":{"lengthM":4952,"lapTimeS":110.02,"sectorTimesS":[37.65,41.3,31.07]},"racingLine":{"lengthM":4960,"lapTimeS":98.95,"sectorTimesS":[33.64,36.08,29.23]},"bundleSigma20":{"lengthM":4895,"lapTimeS":106.65,"sectorTimesS":[36.77,40.65,29.23]}},"tokensLeft":false}}
+per-track commit skipped for the-bend-motorsport-park: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: the-bend-motorsport-park [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

@@ -1,0 +1,33 @@
+=== run-make3d.mjs TRACK_ID=silverstone-circuit exit=0 ===
+=== fetch-buildings (silverstone-circuit) ===
+[page:error] Failed to load resource: the server responded with a status of 504 (Gateway Time-out)
+[page:error] Failed to load resource: the server responded with a status of 504 ()
+fetch-buildings ok: {"path":"src/data/silverstone-circuit-buildings.json","count":208,"stats":{"heightTag":4,"levels":2,"estimated":202,"skippedFar":21,"skippedSmall":0,"relations":0,"clippedBuildings":2,"droppedTrackOverlap":0,"droppedClipPieces":1},"sample":[{"poly":[[-498.1,754.1],[-490.8,759.3],[-499.7,771.6],[-506
+=== fetch-terrain (silverstone-circuit) ===
+fetch-terrain ok: {"path":"src/data/silverstone-circuit-terrain.json","bytes":508772,"nx":285,"ny":354,"datumM":153.5,"profileRangeM":[-7.9,4.45],"maxGradePct":5,"gridRangeM":[-33.5,10.9],"profileEvery100m":[0.6,-0.4,-0.4,-1.2,-3.2,-5,-6.6,-7.7,-7.6,-6.8,-7.1,-6.7,-4.8,-3.3,-2.1,-2,-3.6,-5.2,-4.4,-3.2,-2.4,-1.3,-1.3,
+=== fetch-trees (silverstone-circuit) ===
+fetch-trees ok: {"path":"src/data/silverstone-circuit-trees.json","count":1625,"archCounts":{"maple":238,"pine":275,"oak":241,"spruce":200,"fir":182,"old-oak":106,"birch":161,"cedar":76,"sparse":72,"poplar":74},"heightRangeM":[10.3,33.8],"candidates":9840,"forestCells":1655,"excludedTrack":1,"excludedBuildings":29,
+=== fetch-trackside (silverstone-circuit) ===
+pit sign: -1 (garages right)
+fetch-trackside ok: {"path":"src/data/silverstone-circuit-trackside.json","counts":{"tyre_stack":80,"cone":8,"marshal_post":8,"armco":330,"fence":64,"hoarding":37,"marker_board":24,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0.6,"maxBoundaryClearanceM":16.3,"rule":"every footprint point >=0.5 m outside
+wrote data/silverstone-circuit-buildings.json (28375 bytes)
+wrote data/silverstone-circuit-terrain.json (508772 bytes)
+wrote data/silverstone-circuit-trees.json (110333 bytes)
+wrote data/silverstone-circuit-trackside.json (51931 bytes)
+per-track commit skipped for silverstone-circuit: Command failed: git add data/ && git commit -m "Make3D outputs: silverstone-circuit [skip ci]" && git push
+Make3D complete for silverstone-circuit: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

@@ -1,0 +1,96 @@
+[
+  {
+    "classifier": {
+      "greenMax": 13,
+      "brightMin": 30,
+      "brightMax": 150,
+      "warmMax": 9999,
+      "satMax": 9999
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "headline width 22 outside 10..18 m"
+      ],
+      "metrics": {
+        "headlineWidthM": 22,
+        "validSites": 46,
+        "nAttempted": 120,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.0119,
+        "laps": {
+          "racing": 48.98,
+          "sigma20": 50.08,
+          "sigma5": 51.87
+        }
+      },
+      "score": -10
+    },
+    "vlmPass": false,
+    "score": -40
+  },
+  {
+    "classifier": {
+      "greenMax": 18,
+      "brightMin": 18,
+      "brightMax": 140,
+      "warmMax": 9999,
+      "satMax": 9999
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "headline width 19.5 outside 10..18 m"
+      ],
+      "metrics": {
+        "headlineWidthM": 19.5,
+        "validSites": 46,
+        "nAttempted": 120,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.0114,
+        "laps": {
+          "racing": 48.73,
+          "sigma20": 50.01,
+          "sigma5": 51.72
+        }
+      },
+      "score": -10
+    },
+    "vlmPass": false,
+    "score": -40
+  },
+  {
+    "classifier": {
+      "greenMax": 13,
+      "brightMin": 30,
+      "brightMax": 150,
+      "warmMax": 9999,
+      "satMax": 20
+    },
+    "gates": {
+      "pass": true,
+      "reasons": [],
+      "metrics": {
+        "headlineWidthM": 12.5,
+        "validSites": 110,
+        "nAttempted": 124,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.0093,
+        "laps": {
+          "racing": 49.99,
+          "sigma20": 51.46,
+          "sigma5": 52.26
+        }
+      },
+      "score": 94
+    },
+    "vlmPass": true,
+    "score": 104
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "classifier": {
+    "greenMax": 18,
+    "brightMin": 18,
+    "brightMax": 140,
+    "warmMax": 9999,
+    "satMax": 9999
+  },
+  "gates": {
+    "pass": false,
+    "reasons": [
+      "headline width 22.5 outside 10..18 m",
+      "too few valid width sites (14/119)"
+    ],
+    "metrics": {
+      "headlineWidthM": 22.5,
+      "validSites": 14,
+      "nAttempted": 119,
+      "turn_metresRaw": 360,
+      "turn_sigma20": 360,
+      "turn_sigma5": 360,
+      "lenRatio": 1.0152,
+      "laps": {
+        "racing": 52.32,
+        "sigma20": 54.54,
+        "sigma5": 56.66
+      }
+    },
+    "score": -20
+  },
+  "vlmPass": false,
+  "score": -50
+}

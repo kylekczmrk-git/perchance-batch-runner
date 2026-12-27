@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "source": "vlm",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "verdicts": [
+    {
+      "file": "pipeline-work/circuit-gilles-villeneuve/qa-width-straight-median.png",
+      "tick_on_tarmac": true,
+      "confidence": 0.95,
+      "note": "The tick line is clearly on the paved surface, centered within the track, not on grass or apron."
+    },
+    {
+      "file": "pipeline-work/circuit-gilles-villeneuve/qa-overlay.png",
+      "overlay_tracks_ribbon": true,
+      "confidence": 0.95,
+      "note": "Overlay follows track closely with no visible folds or off-track excursions."
+    }
+  ]
+}

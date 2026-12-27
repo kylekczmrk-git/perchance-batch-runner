@@ -1,0 +1,61 @@
+{
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "photos": [
+    {
+      "title": "File:Imprezacastle.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Imprezacastle.jpg"
+    },
+    {
+      "title": "File:Miedecke-NASCAR.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Miedecke-NASCAR.jpg"
+    },
+    {
+      "title": "File:QRturn1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:QRturn1.jpg"
+    },
+    {
+      "title": "File:V8 Supercar start 2011.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:V8_Supercar_start_2011.jpg"
+    },
+    {
+      "title": "File:Queensland Raceway - Formula eXtreme Australia 2012.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Queensland_Raceway_-_Formula_eXtreme_Australia_2012.jpg"
+    },
+    {
+      "title": "File:Ford Capri at Queensland Raceway.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ford_Capri_at_Queensland_Raceway.jpg"
+    }
+  ],
+  "sheet": "scaleup-reports/queensland-raceway/contact-photos.png",
+  "sat": "scaleup-reports/queensland-raceway/sat-contact.png",
+  "photoVlm": {
+    "archetypes": [
+      "pitgarage",
+      "paddock",
+      "grandstand"
+    ],
+    "roof_types": {
+      "pitgarage": "flat",
+      "paddock": "flat",
+      "grandstand": "pitched"
+    },
+    "pit_side": "left",
+    "specials": [
+      "gantry",
+      "armco",
+      "tyre_wall",
+      "fence",
+      "hoarding"
+    ],
+    "confidence": 0.95,
+    "note": "Pit garages and paddock visible on left; grandstand on right; safety barriers present."
+  },
+  "satVlm": {
+    "has_pit_strip": false,
+    "pit_strip_long_sheds": 0,
+    "paddock_blocks": 0,
+    "surrounding": "farmland",
+    "confidence": 0.95,
+    "note": "No visible pit strip or paddock infrastructure."
+  }
+}

@@ -1,0 +1,32 @@
+=== run-make3d.mjs TRACK_ID=hidden-valley-raceway exit=0 ===
+=== fetch-buildings (hidden-valley-raceway) ===
+[page:error] Failed to load resource: the server responded with a status of 504 (Gateway Time-out)
+fetch-buildings ok: {"path":"src/data/hidden-valley-raceway-buildings.json","count":36,"stats":{"heightTag":0,"levels":0,"estimated":36,"skippedFar":6,"skippedSmall":0,"relations":0,"clippedBuildings":0,"droppedTrackOverlap":0,"droppedClipPieces":0},"sample":[{"poly":[[-45.9,-185.4],[77.3,-128.5],[81.6,-137.9],[84,-136
+=== fetch-terrain (hidden-valley-raceway) ===
+fetch-terrain ok: {"path":"src/data/hidden-valley-raceway-terrain.json","bytes":313126,"nx":285,"ny":235,"datumM":9.7,"profileRangeM":[-1.45,8.3],"maxGradePct":5,"gridRangeM":[-10.6,26.1],"profileEvery100m":[-0.5,-0.5,-0.6,-0.7,-0.8,-0.9,-1.2,-1.4,-0.8,-0.1,0,-0.5,0,1.7,2.6,3.3,6.4,8.2,7.8,5.8,4,4.2,4.7,5.3,4.1,1.4,0
+=== fetch-trees (hidden-valley-raceway) ===
+fetch-trees ok: {"path":"src/data/hidden-valley-raceway-trees.json","count":600,"archCounts":{"pine":99,"spruce":65,"sparse":23,"maple":102,"birch":60,"cedar":32,"poplar":27,"oak":84,"old-oak":38,"fir":70},"heightRangeM":[10.4,33.7],"candidates":4510,"forestCells":605,"excludedTrack":4,"excludedBuildings":1,"trunca
+=== fetch-trackside (hidden-valley-raceway) ===
+pit sign: -1 (garages right)
+fetch-trackside ok: {"path":"src/data/hidden-valley-raceway-trackside.json","counts":{"tyre_stack":60,"cone":6,"marshal_post":6,"armco":230,"fence":64,"hoarding":37,"marker_board":16,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0,"maxBoundaryClearanceM":16.2,"rule":"every footprint point >=0.5 m outside
+wrote data/hidden-valley-raceway-buildings.json (5413 bytes)
+wrote data/hidden-valley-raceway-terrain.json (313126 bytes)
+wrote data/hidden-valley-raceway-trees.json (41573 bytes)
+wrote data/hidden-valley-raceway-trackside.json (40273 bytes)
+per-track commit skipped for hidden-valley-raceway: Command failed: git add data/ && git commit -m "Make3D outputs: hidden-valley-raceway [skip ci]" && git push
+Make3D complete for hidden-valley-raceway: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

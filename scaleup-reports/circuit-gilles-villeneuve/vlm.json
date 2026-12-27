@@ -1,0 +1,60 @@
+{
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "photos": [
+    {
+      "title": "File:Circuit Gilles Villeneuve NAPA 200.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Circuit_Gilles_Villeneuve_NAPA_200.JPG"
+    },
+    {
+      "title": "File:2017 FIA Masters Historic Formula One Championship, Circuit Gilles Villeneuve (37995408314).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2017_FIA_Masters_Historic_Formula_One_Championship,_Circuit_Gilles_Villeneuve_(37995408314).jpg"
+    },
+    {
+      "title": "File:2017 FIA Masters Historic Formula One Championship, Circuit Gilles Villeneuve (38679799632).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2017_FIA_Masters_Historic_Formula_One_Championship,_Circuit_Gilles_Villeneuve_(38679799632).jpg"
+    },
+    {
+      "title": "File:Circuit Gilles-Villeneuve1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Circuit_Gilles-Villeneuve1.JPG"
+    },
+    {
+      "title": "File:L'Espace Paddock Pit Garages.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:L%27Espace_Paddock_Pit_Garages.jpg"
+    },
+    {
+      "title": "File:Circuit Gilles Villeneuve, Montreal.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Circuit_Gilles_Villeneuve,_Montreal.jpg"
+    }
+  ],
+  "sheet": "scaleup-reports/circuit-gilles-villeneuve/contact-photos.png",
+  "sat": "scaleup-reports/circuit-gilles-villeneuve/sat-contact.png",
+  "photoVlm": {
+    "archetypes": [
+      "pitgarage",
+      "paddock",
+      "grandstand"
+    ],
+    "roof_types": {
+      "pitgarage": "flat",
+      "grandstand": "pitched"
+    },
+    "pit_side": "left",
+    "specials": [
+      "gantry",
+      "armco",
+      "tyre_wall",
+      "fence",
+      "hoarding"
+    ],
+    "confidence": 0.95,
+    "note": "Pitgarage with flat roof, grandstand with pitched roof, paddock area visible, gantry over track, armco and tyre wall barriers, fence and hoarding present."
+  },
+  "satVlm": {
+    "has_pit_strip": false,
+    "pit_strip_long_sheds": 0,
+    "paddock_blocks": 0,
+    "surrounding": "woodland",
+    "confidence": 1,
+    "note": "No motorsport circuit features visible."
+  }
+}

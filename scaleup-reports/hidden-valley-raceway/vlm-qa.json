@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "source": "vlm",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "verdicts": [
+    {
+      "file": "pipeline-work/hidden-valley-raceway/qa-width-straight-median.png",
+      "tick_on_tarmac": true,
+      "confidence": 0.95,
+      "note": "Tick line is clearly on dark paved surface, not grass or apron."
+    },
+    {
+      "file": "pipeline-work/hidden-valley-raceway/qa-overlay.png",
+      "overlay_tracks_ribbon": true,
+      "confidence": 0.95,
+      "note": "Overlay follows track precisely with no folds or off-track excursions."
+    }
+  ]
+}

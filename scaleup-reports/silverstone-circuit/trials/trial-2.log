@@ -1,0 +1,30 @@
+=== run-pipeline.mjs TRACK_ID=silverstone-circuit exit=0 ===
+[page:error] Failed to load resource: the server responded with a status of 504 (Gateway Time-out)
+wrote pipeline-work/silverstone-circuit/acc.json (194963 bytes)
+wrote pipeline-work/silverstone-circuit/centreline-plan-stageA.json (42372 bytes)
+wrote pipeline-work/silverstone-circuit/registration.json (558 bytes)
+wrote pipeline-work/silverstone-circuit/width-measurements.json (33010 bytes)
+wrote pipeline-work/silverstone-circuit/nsx-racing-line.json (429115 bytes)
+wrote data/silverstone-circuit-simulation.json (1160138 bytes)
+wrote pipeline-work/silverstone-circuit/qa-overlay.png (4402678 bytes)
+wrote pipeline-work/silverstone-circuit/qa-start-crop.png (1058519 bytes)
+wrote pipeline-work/silverstone-circuit/qa-width-median.png (651085 bytes)
+wrote pipeline-work/silverstone-circuit/qa-width-straight-median.png (651085 bytes)
+wrote pipeline-work/silverstone-circuit/qa-width-widest.png (538464 bytes)
+RESULT {"trackId":"silverstone-circuit","bundlePath":"src/data/silverstone-circuit-simulation.json","cycleLengthM":5890,"directionWord":"anticlockwise","turnDegRaw":360,"startSource":"pit-lane midpoint projection (median of 138 pit-way nodes within 60m)","startLL":{"lat":52.071,"lon":-1.016},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.262,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0]]},"snap":{"medianAbsM":1.36,"maxAbsM":4.44,"nullFrac":0.262},"centringRmsM":1.36,"width":{"attempted":294,"valid":187,"headline":17.5,"straightN":122,"cornerN":65,"exclusions":{"width>32":14,"no sustained edge":23,"centre not asphalt":69,"width<6":1}},"laps":{"sigma20":121.66,"sigma5":126.68,"racingLine":114.01,"referenceSigma20":104.03},"qaFiles":["src/tools/track-pipeline/work/silverstone-circuit/qa-overlay.png","src/tools/track-pipeline/work/silverstone-circuit/qa-start-crop.png","src/tools/track-pipeline/work/silverstone-circuit/qa-width-median.png","src/tools/track-pipeline/work/silverstone-circuit/qa-width-straight-median.png","src/tools/track-pipeline/work/silverstone-circuit/qa-width-widest.png"],"verification":{"turnMetresRaw":360,"turnSmoothed5":360,"turnSigma5_5":360,"directionWord":"anticlockwise","s0LatLon":{"lat":52.07137450250945,"lon":-1.0159527656758478},"startLL":{"lat":52.071377275086505,"lon":-1.015959186622179},"hasNote":true,"headline":17.5,"laps":{"centrelineSigma5":{"lengthM":5874,"lapTimeS":126.68,"sectorTimesS":[43.46,43.02,40.2]},"racingLine":{"lengthM":5857,"lapTimeS":114.01,"sectorTimesS":[38.03,38.55,37.43]},"bundleSigma20":{"lengthM":5814,"lapTimeS":121.66,"sectorTimesS":[41.78,41.9,37.98]}},"tokensLeft":false}}
+per-track commit skipped for silverstone-circuit: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: silverstone-circuit [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

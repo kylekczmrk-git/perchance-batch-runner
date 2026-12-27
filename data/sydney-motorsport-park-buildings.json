@@ -1,0 +1,823 @@
+{
+  "meta": {
+    "trackId": "sydney-motorsport-park",
+    "source": "osm-extruded (option 2 prototype) — footprints+heights from OpenStreetMap, extruded client-side in RT3",
+    "generated": "2026-12-27",
+    "attribution": "© OpenStreetMap contributors",
+    "frame": {
+      "lat0": -33.8059421,
+      "lon0": 150.8708038,
+      "kx": 92395,
+      "ky": 111195
+    },
+    "nearTrackM": 260,
+    "buildingCount": 25,
+    "heightStats": {
+      "heightTag": 0,
+      "levels": 2,
+      "estimated": 23,
+      "skippedFar": 30,
+      "skippedSmall": 0,
+      "relations": 0,
+      "clippedBuildings": 0,
+      "droppedTrackOverlap": 0,
+      "droppedClipPieces": 0
+    },
+    "trackBoundaryRule": "every footprint kept >= 2 m clear of the measured track boundary (centreline ± widthProfileClampedM/2); footprints crossing it are clipped to a 4 m buffer (polygon-clipping difference vs the buffered ribbon) or dropped if clipping is unavailable/failed; every kept piece is re-checked against the margin",
+    "trackMarginM": 2,
+    "clipMarginM": 4,
+    "altSourceOption3": "Cesium OSM Buildings (Cesium ion asset 96188) can replace this source; renderer consumes {poly,h,kind} in bundle local metres either way",
+    "texturePass": "vlm-photo-informed",
+    "vlmPhoto": {
+      "archetypes": [
+        "pitgarage",
+        "paddock",
+        "grandstand"
+      ],
+      "roof_types": {
+        "pitgarage": "flat",
+        "house": "flat",
+        "barn": "flat"
+      },
+      "pit_side": "left",
+      "specials": [
+        "gantry",
+        "armco",
+        "tyre_wall",
+        "fence",
+        "hoarding"
+      ],
+      "confidence": 0.95,
+      "note": "pitgarage and grandstand visible with flat roofs; tyre wall and armco barriers present."
+    },
+    "vlmSat": {
+      "has_pit_strip": true,
+      "pit_strip_long_sheds": 2,
+      "paddock_blocks": 3,
+      "surrounding": "mixed",
+      "confidence": 0.95,
+      "note": "Pit lane visible with sheds; paddock blocks near track; mixed grass and dirt terrain."
+    }
+  },
+  "buildings": [
+    {
+      "poly": [
+        [
+          -334.5,
+          215.5
+        ],
+        [
+          -335.6,
+          218.7
+        ],
+        [
+          -340,
+          219.2
+        ],
+        [
+          -343.1,
+          212.8
+        ],
+        [
+          -348.9,
+          219
+        ],
+        [
+          -349.7,
+          221.5
+        ],
+        [
+          -343.2,
+          223.3
+        ],
+        [
+          -339.7,
+          231
+        ],
+        [
+          -319,
+          235
+        ],
+        [
+          -319.7,
+          237.8
+        ],
+        [
+          -308.8,
+          242.6
+        ],
+        [
+          -303.3,
+          242.6
+        ],
+        [
+          -302.6,
+          240.1
+        ],
+        [
+          -285.6,
+          244.8
+        ],
+        [
+          -282.2,
+          241.8
+        ],
+        [
+          -284.4,
+          233.7
+        ],
+        [
+          -328.7,
+          220.2
+        ],
+        [
+          -332.3,
+          216.4
+        ]
+      ],
+      "h": 4.4,
+      "kind": "pitgarage",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -236.4,
+          247.4
+        ],
+        [
+          -234.3,
+          258.1
+        ],
+        [
+          -229.2,
+          257
+        ],
+        [
+          -227.9,
+          263.6
+        ],
+        [
+          -25.2,
+          222.6
+        ],
+        [
+          -23.3,
+          217.9
+        ],
+        [
+          -17,
+          216.7
+        ],
+        [
+          -19.7,
+          203.7
+        ]
+      ],
+      "h": 4.4,
+      "kind": "pitgarage",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -95.8,
+          311.9
+        ],
+        [
+          36.8,
+          284.8
+        ],
+        [
+          36,
+          280.7
+        ],
+        [
+          32.1,
+          261.8
+        ],
+        [
+          -100.5,
+          288.8
+        ],
+        [
+          -99.9,
+          292
+        ]
+      ],
+      "h": 7,
+      "kind": "paddock",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -4,
+          207.3
+        ],
+        [
+          -0.1,
+          218.3
+        ],
+        [
+          11.4,
+          214.2
+        ],
+        [
+          7.5,
+          203.2
+        ]
+      ],
+      "h": 5,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -289.2,
+          187.5
+        ],
+        [
+          -287.3,
+          198.6
+        ],
+        [
+          -272.1,
+          196
+        ],
+        [
+          -274,
+          185
+        ]
+      ],
+      "h": 5,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -25.6,
+          352.1
+        ],
+        [
+          -7.3,
+          348.8
+        ],
+        [
+          -9,
+          339.2
+        ],
+        [
+          -27.3,
+          342.5
+        ]
+      ],
+      "h": 5,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -151.4,
+          383.7
+        ],
+        [
+          -129.8,
+          376.8
+        ],
+        [
+          -134.3,
+          362.8
+        ],
+        [
+          -155.9,
+          369.7
+        ]
+      ],
+      "h": 5,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -132.8,
+          162.6
+        ],
+        [
+          -92.5,
+          154.3
+        ],
+        [
+          -89.4,
+          169.2
+        ],
+        [
+          -53.2,
+          161.7
+        ],
+        [
+          -59.4,
+          131.7
+        ],
+        [
+          -135.9,
+          147.5
+        ]
+      ],
+      "h": 7,
+      "kind": "paddock",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -6.5,
+          410.4
+        ],
+        [
+          -22,
+          412.8
+        ],
+        [
+          -14.2,
+          462.7
+        ],
+        [
+          1.3,
+          460.3
+        ],
+        [
+          0.1,
+          452.6
+        ],
+        [
+          47.7,
+          445.2
+        ],
+        [
+          48.6,
+          451.3
+        ],
+        [
+          64.9,
+          448.8
+        ],
+        [
+          56.8,
+          397.2
+        ],
+        [
+          41.1,
+          399.6
+        ],
+        [
+          45.8,
+          429.1
+        ],
+        [
+          -2.4,
+          436.6
+        ]
+      ],
+      "h": 7,
+      "kind": "paddock",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          15.1,
+          416.2
+        ],
+        [
+          19,
+          415.6
+        ],
+        [
+          21.8,
+          432.9
+        ],
+        [
+          24.7,
+          432.4
+        ],
+        [
+          21.9,
+          414.9
+        ],
+        [
+          24.2,
+          414.5
+        ],
+        [
+          23.3,
+          409
+        ],
+        [
+          14.2,
+          410.5
+        ],
+        [
+          14.8,
+          414.7
+        ]
+      ],
+      "h": 4.6,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          218.4,
+          348.1
+        ],
+        [
+          199.7,
+          351.2
+        ],
+        [
+          208,
+          402.8
+        ],
+        [
+          226.8,
+          399.7
+        ],
+        [
+          226.5,
+          397.6
+        ]
+      ],
+      "h": 7,
+      "kind": "paddock",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          536.2,
+          242.7
+        ],
+        [
+          537.9,
+          242
+        ],
+        [
+          541.4,
+          250.3
+        ],
+        [
+          528,
+          255.8
+        ],
+        [
+          525.7,
+          245.3
+        ],
+        [
+          535.6,
+          241.3
+        ]
+      ],
+      "h": 5,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          454.3,
+          -210
+        ],
+        [
+          456.9,
+          -209.9
+        ],
+        [
+          463.7,
+          -216.2
+        ],
+        [
+          453.7,
+          -226.7
+        ],
+        [
+          446.9,
+          -220
+        ],
+        [
+          447.2,
+          -217.5
+        ]
+      ],
+      "h": 5,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          105.8,
+          -407.9
+        ],
+        [
+          120.3,
+          -411.4
+        ],
+        [
+          118.2,
+          -420.2
+        ],
+        [
+          103.7,
+          -416.8
+        ]
+      ],
+      "h": 5,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -131.7,
+          -147.8
+        ],
+        [
+          -117.5,
+          -152.2
+        ],
+        [
+          -121.6,
+          -176.5
+        ],
+        [
+          -136.1,
+          -174.1
+        ]
+      ],
+      "h": 5,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          778.1,
+          232
+        ],
+        [
+          795.9,
+          229
+        ],
+        [
+          787.1,
+          177.9
+        ],
+        [
+          769.3,
+          181
+        ]
+      ],
+      "h": 7.7,
+      "kind": "industrial",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          218.4,
+          348.1
+        ],
+        [
+          254.7,
+          342.2
+        ],
+        [
+          262.4,
+          389.6
+        ],
+        [
+          246.3,
+          392.3
+        ],
+        [
+          245.4,
+          387.1
+        ],
+        [
+          230.6,
+          389.5
+        ],
+        [
+          231.8,
+          396.8
+        ],
+        [
+          226.5,
+          397.6
+        ]
+      ],
+      "h": 7,
+      "kind": "paddock",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -212.8,
+          201.8
+        ],
+        [
+          -142.6,
+          187.2
+        ],
+        [
+          -144,
+          180.5
+        ],
+        [
+          -214.2,
+          195.1
+        ]
+      ],
+      "h": 5.6,
+      "kind": "barn",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -104.4,
+          179.4
+        ],
+        [
+          -34.2,
+          164.8
+        ],
+        [
+          -35.6,
+          158.1
+        ],
+        [
+          -105.7,
+          172.6
+        ]
+      ],
+      "h": 5.6,
+      "kind": "barn",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -330.6,
+          -116.8
+        ],
+        [
+          -325.2,
+          -116
+        ],
+        [
+          -324.4,
+          -121.4
+        ],
+        [
+          -329.8,
+          -122.2
+        ]
+      ],
+      "h": 5,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          167,
+          358.3
+        ],
+        [
+          166.4,
+          354.8
+        ],
+        [
+          172.4,
+          353.8
+        ],
+        [
+          173,
+          357.3
+        ]
+      ],
+      "h": 7,
+      "kind": "service",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -188.2,
+          -437.8
+        ],
+        [
+          -166.4,
+          -441.6
+        ],
+        [
+          -167.6,
+          -448.5
+        ],
+        [
+          -189.4,
+          -444.7
+        ]
+      ],
+      "h": 5,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -190,
+          -446.6
+        ],
+        [
+          -181.9,
+          -448.2
+        ],
+        [
+          -183.6,
+          -457
+        ],
+        [
+          -191.7,
+          -455.4
+        ]
+      ],
+      "h": 5,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -193.3,
+          -450.6
+        ],
+        [
+          -196,
+          -467.2
+        ],
+        [
+          -205.6,
+          -465.6
+        ],
+        [
+          -202.8,
+          -449
+        ]
+      ],
+      "h": 7,
+      "kind": "roof",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          -9.7,
+          177.5
+        ],
+        [
+          -3.8,
+          171.1
+        ],
+        [
+          -1.2,
+          173.2
+        ],
+        [
+          1.4,
+          170.2
+        ],
+        [
+          -8.8,
+          161.8
+        ],
+        [
+          -17,
+          172.1
+        ]
+      ],
+      "h": 5,
+      "kind": "house",
+      "src": "shape-classified"
+    }
+  ]
+}

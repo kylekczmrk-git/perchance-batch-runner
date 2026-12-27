@@ -1,0 +1,29 @@
+=== run-pipeline.mjs TRACK_ID=townsville-street-circuit exit=0 ===
+wrote pipeline-work/townsville-street-circuit/acc.json (22335 bytes)
+wrote pipeline-work/townsville-street-circuit/centreline-plan-stageA.json (11030 bytes)
+wrote pipeline-work/townsville-street-circuit/registration.json (559 bytes)
+wrote pipeline-work/townsville-street-circuit/width-measurements.json (15938 bytes)
+wrote pipeline-work/townsville-street-circuit/nsx-racing-line.json (210747 bytes)
+wrote data/townsville-street-circuit-simulation.json (567947 bytes)
+wrote pipeline-work/townsville-street-circuit/qa-overlay.png (2445620 bytes)
+wrote pipeline-work/townsville-street-circuit/qa-start-crop.png (575037 bytes)
+wrote pipeline-work/townsville-street-circuit/qa-width-median.png (340854 bytes)
+wrote pipeline-work/townsville-street-circuit/qa-width-straight-median.png (315015 bytes)
+wrote pipeline-work/townsville-street-circuit/qa-width-widest.png (348926 bytes)
+RESULT {"trackId":"townsville-street-circuit","bundlePath":"src/data/townsville-street-circuit-simulation.json","cycleLengthM":2880,"directionWord":"clockwise","turnDegRaw":-360,"startSource":"pit-lane midpoint projection (median of 28 pit-way nodes within 60m)","startLL":{"lat":-19.272,"lon":146.813},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.398,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0]]},"snap":{"medianAbsM":5.84,"maxAbsM":16.98,"nullFrac":0.398},"centringRmsM":5.84,"width":{"attempted":145,"valid":68,"headline":18,"straightN":49,"cornerN":19,"exclusions":{"no sustained edge":53,"centre not asphalt":18,"width>32":5,"width<6":1}},"laps":{"sigma20":72.44,"sigma5":76.9,"racingLine":70.94,"referenceSigma20":61.93},"qaFiles":["src/tools/track-pipeline/work/townsville-street-circuit/qa-overlay.png","src/tools/track-pipeline/work/townsville-street-circuit/qa-start-crop.png","src/tools/track-pipeline/work/townsville-street-circuit/qa-width-median.png","src/tools/track-pipeline/work/townsville-street-circuit/qa-width-straight-median.png","src/tools/track-pipeline/work/townsville-street-circuit/qa-width-widest.png"],"verification":{"turnMetresRaw":-360,"turnSmoothed5":-360,"turnSigma5_5":-360,"directionWord":"clockwise","s0LatLon":{"lat":-19.271659894340758,"lon":146.81319840998998},"startLL":{"lat":-19.27169443834343,"lon":146.81317994582167},"hasNote":true,"headline":18,"laps":{"centrelineSigma5":{"lengthM":2883,"lapTimeS":76.9,"sectorTimesS":[25.17,29.7,22.03]},"racingLine":{"lengthM":2904,"lapTimeS":70.94,"sectorTimesS":[23.64,25.8,21.5]},"bundleSigma20":{"lengthM":2823,"lapTimeS":72.44,"sectorTimesS":[24.6,28.05,19.79]}},"tokensLeft":false}}
+per-track commit skipped for townsville-street-circuit: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: townsville-street-circuit [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

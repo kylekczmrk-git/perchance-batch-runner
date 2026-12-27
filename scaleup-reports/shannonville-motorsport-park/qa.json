@@ -1,0 +1,7 @@
+{
+  "status": "blocked",
+  "trackId": "shannonville-motorsport-park",
+  "reason": "T1-T9 QA blocked: sigma5 turn total 0 deg != 360; sigma5/sigma20 length ratio 1.0229",
+  "finishedAt": "2026-12-27T15:50:32.201Z",
+  "runId": "52132562986"
+}

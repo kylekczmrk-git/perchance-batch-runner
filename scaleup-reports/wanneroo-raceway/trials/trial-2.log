@@ -1,0 +1,29 @@
+=== run-pipeline.mjs TRACK_ID=wanneroo-raceway exit=0 ===
+wrote pipeline-work/wanneroo-raceway/acc.json (37231 bytes)
+wrote pipeline-work/wanneroo-raceway/centreline-plan-stageA.json (8257 bytes)
+wrote pipeline-work/wanneroo-raceway/registration.json (567 bytes)
+wrote pipeline-work/wanneroo-raceway/width-measurements.json (15311 bytes)
+wrote pipeline-work/wanneroo-raceway/nsx-racing-line.json (182045 bytes)
+wrote data/wanneroo-raceway-simulation.json (485258 bytes)
+wrote pipeline-work/wanneroo-raceway/qa-overlay.png (2832425 bytes)
+wrote pipeline-work/wanneroo-raceway/qa-start-crop.png (643181 bytes)
+wrote pipeline-work/wanneroo-raceway/qa-width-median.png (333555 bytes)
+wrote pipeline-work/wanneroo-raceway/qa-width-straight-median.png (333555 bytes)
+wrote pipeline-work/wanneroo-raceway/qa-width-widest.png (371264 bytes)
+RESULT {"trackId":"wanneroo-raceway","bundlePath":"src/data/wanneroo-raceway-simulation.json","cycleLengthM":2460,"directionWord":"anticlockwise","turnDegRaw":360,"startSource":"pit-lane midpoint projection (median of 37 pit-way nodes within 60m)","startLL":{"lat":-31.662,"lon":115.786},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.821,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[2411,0]]},"snap":{"medianAbsM":2.2,"maxAbsM":14.96,"nullFrac":0.821},"centringRmsM":2.2,"width":{"attempted":124,"valid":110,"headline":12.5,"straightN":77,"cornerN":33,"exclusions":{"centre not asphalt":10,"width<6":1,"width>32":3}},"laps":{"sigma20":51.46,"sigma5":52.26,"racingLine":49.99,"referenceSigma20":43.87},"qaFiles":["src/tools/track-pipeline/work/wanneroo-raceway/qa-overlay.png","src/tools/track-pipeline/work/wanneroo-raceway/qa-start-crop.png","src/tools/track-pipeline/work/wanneroo-raceway/qa-width-median.png","src/tools/track-pipeline/work/wanneroo-raceway/qa-width-straight-median.png","src/tools/track-pipeline/work/wanneroo-raceway/qa-width-widest.png"],"verification":{"turnMetresRaw":360,"turnSmoothed5":360,"turnSigma5_5":360,"directionWord":"anticlockwise","s0LatLon":{"lat":-31.662411265484728,"lon":115.78641401923731},"startLL":{"lat":-31.66241558378513,"lon":115.78641866701271},"hasNote":true,"headline":12.5,"laps":{"centrelineSigma5":{"lengthM":2464,"lapTimeS":52.26,"sectorTimesS":[18.1,18.66,15.5]},"racingLine":{"lengthM":2480,"lapTimeS":49.99,"sectorTimesS":[16.73,17.95,15.31]},"bundleSigma20":{"lengthM":2442,"lapTimeS":51.46,"sectorTimesS":[18.09,18.51,14.86]}},"tokensLeft":false}}
+per-track commit skipped for wanneroo-raceway: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: wanneroo-raceway [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

@@ -421,6 +421,28 @@
       }
     },
     {
+      "id": "calabogie-motorsports-park",
+      "label": "Calabogie Motorsports Park",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 45.3041886,
+        "lon0": -76.6720383,
+        "kx": 78208,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass-generic",
+        "vlmVerified": false,
+        "metrics": {
+          "buildCount": 5,
+          "propCount": 597,
+          "treeCount": 674,
+          "clearanceM": 23.7,
+          "gantries": 0
+        }
+      }
+    },
+    {
       "id": "canadian-tire-motorsport-park",
       "label": "Canadian Tire Motorsport Park",
       "make3d": true,
@@ -561,6 +583,28 @@
         "lon0": -9.3937976,
         "kx": 86718,
         "ky": 111195
+      }
+    },
+    {
+      "id": "circuit-gilles-villeneuve",
+      "label": "Circuit Gilles Villeneuve",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 45.5047885,
+        "lon0": -73.526455,
+        "kx": 77931,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": true,
+        "metrics": {
+          "buildCount": 40,
+          "propCount": 451,
+          "treeCount": 2500,
+          "clearanceM": 3.33,
+          "gantries": 0
+        }
       }
     },
     {
@@ -748,6 +792,28 @@
         "lon0": -0.7598687,
         "kx": 70189,
         "ky": 111195
+      }
+    },
+    {
+      "id": "hidden-valley-raceway",
+      "label": "Hidden Valley Raceway",
+      "make3d": true,
+      "satFrame": {
+        "lat0": -12.4473793,
+        "lon0": 130.9070523,
+        "kx": 108581,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": true,
+        "metrics": {
+          "buildCount": 36,
+          "propCount": 423,
+          "treeCount": 600,
+          "clearanceM": 6.2,
+          "gantries": 0
+        }
       }
     },
     {
@@ -1026,6 +1092,28 @@
       }
     },
     {
+      "id": "queensland-raceway",
+      "label": "Queensland Raceway",
+      "make3d": true,
+      "satFrame": {
+        "lat0": -27.6907069,
+        "lon0": 152.6528577,
+        "kx": 98460,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": true,
+        "metrics": {
+          "buildCount": 18,
+          "propCount": 366,
+          "treeCount": 26,
+          "clearanceM": 15.44,
+          "gantries": 0
+        }
+      }
+    },
+    {
       "id": "red-bull-ring",
       "label": "Red Bull Ring",
       "make3d": true,
@@ -1114,6 +1202,28 @@
       }
     },
     {
+      "id": "silverstone-circuit",
+      "label": "Silverstone Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 52.0718475,
+        "lon0": -1.0160959,
+        "kx": 68349,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": true,
+        "metrics": {
+          "buildCount": 208,
+          "propCount": 555,
+          "treeCount": 1625,
+          "clearanceM": 3.89,
+          "gantries": 0
+        }
+      }
+    },
+    {
       "id": "slovakia-ring",
       "label": "Slovakia Ring",
       "make3d": true,
@@ -1155,6 +1265,50 @@
         "lon0": -82.631121,
         "kx": 98391,
         "ky": 111195
+      }
+    },
+    {
+      "id": "sydney-motorsport-park",
+      "label": "Sydney Motorsport Park",
+      "make3d": true,
+      "satFrame": {
+        "lat0": -33.8059421,
+        "lon0": 150.8708038,
+        "kx": 92395,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": true,
+        "metrics": {
+          "buildCount": 25,
+          "propCount": 498,
+          "treeCount": 754,
+          "clearanceM": 11.47,
+          "gantries": 0
+        }
+      }
+    },
+    {
+      "id": "symmons-plains-raceway",
+      "label": "Symmons Plains Raceway",
+      "make3d": true,
+      "satFrame": {
+        "lat0": -41.6590223,
+        "lon0": 147.2520551,
+        "kx": 83075,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": true,
+        "metrics": {
+          "buildCount": 11,
+          "propCount": 303,
+          "treeCount": 711,
+          "clearanceM": 3.45,
+          "gantries": 0
+        }
       }
     },
     {
@@ -1221,6 +1375,28 @@
         "lon0": -79.2063364,
         "kx": 89312,
         "ky": 111195
+      }
+    },
+    {
+      "id": "wanneroo-raceway",
+      "label": "Wanneroo Raceway",
+      "make3d": true,
+      "satFrame": {
+        "lat0": -31.6646055,
+        "lon0": 115.7894041,
+        "kx": 94642,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": true,
+        "metrics": {
+          "buildCount": 0,
+          "propCount": 371,
+          "treeCount": 79,
+          "clearanceM": null,
+          "gantries": 0
+        }
       }
     },
     {

@@ -1,0 +1,29 @@
+=== run-pipeline.mjs TRACK_ID=hidden-valley-raceway exit=0 ===
+wrote pipeline-work/hidden-valley-raceway/acc.json (76694 bytes)
+wrote pipeline-work/hidden-valley-raceway/centreline-plan-stageA.json (17705 bytes)
+wrote pipeline-work/hidden-valley-raceway/registration.json (572 bytes)
+wrote pipeline-work/hidden-valley-raceway/width-measurements.json (14533 bytes)
+wrote pipeline-work/hidden-valley-raceway/nsx-racing-line.json (211068 bytes)
+wrote data/hidden-valley-raceway-simulation.json (568298 bytes)
+wrote pipeline-work/hidden-valley-raceway/qa-overlay.png (1937360 bytes)
+wrote pipeline-work/hidden-valley-raceway/qa-start-crop.png (536726 bytes)
+wrote pipeline-work/hidden-valley-raceway/qa-width-median.png (333597 bytes)
+wrote pipeline-work/hidden-valley-raceway/qa-width-straight-median.png (333597 bytes)
+wrote pipeline-work/hidden-valley-raceway/qa-width-widest.png (331709 bytes)
+RESULT {"trackId":"hidden-valley-raceway","bundlePath":"src/data/hidden-valley-raceway-simulation.json","cycleLengthM":2867,"directionWord":"anticlockwise","turnDegRaw":360,"startSource":"pit-lane midpoint projection (median of 35 pit-way nodes within 60m)","startLL":{"lat":-12.449,"lon":130.906},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.532,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[2870,0]]},"snap":{"medianAbsM":5.56,"maxAbsM":16.11,"nullFrac":0.532},"centringRmsM":5.56,"width":{"attempted":145,"valid":23,"headline":23.5,"straightN":14,"cornerN":9,"exclusions":{"no sustained edge":109,"centre not asphalt":5,"width>32":8}},"laps":{"sigma20":62.62,"sigma5":65.05,"racingLine":60.18,"referenceSigma20":53.53},"qaFiles":["src/tools/track-pipeline/work/hidden-valley-raceway/qa-overlay.png","src/tools/track-pipeline/work/hidden-valley-raceway/qa-start-crop.png","src/tools/track-pipeline/work/hidden-valley-raceway/qa-width-median.png","src/tools/track-pipeline/work/hidden-valley-raceway/qa-width-straight-median.png","src/tools/track-pipeline/work/hidden-valley-raceway/qa-width-widest.png"],"verification":{"turnMetresRaw":360,"turnSmoothed5":360,"turnSigma5_5":360,"directionWord":"anticlockwise","s0LatLon":{"lat":-12.449100791673287,"lon":130.90586068844877},"startLL":{"lat":-12.449098265668043,"lon":130.9058655890194},"hasNote":true,"headline":23.5,"laps":{"centrelineSigma5":{"lengthM":2880,"lapTimeS":65.05,"sectorTimesS":[19.01,27.18,18.87]},"racingLine":{"lengthM":2907,"lapTimeS":60.18,"sectorTimesS":[18.41,24.99,16.78]},"bundleSigma20":{"lengthM":2837,"lapTimeS":62.62,"sectorTimesS":[18.98,26.71,16.93]}},"tokensLeft":false}}
+per-track commit skipped for hidden-valley-raceway: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: hidden-valley-raceway [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

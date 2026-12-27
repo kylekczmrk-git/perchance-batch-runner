@@ -1,0 +1,29 @@
+=== run-pipeline.mjs TRACK_ID=calabogie-motorsports-park exit=0 ===
+wrote pipeline-work/calabogie-motorsports-park/acc.json (20146 bytes)
+wrote pipeline-work/calabogie-motorsports-park/centreline-plan-stageA.json (13724 bytes)
+wrote pipeline-work/calabogie-motorsports-park/registration.json (566 bytes)
+wrote pipeline-work/calabogie-motorsports-park/width-measurements.json (23465 bytes)
+wrote pipeline-work/calabogie-motorsports-park/nsx-racing-line.json (364763 bytes)
+wrote data/calabogie-motorsports-park-simulation.json (961575 bytes)
+wrote pipeline-work/calabogie-motorsports-park/qa-overlay.png (2870879 bytes)
+wrote pipeline-work/calabogie-motorsports-park/qa-start-crop.png (859827 bytes)
+wrote pipeline-work/calabogie-motorsports-park/qa-width-median.png (542248 bytes)
+wrote pipeline-work/calabogie-motorsports-park/qa-width-straight-median.png (613057 bytes)
+wrote pipeline-work/calabogie-motorsports-park/qa-width-widest.png (597838 bytes)
+RESULT {"trackId":"calabogie-motorsports-park","bundlePath":"src/data/calabogie-motorsports-park-simulation.json","cycleLengthM":4988,"directionWord":"clockwise","turnDegRaw":-360,"startSource":"pit-lane midpoint projection (median of 20 pit-way nodes within 60m)","startLL":{"lat":45.302,"lon":-76.669},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.887,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[5050,0]]},"snap":{"medianAbsM":6.84,"maxAbsM":13.62,"nullFrac":0.887},"centringRmsM":6.84,"width":{"attempted":249,"valid":7,"headline":25.5,"straightN":4,"cornerN":3,"exclusions":{"no sustained edge":226,"centre not asphalt":12,"width<6":2,"width>32":2}},"laps":{"sigma20":106.89,"sigma5":110.95,"racingLine":103.51,"referenceSigma20":91.6},"qaFiles":["src/tools/track-pipeline/work/calabogie-motorsports-park/qa-overlay.png","src/tools/track-pipeline/work/calabogie-motorsports-park/qa-start-crop.png","src/tools/track-pipeline/work/calabogie-motorsports-park/qa-width-median.png","src/tools/track-pipeline/work/calabogie-motorsports-park/qa-width-straight-median.png","src/tools/track-pipeline/work/calabogie-motorsports-park/qa-width-widest.png"],"verification":{"turnMetresRaw":-360,"turnSmoothed5":-360,"turnSigma5_5":-360,"directionWord":"clockwise","s0LatLon":{"lat":45.30174380819089,"lon":-76.66912672247115},"startLL":{"lat":45.30174473637003,"lon":-76.66913400260948},"hasNote":true,"headline":25.5,"laps":{"centrelineSigma5":{"lengthM":4964,"lapTimeS":110.95,"sectorTimesS":[33.91,43.79,33.25]},"racingLine":{"lengthM":5020,"lapTimeS":103.51,"sectorTimesS":[31.36,40.52,31.63]},"bundleSigma20":{"lengthM":4892,"lapTimeS":106.89,"sectorTimesS":[33.54,42.95,30.41]}},"tokensLeft":false}}
+per-track commit skipped for calabogie-motorsports-park: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: calabogie-motorsports-park [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

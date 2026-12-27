@@ -1,0 +1,7 @@
+{
+  "status": "blocked",
+  "trackId": "adelaide-street-circuit",
+  "reason": "T1-T9 failed all classifier trials",
+  "finishedAt": "2026-12-27T15:57:18.623Z",
+  "runId": "52132562986"
+}

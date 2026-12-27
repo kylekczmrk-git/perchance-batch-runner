@@ -1,0 +1,61 @@
+{
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "photos": [
+    {
+      "title": "File:Wanneroo - March 1985 - 28.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Wanneroo_-_March_1985_-_28.png"
+    },
+    {
+      "title": "File:Wanneroo Mar 1985 011.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Wanneroo_Mar_1985_011.jpg"
+    },
+    {
+      "title": "File:WilliamsInterview (cropped).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:WilliamsInterview_(cropped).jpg"
+    },
+    {
+      "title": "File:Wanneroo - March 1985 - 27.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Wanneroo_-_March_1985_-_27.png"
+    },
+    {
+      "title": "File:WilliamsInterview.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:WilliamsInterview.jpg"
+    },
+    {
+      "title": "File:Wanneroo - March 1985 - 25.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Wanneroo_-_March_1985_-_25.png"
+    }
+  ],
+  "sheet": "scaleup-reports/wanneroo-raceway/contact-photos.png",
+  "sat": "scaleup-reports/wanneroo-raceway/sat-contact.png",
+  "photoVlm": {
+    "archetypes": [
+      "pitgarage",
+      "paddock",
+      "grandstand"
+    ],
+    "roof_types": {
+      "pitgarage": "flat",
+      "house": "flat",
+      "barn": "flat"
+    },
+    "pit_side": "left",
+    "specials": [
+      "gantry",
+      "armco",
+      "tyre_wall",
+      "fence",
+      "hoarding"
+    ],
+    "confidence": 0.95,
+    "note": "Pitgarage and paddock visible with crew and cars; grandstand in background; safety barriers and gantry present."
+  },
+  "satVlm": {
+    "has_pit_strip": false,
+    "pit_strip_long_sheds": 0,
+    "paddock_blocks": 0,
+    "surrounding": "farmland",
+    "confidence": 0.95,
+    "note": "No pit lane or paddock infrastructure visible."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "status": "blocked",
+  "trackId": "phillip-island-grand-prix-circuit",
+  "reason": "T1-T9 QA blocked: headline width 21 outside 10..18 m; too few valid width sites (64/224)",
+  "finishedAt": "2026-12-27T15:51:54.433Z",
+  "runId": "52132562986"
+}

@@ -1,0 +1,7 @@
+{
+  "status": "blocked",
+  "trackId": "mount-panorama-circuit",
+  "reason": "T1-T9 failed all classifier trials",
+  "finishedAt": "2026-12-27T15:51:24.362Z",
+  "runId": "52132562986"
+}

@@ -1,0 +1,33 @@
+=== run-make3d.mjs TRACK_ID=symmons-plains-raceway exit=0 ===
+=== fetch-buildings (symmons-plains-raceway) ===
+[page:error] Failed to load resource: the server responded with a status of 504 (Gateway Time-out)
+[page:error] Failed to load resource: the server responded with a status of 504 ()
+fetch-buildings ok: {"path":"src/data/symmons-plains-raceway-buildings.json","count":11,"stats":{"heightTag":0,"levels":1,"estimated":10,"skippedFar":3,"skippedSmall":0,"relations":0,"clippedBuildings":0,"droppedTrackOverlap":0,"droppedClipPieces":0},"sample":[{"poly":[[-98.7,-199.7],[-93.3,-193.8],[-86.8,-199.6],[-92.
+=== fetch-terrain (symmons-plains-raceway) ===
+fetch-terrain ok: {"path":"src/data/symmons-plains-raceway-terrain.json","bytes":306689,"nx":243,"ny":273,"datumM":164.9,"profileRangeM":[-3.15,4.85],"maxGradePct":5,"gridRangeM":[-7.8,22.4],"profileEvery100m":[0,-0.7,-1.1,-1.6,-1.9,-3.1,-2.4,-1.7,-1.4,0.1,-1,-0.3,0.3,1.5,1.4,4.1,4.9,3.4,2.2,0.1,1.3,2.9,0.5,0.1,0]}
+=== fetch-trees (symmons-plains-raceway) ===
+fetch-trees ok: {"path":"src/data/symmons-plains-raceway-trees.json","count":711,"archCounts":{"oak":112,"pine":117,"birch":77,"fir":88,"maple":113,"old-oak":30,"spruce":73,"sparse":31,"poplar":29,"cedar":41},"heightRangeM":[10.4,33.6],"candidates":4425,"forestCells":711,"excludedTrack":0,"excludedBuildings":0,"tru
+=== fetch-trackside (symmons-plains-raceway) ===
+pit sign: +1 (garages left)
+fetch-trackside ok: {"path":"src/data/symmons-plains-raceway-trackside.json","counts":{"tyre_stack":30,"cone":3,"marshal_post":3,"armco":156,"fence":64,"hoarding":37,"marker_board":6,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0.6,"maxBoundaryClearanceM":16.2,"rule":"every footprint point >=0.5 m outsi
+wrote data/symmons-plains-raceway-buildings.json (2436 bytes)
+wrote data/symmons-plains-raceway-terrain.json (306689 bytes)
+wrote data/symmons-plains-raceway-trees.json (48880 bytes)
+wrote data/symmons-plains-raceway-trackside.json (28904 bytes)
+per-track commit skipped for symmons-plains-raceway: Command failed: git add data/ && git commit -m "Make3D outputs: symmons-plains-raceway [skip ci]" && git push
+Make3D complete for symmons-plains-raceway: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

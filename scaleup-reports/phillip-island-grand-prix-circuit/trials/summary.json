@@ -1,0 +1,101 @@
+[
+  {
+    "classifier": {
+      "greenMax": 13,
+      "brightMin": 30,
+      "brightMax": 150,
+      "warmMax": 9999,
+      "satMax": 9999
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "headline width 21 outside 10..18 m",
+        "too few valid width sites (64/224)"
+      ],
+      "metrics": {
+        "headlineWidthM": 21,
+        "validSites": 64,
+        "nAttempted": 224,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.009,
+        "laps": {
+          "racing": 85.36,
+          "sigma20": 85.85,
+          "sigma5": 87.24
+        }
+      },
+      "score": -20
+    },
+    "vlmPass": false,
+    "score": -50
+  },
+  {
+    "classifier": {
+      "greenMax": 18,
+      "brightMin": 18,
+      "brightMax": 140,
+      "warmMax": 9999,
+      "satMax": 9999
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "headline width 22.25 outside 10..18 m",
+        "too few valid width sites (41/224)"
+      ],
+      "metrics": {
+        "headlineWidthM": 22.25,
+        "validSites": 41,
+        "nAttempted": 224,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.009,
+        "laps": {
+          "racing": 85.65,
+          "sigma20": 85.83,
+          "sigma5": 87
+        }
+      },
+      "score": -20
+    },
+    "vlmPass": false,
+    "score": -50
+  },
+  {
+    "classifier": {
+      "greenMax": 13,
+      "brightMin": 30,
+      "brightMax": 150,
+      "warmMax": 9999,
+      "satMax": 20
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "headline width 8.5 outside 10..18 m",
+        "too few valid width sites (62/223)"
+      ],
+      "metrics": {
+        "headlineWidthM": 8.5,
+        "validSites": 62,
+        "nAttempted": 223,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.0093,
+        "laps": {
+          "racing": 85.43,
+          "sigma20": 86.18,
+          "sigma5": 87.88
+        }
+      },
+      "score": -20
+    },
+    "vlmPass": false,
+    "score": -50
+  }
+]

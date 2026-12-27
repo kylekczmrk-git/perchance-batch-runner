@@ -1,0 +1,29 @@
+=== run-pipeline.mjs TRACK_ID=queensland-raceway exit=0 ===
+wrote pipeline-work/queensland-raceway/acc.json (49687 bytes)
+wrote pipeline-work/queensland-raceway/centreline-plan-stageA.json (7184 bytes)
+wrote pipeline-work/queensland-raceway/registration.json (570 bytes)
+wrote pipeline-work/queensland-raceway/width-measurements.json (16056 bytes)
+wrote pipeline-work/queensland-raceway/nsx-racing-line.json (228855 bytes)
+wrote data/queensland-raceway-simulation.json (599252 bytes)
+wrote pipeline-work/queensland-raceway/qa-overlay.png (3569911 bytes)
+wrote pipeline-work/queensland-raceway/qa-start-crop.png (501617 bytes)
+wrote pipeline-work/queensland-raceway/qa-width-median.png (310250 bytes)
+wrote pipeline-work/queensland-raceway/qa-width-straight-median.png (254649 bytes)
+wrote pipeline-work/queensland-raceway/qa-width-widest.png (191310 bytes)
+RESULT {"trackId":"queensland-raceway","bundlePath":"src/data/queensland-raceway-simulation.json","cycleLengthM":3158,"directionWord":"anticlockwise","turnDegRaw":360,"startSource":"pit-lane midpoint projection (median of 12 pit-way nodes within 60m)","startLL":{"lat":-27.688,"lon":152.655},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.763,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[3126,0]]},"snap":{"medianAbsM":2.33,"maxAbsM":14.73,"nullFrac":0.763},"centringRmsM":2.33,"width":{"attempted":157,"valid":36,"headline":11.5,"straightN":15,"cornerN":21,"exclusions":{"no sustained edge":116,"centre not asphalt":2,"width<6":1,"width>32":2}},"laps":{"sigma20":65.9,"sigma5":67.55,"racingLine":63.57,"referenceSigma20":56.05},"qaFiles":["src/tools/track-pipeline/work/queensland-raceway/qa-overlay.png","src/tools/track-pipeline/work/queensland-raceway/qa-start-crop.png","src/tools/track-pipeline/work/queensland-raceway/qa-width-median.png","src/tools/track-pipeline/work/queensland-raceway/qa-width-straight-median.png","src/tools/track-pipeline/work/queensland-raceway/qa-width-widest.png"],"verification":{"turnMetresRaw":360,"turnSmoothed5":360,"turnSigma5_5":360,"directionWord":"anticlockwise","s0LatLon":{"lat":-27.688347156287772,"lon":152.65467907687136},"startLL":{"lat":-27.688344734563255,"lon":152.65467675030453},"hasNote":true,"headline":11.5,"laps":{"centrelineSigma5":{"lengthM":3125,"lapTimeS":67.55,"sectorTimesS":[25.94,25.45,16.16]},"racingLine":{"lengthM":3149,"lapTimeS":63.57,"sectorTimesS":[24.08,24.59,14.9]},"bundleSigma20":{"lengthM":3093,"lapTimeS":65.9,"sectorTimesS":[25.56,25.22,15.12]}},"tokensLeft":false}}
+per-track commit skipped for queensland-raceway: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: queensland-raceway [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

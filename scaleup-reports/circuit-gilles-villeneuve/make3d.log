@@ -1,0 +1,31 @@
+=== run-make3d.mjs TRACK_ID=circuit-gilles-villeneuve exit=0 ===
+=== fetch-buildings (circuit-gilles-villeneuve) ===
+fetch-buildings ok: {"path":"src/data/circuit-gilles-villeneuve-buildings.json","count":40,"stats":{"heightTag":0,"levels":4,"estimated":36,"skippedFar":78,"skippedSmall":18,"relations":6,"clippedBuildings":2,"droppedTrackOverlap":0,"droppedClipPieces":1},"sample":[{"poly":[[89,68.5],[91.2,91.9],[82.2,108.2],[78.1,106.
+=== fetch-terrain (circuit-gilles-villeneuve) ===
+fetch-terrain ok: {"path":"src/data/circuit-gilles-villeneuve-terrain.json","bytes":339905,"nx":244,"ny":373,"datumM":9.9,"profileRangeM":[-0.75,3.85],"maxGradePct":5,"gridRangeM":[-3,32.7],"profileEvery100m":[-0.4,0,0,0,0,0,0,0,0,0.1,0.1,0.2,0.3,0.3,0.1,0.2,0.1,0.1,0.1,2.1,1.5,0,0.1,2,3.6,0.3,0,0,0,-0.1,-0.2,-0.4,-0
+=== fetch-trees (circuit-gilles-villeneuve) ===
+fetch-trees ok: {"path":"src/data/circuit-gilles-villeneuve-trees.json","count":2500,"archCounts":{"birch":222,"cedar":129,"sparse":132,"spruce":240,"fir":291,"old-oak":146,"pine":415,"maple":397,"oak":408,"poplar":120},"heightRangeM":[10.2,33.8],"candidates":7729,"forestCells":5156,"excludedTrack":74,"excludedBuil
+=== fetch-trackside (circuit-gilles-villeneuve) ===
+pit sign: +1 (garages left)
+fetch-trackside ok: {"path":"src/data/circuit-gilles-villeneuve-trackside.json","counts":{"tyre_stack":60,"cone":6,"marshal_post":6,"armco":254,"fence":64,"hoarding":37,"marker_board":20,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0.6,"maxBoundaryClearanceM":16.2,"rule":"every footprint point >=0.5 m o
+wrote data/circuit-gilles-villeneuve-buildings.json (7464 bytes)
+wrote data/circuit-gilles-villeneuve-terrain.json (339905 bytes)
+wrote data/circuit-gilles-villeneuve-trees.json (168862 bytes)
+wrote data/circuit-gilles-villeneuve-trackside.json (43121 bytes)
+per-track commit skipped for circuit-gilles-villeneuve: Command failed: git add data/ && git commit -m "Make3D outputs: circuit-gilles-villeneuve [skip ci]" && git push
+Make3D complete for circuit-gilles-villeneuve: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

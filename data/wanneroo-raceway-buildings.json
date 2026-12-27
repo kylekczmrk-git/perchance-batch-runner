@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "trackId": "wanneroo-raceway",
+    "source": "osm-extruded (option 2 prototype) — footprints+heights from OpenStreetMap, extruded client-side in RT3",
+    "generated": "2026-12-27",
+    "attribution": "© OpenStreetMap contributors",
+    "frame": {
+      "lat0": -31.6646055,
+      "lon0": 115.7894041,
+      "kx": 94642,
+      "ky": 111195
+    },
+    "nearTrackM": 260,
+    "buildingCount": 0,
+    "heightStats": {
+      "heightTag": 0,
+      "levels": 0,
+      "estimated": 0,
+      "skippedFar": 0,
+      "skippedSmall": 0,
+      "relations": 0,
+      "clippedBuildings": 0,
+      "droppedTrackOverlap": 0,
+      "droppedClipPieces": 0
+    },
+    "trackBoundaryRule": "every footprint kept >= 2 m clear of the measured track boundary (centreline ± widthProfileClampedM/2); footprints crossing it are clipped to a 4 m buffer (polygon-clipping difference vs the buffered ribbon) or dropped if clipping is unavailable/failed; every kept piece is re-checked against the margin",
+    "trackMarginM": 2,
+    "clipMarginM": 4,
+    "altSourceOption3": "Cesium OSM Buildings (Cesium ion asset 96188) can replace this source; renderer consumes {poly,h,kind} in bundle local metres either way",
+    "texturePass": "vlm-photo-informed",
+    "vlmPhoto": {
+      "archetypes": [
+        "pitgarage",
+        "paddock",
+        "grandstand"
+      ],
+      "roof_types": {
+        "pitgarage": "flat",
+        "house": "flat",
+        "barn": "flat"
+      },
+      "pit_side": "left",
+      "specials": [
+        "gantry",
+        "armco",
+        "tyre_wall",
+        "fence",
+        "hoarding"
+      ],
+      "confidence": 0.95,
+      "note": "Pitgarage and paddock visible with crew and cars; grandstand in background; safety barriers and gantry present."
+    },
+    "vlmSat": {
+      "has_pit_strip": false,
+      "pit_strip_long_sheds": 0,
+      "paddock_blocks": 0,
+      "surrounding": "farmland",
+      "confidence": 0.95,
+      "note": "No pit lane or paddock infrastructure visible."
+    }
+  },
+  "buildings": []
+}

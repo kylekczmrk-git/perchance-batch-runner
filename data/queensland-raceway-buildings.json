@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "trackId": "queensland-raceway",
+    "source": "osm-extruded (option 2 prototype) — footprints+heights from OpenStreetMap, extruded client-side in RT3",
+    "generated": "2026-12-27",
+    "attribution": "© OpenStreetMap contributors",
+    "frame": {
+      "lat0": -27.6907069,
+      "lon0": 152.6528577,
+      "kx": 98460,
+      "ky": 111195
+    },
+    "nearTrackM": 260,
+    "buildingCount": 18,
+    "heightStats": {
+      "heightTag": 0,
+      "levels": 15,
+      "estimated": 3,
+      "skippedFar": 0,
+      "skippedSmall": 0,
+      "relations": 0,
+      "clippedBuildings": 0,
+      "droppedTrackOverlap": 0,
+      "droppedClipPieces": 0
+    },
+    "trackBoundaryRule": "every footprint kept >= 2 m clear of the measured track boundary (centreline ± widthProfileClampedM/2); footprints crossing it are clipped to a 4 m buffer (polygon-clipping difference vs the buffered ribbon) or dropped if clipping is unavailable/failed; every kept piece is re-checked against the margin",
+    "trackMarginM": 2,
+    "clipMarginM": 4,
+    "altSourceOption3": "Cesium OSM Buildings (Cesium ion asset 96188) can replace this source; renderer consumes {poly,h,kind} in bundle local metres either way",
+    "texturePass": "vlm-photo-informed",
+    "vlmPhoto": {
+      "archetypes": [
+        "pitgarage",
+        "paddock",
+        "grandstand"
+      ],
+      "roof_types": {
+        "pitgarage": "flat",
+        "paddock": "flat",
+        "grandstand": "pitched"
+      },
+      "pit_side": "left",
+      "specials": [
+        "gantry",
+        "armco",
+        "tyre_wall",
+        "fence",
+        "hoarding"
+      ],
+      "confidence": 0.95,
+      "note": "Pit garages and paddock visible on left; grandstand on right; safety barriers present."
+    },
+    "vlmSat": {
+      "has_pit_strip": false,
+      "pit_strip_long_sheds": 0,
+      "paddock_blocks": 0,
+      "surrounding": "farmland",
+      "confidence": 0.95,
+      "note": "No visible pit strip or paddock infrastructure."
+    }
+  },
+  "buildings": [
+    {
+      "poly": [
+        [
+          252.2,
+          -67.9
+        ],
+        [
+          259.4,
+          -75.6
+        ],
+        [
+          255.1,
+          -79.5
+        ],
+        [
+          248,
+          -71.8
+        ]
+      ],
+      "h": 4.6,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          247.1,
+          -71
+        ],
+        [
+          249.3,
+          -73.5
+        ],
+        [
+          242.2,
+          -80
+        ],
+        [
+          239.9,
+          -77.5
+        ],
+        [
+          235.7,
+          -81.4
+        ],
+        [
+          228.4,
+          -73.4
+        ],
+        [
+          244.7,
+          -58.5
+        ],
+        [
+          252,
+          -66.5
+        ]
+      ],
+      "h": 4.6,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          259,
+          -49.9
+        ],
+        [
+          279.2,
+          -50.8
+        ],
+        [
+          278.7,
+          -61.9
+        ],
+        [
+          258.5,
+          -61
+        ]
+      ],
+      "h": 4.6,
+      "kind": "toilets",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          267.1,
+          217.4
+        ],
+        [
+          275.5,
+          217
+        ],
+        [
+          274.8,
+          201.1
+        ],
+        [
+          258.4,
+          201.9
+        ],
+        [
+          260,
+          220.9
+        ],
+        [
+          267.2,
+          220.6
+        ]
+      ],
+      "h": 4.6,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          324.1,
+          120.4
+        ],
+        [
+          311,
+          121
+        ],
+        [
+          313.1,
+          167.4
+        ],
+        [
+          326.2,
+          166.9
+        ]
+      ],
+      "h": 7.7,
+      "kind": "paddock",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          251.5,
+          67.2
+        ],
+        [
+          268.4,
+          66.5
+        ],
+        [
+          265.4,
+          0.1
+        ],
+        [
+          248.5,
+          0.9
+        ]
+      ],
+      "h": 7.7,
+      "kind": "paddock",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          256.4,
+          172
+        ],
+        [
+          273.2,
+          171.2
+        ],
+        [
+          270.2,
+          104.9
+        ],
+        [
+          253.4,
+          105.6
+        ]
+      ],
+      "h": 7.7,
+      "kind": "paddock",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          208.5,
+          -5.6
+        ],
+        [
+          208.1,
+          -13.8
+        ],
+        [
+          204.6,
+          -13.6
+        ],
+        [
+          205,
+          -5.4
+        ]
+      ],
+      "h": 4.6,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          208.3,
+          -17.5
+        ],
+        [
+          206.7,
+          -53.6
+        ],
+        [
+          196.3,
+          -53.1
+        ],
+        [
+          198.5,
+          -5.1
+        ],
+        [
+          204.3,
+          -5.4
+        ],
+        [
+          203.7,
+          -17.3
+        ]
+      ],
+      "h": 10.8,
+      "kind": "pitgarage",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          216.4,
+          162.2
+        ],
+        [
+          214.6,
+          120.7
+        ],
+        [
+          204.2,
+          121.2
+        ],
+        [
+          206.1,
+          162.7
+        ]
+      ],
+      "h": 10.8,
+      "kind": "pitgarage",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          214.4,
+          117
+        ],
+        [
+          212.3,
+          70.7
+        ],
+        [
+          201.9,
+          71.1
+        ],
+        [
+          204,
+          117.5
+        ]
+      ],
+      "h": 10.8,
+      "kind": "pitgarage",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          212.1,
+          67
+        ],
+        [
+          210.1,
+          21.3
+        ],
+        [
+          199.7,
+          21.8
+        ],
+        [
+          201.8,
+          67.5
+        ]
+      ],
+      "h": 10.8,
+      "kind": "pitgarage",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          198.5,
+          -5.1
+        ],
+        [
+          199.4,
+          15.3
+        ],
+        [
+          209.8,
+          14.8
+        ],
+        [
+          208.9,
+          -5.6
+        ],
+        [
+          204.3,
+          -5.4
+        ]
+      ],
+      "h": 4.6,
+      "kind": "house",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          216.6,
+          165.8
+        ],
+        [
+          206.2,
+          166.3
+        ],
+        [
+          208.3,
+          211.7
+        ],
+        [
+          218.7,
+          211.2
+        ]
+      ],
+      "h": 10.8,
+      "kind": "pitgarage",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          320,
+          168.2
+        ],
+        [
+          324.9,
+          168
+        ],
+        [
+          325.2,
+          174.9
+        ],
+        [
+          320.3,
+          175.1
+        ]
+      ],
+      "h": 7,
+      "kind": "toilets",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          274.1,
+          247.6
+        ],
+        [
+          274.1,
+          254.9
+        ],
+        [
+          213.1,
+          255.1
+        ],
+        [
+          213.1,
+          247.8
+        ]
+      ],
+      "h": 7,
+      "kind": "carport",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          226.1,
+          229.9
+        ],
+        [
+          274.1,
+          229.3
+        ],
+        [
+          274.1,
+          235.4
+        ],
+        [
+          226.2,
+          236
+        ]
+      ],
+      "h": 7,
+      "kind": "carport",
+      "src": "shape-classified"
+    },
+    {
+      "poly": [
+        [
+          83.2,
+          426.8
+        ],
+        [
+          102,
+          411.3
+        ],
+        [
+          107,
+          417.4
+        ],
+        [
+          88.2,
+          432.9
+        ]
+      ],
+      "h": 4.6,
+      "kind": "toilets",
+      "src": "shape-classified"
+    }
+  ]
+}

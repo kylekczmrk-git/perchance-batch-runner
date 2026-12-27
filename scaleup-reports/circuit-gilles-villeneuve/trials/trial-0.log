@@ -1,0 +1,29 @@
+=== run-pipeline.mjs TRACK_ID=circuit-gilles-villeneuve exit=0 ===
+wrote pipeline-work/circuit-gilles-villeneuve/acc.json (28128 bytes)
+wrote pipeline-work/circuit-gilles-villeneuve/centreline-plan-stageA.json (20083 bytes)
+wrote pipeline-work/circuit-gilles-villeneuve/registration.json (560 bytes)
+wrote pipeline-work/circuit-gilles-villeneuve/width-measurements.json (24865 bytes)
+wrote pipeline-work/circuit-gilles-villeneuve/nsx-racing-line.json (316986 bytes)
+wrote data/circuit-gilles-villeneuve-simulation.json (851175 bytes)
+wrote pipeline-work/circuit-gilles-villeneuve/qa-overlay.png (5323832 bytes)
+wrote pipeline-work/circuit-gilles-villeneuve/qa-start-crop.png (912324 bytes)
+wrote pipeline-work/circuit-gilles-villeneuve/qa-width-median.png (609879 bytes)
+wrote pipeline-work/circuit-gilles-villeneuve/qa-width-straight-median.png (578465 bytes)
+wrote pipeline-work/circuit-gilles-villeneuve/qa-width-widest.png (395988 bytes)
+RESULT {"trackId":"circuit-gilles-villeneuve","bundlePath":"src/data/circuit-gilles-villeneuve-simulation.json","cycleLengthM":4362,"directionWord":"anticlockwise","turnDegRaw":360,"startSource":"street-via origin + STREET_START_S offset (no pit evidence)","startLL":{"lat":45.497,"lon":-73.524},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.652,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[4361,0]]},"snap":{"medianAbsM":4.09,"maxAbsM":12.07,"nullFrac":0.652},"centringRmsM":4.09,"width":{"attempted":217,"valid":149,"headline":16.75,"straightN":112,"cornerN":37,"exclusions":{"centre not asphalt":37,"no sustained edge":13,"width>32":16,"width<6":2}},"laps":{"sigma20":95.02,"sigma5":100.77,"racingLine":88.54,"referenceSigma20":80.73},"qaFiles":["src/tools/track-pipeline/work/circuit-gilles-villeneuve/qa-overlay.png","src/tools/track-pipeline/work/circuit-gilles-villeneuve/qa-start-crop.png","src/tools/track-pipeline/work/circuit-gilles-villeneuve/qa-width-median.png","src/tools/track-pipeline/work/circuit-gilles-villeneuve/qa-width-straight-median.png","src/tools/track-pipeline/work/circuit-gilles-villeneuve/qa-width-widest.png"],"verification":{"turnMetresRaw":360,"turnSmoothed5":360,"turnSigma5_5":360,"directionWord":"anticlockwise","s0LatLon":{"lat":45.49724060571988,"lon":-73.52376912753688},"startLL":{"lat":45.497243567132756,"lon":-73.52376093542186},"hasNote":true,"headline":16.75,"laps":{"centrelineSigma5":{"lengthM":4339,"lapTimeS":100.77,"sectorTimesS":[34.71,37.25,28.81]},"racingLine":{"lengthM":4339,"lapTimeS":88.54,"sectorTimesS":[30.65,33.35,24.54]},"bundleSigma20":{"lengthM":4276,"lapTimeS":95.02,"sectorTimesS":[32.61,36.22,26.19]}},"tokensLeft":false}}
+per-track commit skipped for circuit-gilles-villeneuve: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: circuit-gilles-villeneuve [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

@@ -1,0 +1,60 @@
+{
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "photos": [
+    {
+      "title": "File:Praga R1 Motus One Silverstone 2022 01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Praga_R1_Motus_One_Silverstone_2022_01.jpg"
+    },
+    {
+      "title": "File:Hanging in the Air - geograph.org.uk - 4633369.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Hanging_in_the_Air_-_geograph.org.uk_-_4633369.jpg"
+    },
+    {
+      "title": "File:Silverstone circuit - geograph.org.uk - 2060445.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Silverstone_circuit_-_geograph.org.uk_-_2060445.jpg"
+    },
+    {
+      "title": "File:Silverstone 2010 - Pit Wall.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Silverstone_2010_-_Pit_Wall.jpg"
+    },
+    {
+      "title": "File:Information board at Copse, Silverstone - geograph.org.uk - 4586560.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Information_board_at_Copse,_Silverstone_-_geograph.org.uk_-_4586560.jpg"
+    },
+    {
+      "title": "File:Car park at Silverstone Circuit - geograph.org.uk - 7189347.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Car_park_at_Silverstone_Circuit_-_geograph.org.uk_-_7189347.jpg"
+    }
+  ],
+  "sheet": "scaleup-reports/silverstone-circuit/contact-photos.png",
+  "sat": "scaleup-reports/silverstone-circuit/sat-contact.png",
+  "photoVlm": {
+    "archetypes": [
+      "pitgarage",
+      "paddock",
+      "grandstand"
+    ],
+    "roof_types": {
+      "pitgarage": "flat",
+      "grandstand": "pitched"
+    },
+    "pit_side": "left",
+    "specials": [
+      "gantry",
+      "armco",
+      "tyre_wall",
+      "fence",
+      "hoarding"
+    ],
+    "confidence": 0.95,
+    "note": "Pitgarage with flat roof, grandstand with pitched roof, and various safety barriers visible."
+  },
+  "satVlm": {
+    "has_pit_strip": true,
+    "pit_strip_long_sheds": 10,
+    "paddock_blocks": 5,
+    "surrounding": "farmland",
+    "confidence": 0.95,
+    "note": "Pit lane and paddock visible with agricultural land surrounding."
+  }
+}

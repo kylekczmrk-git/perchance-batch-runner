@@ -1,0 +1,31 @@
+=== run-make3d.mjs TRACK_ID=sydney-motorsport-park exit=0 ===
+=== fetch-buildings (sydney-motorsport-park) ===
+fetch-buildings ok: {"path":"src/data/sydney-motorsport-park-buildings.json","count":25,"stats":{"heightTag":0,"levels":2,"estimated":23,"skippedFar":30,"skippedSmall":0,"relations":0,"clippedBuildings":0,"droppedTrackOverlap":0,"droppedClipPieces":0},"sample":[{"poly":[[-334.5,215.5],[-335.6,218.7],[-340,219.2],[-343.
+=== fetch-terrain (sydney-motorsport-park) ===
+fetch-terrain ok: {"path":"src/data/sydney-motorsport-park-terrain.json","bytes":354729,"nx":295,"ny":244,"datumM":60,"profileRangeM":[-10,16.15],"maxGradePct":15,"gridRangeM":[-22,38],"profileEvery100m":[-8.3,-9.3,-5.3,-2.1,0.5,-0.7,-3.3,-3.3,-3.7,-4.7,-4.4,-8.2,0.9,5.7,11.4,12.2,11.7,15,14.9,11,6,3.4,-2.1,-0.3,-0.9
+=== fetch-trees (sydney-motorsport-park) ===
+fetch-trees ok: {"path":"src/data/sydney-motorsport-park-trees.json","count":754,"archCounts":{"birch":84,"pine":133,"spruce":75,"maple":130,"fir":59,"oak":125,"old-oak":46,"cedar":28,"sparse":37,"poplar":37},"heightRangeM":[10.2,33.7],"candidates":5192,"forestCells":758,"excludedTrack":0,"excludedBuildings":4,"tru
+=== fetch-trackside (sydney-motorsport-park) ===
+pit sign: +1 (garages left)
+fetch-trackside ok: {"path":"src/data/sydney-motorsport-park-trackside.json","counts":{"tyre_stack":60,"cone":6,"marshal_post":6,"armco":305,"fence":64,"hoarding":37,"marker_board":16,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0.6,"maxBoundaryClearanceM":16.2,"rule":"every footprint point >=0.5 m outs
+wrote data/sydney-motorsport-park-buildings.json (4524 bytes)
+wrote data/sydney-motorsport-park-terrain.json (354729 bytes)
+wrote data/sydney-motorsport-park-trees.json (51997 bytes)
+wrote data/sydney-motorsport-park-trackside.json (46656 bytes)
+per-track commit skipped for sydney-motorsport-park: Command failed: git add data/ && git commit -m "Make3D outputs: sydney-motorsport-park [skip ci]" && git push
+Make3D complete for sydney-motorsport-park: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

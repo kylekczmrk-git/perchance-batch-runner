@@ -1,0 +1,16 @@
+=== run-pipeline.mjs TRACK_ID=adelaide-street-circuit exit=1 ===
+
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Error: StageA: no cycle found near target length
+    at eval (eval at <anonymous> (eval at evaluate (:377:30)), <anonymous>:228:23)
+    at async eval (eval at evaluate (:377:30), <anonymous>:15:10)
+    at async <anonymous>:388:23
+    at /home/runner/work/perchance-batch-runner/perchance-batch-runner/scripts/run-pipeline.mjs:101:27 {
+  log: []
+}
+
+Node.js v20.20.2
+

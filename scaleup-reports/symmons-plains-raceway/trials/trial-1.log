@@ -1,0 +1,29 @@
+=== run-pipeline.mjs TRACK_ID=symmons-plains-raceway exit=0 ===
+wrote pipeline-work/symmons-plains-raceway/acc.json (13759 bytes)
+wrote pipeline-work/symmons-plains-raceway/centreline-plan-stageA.json (8235 bytes)
+wrote pipeline-work/symmons-plains-raceway/registration.json (567 bytes)
+wrote pipeline-work/symmons-plains-raceway/width-measurements.json (11920 bytes)
+wrote pipeline-work/symmons-plains-raceway/nsx-racing-line.json (173304 bytes)
+wrote data/symmons-plains-raceway-simulation.json (464460 bytes)
+wrote pipeline-work/symmons-plains-raceway/qa-overlay.png (2759174 bytes)
+wrote pipeline-work/symmons-plains-raceway/qa-start-crop.png (720589 bytes)
+wrote pipeline-work/symmons-plains-raceway/qa-width-median.png (507940 bytes)
+wrote pipeline-work/symmons-plains-raceway/qa-width-straight-median.png (485020 bytes)
+wrote pipeline-work/symmons-plains-raceway/qa-width-widest.png (457979 bytes)
+RESULT {"trackId":"symmons-plains-raceway","bundlePath":"src/data/symmons-plains-raceway-simulation.json","cycleLengthM":2409,"directionWord":"clockwise","turnDegRaw":-360,"startSource":"pit-lane midpoint projection (median of 26 pit-way nodes within 60m)","startLL":{"lat":-41.658,"lon":147.25},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.544,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[2410,0]]},"snap":{"medianAbsM":4.77,"maxAbsM":14.81,"nullFrac":0.544},"centringRmsM":4.77,"width":{"attempted":119,"valid":14,"headline":22.5,"straightN":2,"cornerN":12,"exclusions":{"no sustained edge":103,"width>32":2}},"laps":{"sigma20":54.54,"sigma5":56.66,"racingLine":52.32,"referenceSigma20":46.35},"qaFiles":["src/tools/track-pipeline/work/symmons-plains-raceway/qa-overlay.png","src/tools/track-pipeline/work/symmons-plains-raceway/qa-start-crop.png","src/tools/track-pipeline/work/symmons-plains-raceway/qa-width-median.png","src/tools/track-pipeline/work/symmons-plains-raceway/qa-width-straight-median.png","src/tools/track-pipeline/work/symmons-plains-raceway/qa-width-widest.png"],"verification":{"turnMetresRaw":-360,"turnSmoothed5":-360,"turnSigma5_5":-360,"directionWord":"clockwise","s0LatLon":{"lat":-41.658010428123056,"lon":147.2499137833355},"startLL":{"lat":-41.65800568115289,"lon":147.2499116945107},"hasNote":true,"headline":22.5,"laps":{"centrelineSigma5":{"lengthM":2372,"lapTimeS":56.66,"sectorTimesS":[18.64,21.52,16.51]},"racingLine":{"lengthM":2381,"lapTimeS":52.32,"sectorTimesS":[16.62,20.77,14.93]},"bundleSigma20":{"lengthM":2337,"lapTimeS":54.54,"sectorTimesS":[18.08,21.66,14.8]}},"tokensLeft":false}}
+per-track commit skipped for symmons-plains-raceway: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: symmons-plains-raceway [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

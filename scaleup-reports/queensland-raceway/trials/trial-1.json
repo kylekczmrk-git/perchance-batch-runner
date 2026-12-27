@@ -1,0 +1,30 @@
+{
+  "classifier": {
+    "greenMax": 18,
+    "brightMin": 18,
+    "brightMax": 140,
+    "warmMax": 9999,
+    "satMax": 9999
+  },
+  "gates": {
+    "pass": true,
+    "reasons": [],
+    "metrics": {
+      "headlineWidthM": 12.5,
+      "validSites": 104,
+      "nAttempted": 157,
+      "turn_metresRaw": 360,
+      "turn_sigma20": 360,
+      "turn_sigma5": 360,
+      "lenRatio": 1.0105,
+      "laps": {
+        "racing": 64.29,
+        "sigma20": 66.06,
+        "sigma5": 67.64
+      }
+    },
+    "score": 94
+  },
+  "vlmPass": true,
+  "score": 104
+}

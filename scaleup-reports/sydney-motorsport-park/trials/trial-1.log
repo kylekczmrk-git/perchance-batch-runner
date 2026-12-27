@@ -1,0 +1,31 @@
+=== run-pipeline.mjs TRACK_ID=sydney-motorsport-park exit=0 ===
+[page:error] Failed to load resource: the server responded with a status of 504 (Gateway Time-out)
+[page:error] Failed to load resource: the server responded with a status of 504 ()
+wrote pipeline-work/sydney-motorsport-park/acc.json (51953 bytes)
+wrote pipeline-work/sydney-motorsport-park/centreline-plan-stageA.json (9737 bytes)
+wrote pipeline-work/sydney-motorsport-park/registration.json (571 bytes)
+wrote pipeline-work/sydney-motorsport-park/width-measurements.json (18845 bytes)
+wrote pipeline-work/sydney-motorsport-park/nsx-racing-line.json (284231 bytes)
+wrote data/sydney-motorsport-park-simulation.json (750060 bytes)
+wrote pipeline-work/sydney-motorsport-park/qa-overlay.png (1740420 bytes)
+wrote pipeline-work/sydney-motorsport-park/qa-start-crop.png (609627 bytes)
+wrote pipeline-work/sydney-motorsport-park/qa-width-median.png (413847 bytes)
+wrote pipeline-work/sydney-motorsport-park/qa-width-straight-median.png (413847 bytes)
+wrote pipeline-work/sydney-motorsport-park/qa-width-widest.png (375472 bytes)
+RESULT {"trackId":"sydney-motorsport-park","bundlePath":"src/data/sydney-motorsport-park-simulation.json","cycleLengthM":3902,"directionWord":"anticlockwise","turnDegRaw":360,"startSource":"pit-lane midpoint projection (median of 31 pit-way nodes within 60m)","startLL":{"lat":-33.804,"lon":150.866},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.596,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[3910,0]]},"snap":{"medianAbsM":5.04,"maxAbsM":15.12,"nullFrac":0.596},"centringRmsM":5.04,"width":{"attempted":195,"valid":16,"headline":21.5,"straightN":12,"cornerN":4,"exclusions":{"no sustained edge":165,"width>32":8,"centre not asphalt":6}},"laps":{"sigma20":84.48,"sigma5":87.16,"racingLine":80.79,"referenceSigma20":72.15},"qaFiles":["src/tools/track-pipeline/work/sydney-motorsport-park/qa-overlay.png","src/tools/track-pipeline/work/sydney-motorsport-park/qa-start-crop.png","src/tools/track-pipeline/work/sydney-motorsport-park/qa-width-median.png","src/tools/track-pipeline/work/sydney-motorsport-park/qa-width-straight-median.png","src/tools/track-pipeline/work/sydney-motorsport-park/qa-width-widest.png"],"verification":{"turnMetresRaw":360,"turnSmoothed5":360,"turnSigma5_5":360,"directionWord":"anticlockwise","s0LatLon":{"lat":-33.80409660482956,"lon":150.86616564495503},"startLL":{"lat":-33.80410500264366,"lon":150.8661675288523},"hasNote":true,"headline":21.5,"laps":{"centrelineSigma5":{"lengthM":3887,"lapTimeS":87.16,"sectorTimesS":[30.51,36.47,20.18]},"racingLine":{"lengthM":3903,"lapTimeS":80.79,"sectorTimesS":[28,33.04,19.75]},"bundleSigma20":{"lengthM":3831,"lapTimeS":84.48,"sectorTimesS":[30.09,35.96,18.43]}},"tokensLeft":false}}
+per-track commit skipped for sydney-motorsport-park: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: sydney-motorsport-park [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

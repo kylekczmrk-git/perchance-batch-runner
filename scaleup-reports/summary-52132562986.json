@@ -1,0 +1,597 @@
+{
+  "runId": "52132562986",
+  "scope": "unbuilt",
+  "dryRun": false,
+  "elapsedMin": 11,
+  "processed": 20,
+  "addedToManifest": 8,
+  "statusCounts": {
+    "pass": 7,
+    "blocked": 12,
+    "pass-generic": 1
+  },
+  "results": [
+    {
+      "trackId": "silverstone-circuit",
+      "name": "Silverstone Circuit",
+      "startedAt": "2026-12-27T15:47:37.036Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 2,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 20
+          },
+          "gates": {
+            "headlineWidthM": 17.5,
+            "validSites": 187,
+            "nAttempted": 294,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0102,
+            "laps": {
+              "racing": 114.01,
+              "sigma20": 121.66,
+              "sigma5": 126.68
+            }
+          },
+          "vlmPass": true,
+          "score": 96
+        },
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        },
+        {
+          "stage": "VLM-classification",
+          "archetypes": [
+            "pitgarage",
+            "paddock",
+            "grandstand"
+          ],
+          "confidence": 0.95
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "naval-base-coronado-circuit",
+      "name": "Naval Base Coronado Circuit",
+      "startedAt": "2026-12-27T15:48:31.565Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "no centre found and no bundle exists"
+    },
+    {
+      "trackId": "circuit-gilles-villeneuve",
+      "name": "Circuit Gilles Villeneuve",
+      "startedAt": "2026-12-27T15:48:32.134Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 0,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 9999
+          },
+          "gates": {
+            "headlineWidthM": 16.75,
+            "validSites": 149,
+            "nAttempted": 217,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0148,
+            "laps": {
+              "racing": 88.54,
+              "sigma20": 95.02,
+              "sigma5": 100.77
+            }
+          },
+          "vlmPass": true,
+          "score": 99
+        },
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        },
+        {
+          "stage": "VLM-classification",
+          "archetypes": [
+            "pitgarage",
+            "paddock",
+            "grandstand"
+          ],
+          "confidence": 0.95
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "streets-of-toronto",
+      "name": "Streets of Toronto",
+      "startedAt": "2026-12-27T15:49:05.347Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "T1-T9 failed all classifier trials"
+    },
+    {
+      "trackId": "calabogie-motorsports-park",
+      "name": "Calabogie Motorsports Park",
+      "startedAt": "2026-12-27T15:49:20.365Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 2,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 20
+          },
+          "gates": {
+            "headlineWidthM": 13,
+            "validSites": 197,
+            "nAttempted": 248,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0127,
+            "laps": {
+              "racing": 103.77,
+              "sigma20": 107.63,
+              "sigma5": 111.88
+            }
+          },
+          "vlmPass": true,
+          "score": 106
+        },
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        }
+      ],
+      "status": "pass-generic"
+    },
+    {
+      "trackId": "shannonville-motorsport-park",
+      "name": "Shannonville Motorsport Park",
+      "startedAt": "2026-12-27T15:50:06.960Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 2,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 20
+          },
+          "gates": {
+            "headlineWidthM": 11.5,
+            "validSites": 179,
+            "nAttempted": 190,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 0,
+            "lenRatio": 1.0229,
+            "laps": {
+              "racing": 94.55,
+              "sigma20": 95.18,
+              "sigma5": 101.41
+            }
+          },
+          "vlmPass": false,
+          "score": -50
+        }
+      ],
+      "status": "blocked",
+      "error": "T1-T9 QA blocked: sigma5 turn total 0 deg != 360; sigma5/sigma20 length ratio 1.0229"
+    },
+    {
+      "trackId": "autodromo-de-queretaro",
+      "name": "Autódromo de Querétaro",
+      "startedAt": "2026-12-27T15:50:32.204Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "T1-T9 failed all classifier trials"
+    },
+    {
+      "trackId": "albert-park-circuit",
+      "name": "Albert Park Circuit",
+      "startedAt": "2026-12-27T15:50:54.151Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "T1-T9 failed all classifier trials"
+    },
+    {
+      "trackId": "mount-panorama-circuit",
+      "name": "Mount Panorama Circuit",
+      "startedAt": "2026-12-27T15:51:07.835Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "T1-T9 failed all classifier trials"
+    },
+    {
+      "trackId": "phillip-island-grand-prix-circuit",
+      "name": "Phillip Island Grand Prix Circuit",
+      "startedAt": "2026-12-27T15:51:24.362Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 0,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 9999
+          },
+          "gates": {
+            "headlineWidthM": 21,
+            "validSites": 64,
+            "nAttempted": 224,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.009,
+            "laps": {
+              "racing": 85.36,
+              "sigma20": 85.85,
+              "sigma5": 87.24
+            }
+          },
+          "vlmPass": false,
+          "score": -50
+        }
+      ],
+      "status": "blocked",
+      "error": "T1-T9 QA blocked: headline width 21 outside 10..18 m; too few valid width sites (64/224)"
+    },
+    {
+      "trackId": "sydney-motorsport-park",
+      "name": "Sydney Motorsport Park",
+      "startedAt": "2026-12-27T15:51:54.433Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 2,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 20
+          },
+          "gates": {
+            "headlineWidthM": 13.5,
+            "validSites": 139,
+            "nAttempted": 198,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0122,
+            "laps": {
+              "racing": 81.1,
+              "sigma20": 83.59,
+              "sigma5": 86.19
+            }
+          },
+          "vlmPass": true,
+          "score": 108
+        },
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        },
+        {
+          "stage": "VLM-classification",
+          "archetypes": [
+            "pitgarage",
+            "paddock",
+            "grandstand"
+          ],
+          "confidence": 0.95
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "queensland-raceway",
+      "name": "Queensland Raceway",
+      "startedAt": "2026-12-27T15:52:35.276Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 1,
+          "classifier": {
+            "greenMax": 18,
+            "brightMin": 18,
+            "brightMax": 140,
+            "warmMax": 9999,
+            "satMax": 9999
+          },
+          "gates": {
+            "headlineWidthM": 12.5,
+            "validSites": 104,
+            "nAttempted": 157,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0105,
+            "laps": {
+              "racing": 64.29,
+              "sigma20": 66.06,
+              "sigma5": 67.64
+            }
+          },
+          "vlmPass": true,
+          "score": 104
+        },
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        },
+        {
+          "stage": "VLM-classification",
+          "archetypes": [
+            "pitgarage",
+            "paddock",
+            "grandstand"
+          ],
+          "confidence": 0.95
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "the-bend-motorsport-park",
+      "name": "The Bend Motorsport Park",
+      "startedAt": "2026-12-27T15:53:24.404Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 2,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 20
+          },
+          "gates": {
+            "headlineWidthM": 8.5,
+            "validSites": 114,
+            "nAttempted": 251,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0116,
+            "laps": {
+              "racing": 104.19,
+              "sigma20": 108.85,
+              "sigma5": 112.54
+            }
+          },
+          "vlmPass": false,
+          "score": -40
+        }
+      ],
+      "status": "blocked",
+      "error": "T1-T9 QA blocked: headline width 8.5 outside 10..18 m"
+    },
+    {
+      "trackId": "hidden-valley-raceway",
+      "name": "Hidden Valley Raceway",
+      "startedAt": "2026-12-27T15:54:06.243Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 2,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 20
+          },
+          "gates": {
+            "headlineWidthM": 13.5,
+            "validSites": 93,
+            "nAttempted": 146,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0142,
+            "laps": {
+              "racing": 61.97,
+              "sigma20": 63.79,
+              "sigma5": 66.25
+            }
+          },
+          "vlmPass": true,
+          "score": 108
+        },
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        },
+        {
+          "stage": "VLM-classification",
+          "archetypes": [
+            "pitgarage",
+            "paddock",
+            "grandstand"
+          ],
+          "confidence": 0.95
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "wanneroo-raceway",
+      "name": "Wanneroo Raceway",
+      "startedAt": "2026-12-27T15:55:31.222Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 2,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 20
+          },
+          "gates": {
+            "headlineWidthM": 12.5,
+            "validSites": 110,
+            "nAttempted": 124,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0093,
+            "laps": {
+              "racing": 49.99,
+              "sigma20": 51.46,
+              "sigma5": 52.26
+            }
+          },
+          "vlmPass": true,
+          "score": 104
+        },
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        },
+        {
+          "stage": "VLM-classification",
+          "archetypes": [
+            "pitgarage",
+            "paddock",
+            "grandstand"
+          ],
+          "confidence": 0.95
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "symmons-plains-raceway",
+      "name": "Symmons Plains Raceway",
+      "startedAt": "2026-12-27T15:56:12.164Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 2,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 20
+          },
+          "gates": {
+            "headlineWidthM": 13,
+            "validSites": 59,
+            "nAttempted": 121,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0143,
+            "laps": {
+              "racing": 52.89,
+              "sigma20": 54.63,
+              "sigma5": 56.76
+            }
+          },
+          "vlmPass": true,
+          "score": 106
+        },
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        },
+        {
+          "stage": "VLM-classification",
+          "archetypes": [
+            "paddock",
+            "grandstand"
+          ],
+          "confidence": 0.85
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "adelaide-street-circuit",
+      "name": "Adelaide Street Circuit",
+      "startedAt": "2026-12-27T15:56:51.713Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "T1-T9 failed all classifier trials"
+    },
+    {
+      "trackId": "surfers-paradise-street-circuit",
+      "name": "Surfers Paradise Street Circuit",
+      "startedAt": "2026-12-27T15:57:18.623Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "T1-T9 failed all classifier trials"
+    },
+    {
+      "trackId": "newcastle-street-circuit",
+      "name": "Newcastle Street Circuit",
+      "startedAt": "2026-12-27T15:57:42.198Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "T1-T9 failed all classifier trials"
+    },
+    {
+      "trackId": "townsville-street-circuit",
+      "name": "Townsville Street Circuit",
+      "startedAt": "2026-12-27T15:58:11.023Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 0,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 9999
+          },
+          "gates": {
+            "headlineWidthM": 18,
+            "validSites": 68,
+            "nAttempted": 145,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0212,
+            "laps": {
+              "racing": 70.94,
+              "sigma20": 72.44,
+              "sigma5": 76.9
+            }
+          },
+          "vlmPass": false,
+          "score": -40
+        }
+      ],
+      "status": "blocked",
+      "error": "T1-T9 QA blocked: sigma5/sigma20 length ratio 1.0212"
+    }
+  ]
+}

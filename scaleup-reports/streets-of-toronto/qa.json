@@ -1,0 +1,7 @@
+{
+  "status": "blocked",
+  "trackId": "streets-of-toronto",
+  "reason": "T1-T9 failed all classifier trials",
+  "finishedAt": "2026-12-27T15:49:20.364Z",
+  "runId": "52132562986"
+}

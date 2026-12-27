@@ -1,0 +1,61 @@
+{
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "photos": [
+    {
+      "title": "File:Sydney Motorsport Park South Circuit Pitlane.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Sydney_Motorsport_Park_South_Circuit_Pitlane.JPG"
+    },
+    {
+      "title": "File:Sydney Motorsport Park Pitlane and Race Control.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Sydney_Motorsport_Park_Pitlane_and_Race_Control.JPG"
+    },
+    {
+      "title": "File:Sydney Motorsport Park Gardner.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Sydney_Motorsport_Park_Gardner.png"
+    },
+    {
+      "title": "File:Sydney Motorsport Park Druitt.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Sydney_Motorsport_Park_Druitt.png"
+    },
+    {
+      "title": "File:Sydney Motorsport Park Brabham.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Sydney_Motorsport_Park_Brabham.png"
+    },
+    {
+      "title": "File:Sydney Motorsport Park Amaroo.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Sydney_Motorsport_Park_Amaroo.png"
+    }
+  ],
+  "sheet": "scaleup-reports/sydney-motorsport-park/contact-photos.png",
+  "sat": "scaleup-reports/sydney-motorsport-park/sat-contact.png",
+  "photoVlm": {
+    "archetypes": [
+      "pitgarage",
+      "paddock",
+      "grandstand"
+    ],
+    "roof_types": {
+      "pitgarage": "flat",
+      "house": "flat",
+      "barn": "flat"
+    },
+    "pit_side": "left",
+    "specials": [
+      "gantry",
+      "armco",
+      "tyre_wall",
+      "fence",
+      "hoarding"
+    ],
+    "confidence": 0.95,
+    "note": "pitgarage and grandstand visible with flat roofs; tyre wall and armco barriers present."
+  },
+  "satVlm": {
+    "has_pit_strip": true,
+    "pit_strip_long_sheds": 2,
+    "paddock_blocks": 3,
+    "surrounding": "mixed",
+    "confidence": 0.95,
+    "note": "Pit lane visible with sheds; paddock blocks near track; mixed grass and dirt terrain."
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "classifier": {
+      "greenMax": 13,
+      "brightMin": 30,
+      "brightMax": 150,
+      "warmMax": 9999,
+      "satMax": 9999
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "headline width 23.5 outside 10..18 m",
+        "too few valid width sites (23/145)"
+      ],
+      "metrics": {
+        "headlineWidthM": 23.5,
+        "validSites": 23,
+        "nAttempted": 145,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.0151,
+        "laps": {
+          "racing": 60.18,
+          "sigma20": 62.62,
+          "sigma5": 65.05
+        }
+      },
+      "score": -20
+    },
+    "vlmPass": false,
+    "score": -50
+  },
+  {
+    "classifier": {
+      "greenMax": 18,
+      "brightMin": 18,
+      "brightMax": 140,
+      "warmMax": 9999,
+      "satMax": 9999
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "headline width 23.25 outside 10..18 m",
+        "too few valid width sites (20/142)"
+      ],
+      "metrics": {
+        "headlineWidthM": 23.25,
+        "validSites": 20,
+        "nAttempted": 142,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.0151,
+        "laps": {
+          "racing": 61.61,
+          "sigma20": 62.88,
+          "sigma5": 65.1
+        }
+      },
+      "score": -20
+    },
+    "vlmPass": false,
+    "score": -50
+  },
+  {
+    "classifier": {
+      "greenMax": 13,
+      "brightMin": 30,
+      "brightMax": 150,
+      "warmMax": 9999,
+      "satMax": 20
+    },
+    "gates": {
+      "pass": true,
+      "reasons": [],
+      "metrics": {
+        "headlineWidthM": 13.5,
+        "validSites": 93,
+        "nAttempted": 146,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.0142,
+        "laps": {
+          "racing": 61.97,
+          "sigma20": 63.79,
+          "sigma5": 66.25
+        }
+      },
+      "score": 98
+    },
+    "vlmPass": true,
+    "score": 108
+  }
+]

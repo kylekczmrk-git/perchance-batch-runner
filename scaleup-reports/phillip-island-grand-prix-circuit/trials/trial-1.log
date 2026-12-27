@@ -1,0 +1,29 @@
+=== run-pipeline.mjs TRACK_ID=phillip-island-grand-prix-circuit exit=0 ===
+wrote pipeline-work/phillip-island-grand-prix-circuit/acc.json (41597 bytes)
+wrote pipeline-work/phillip-island-grand-prix-circuit/centreline-plan-stageA.json (19795 bytes)
+wrote pipeline-work/phillip-island-grand-prix-circuit/registration.json (571 bytes)
+wrote pipeline-work/phillip-island-grand-prix-circuit/width-measurements.json (22199 bytes)
+wrote pipeline-work/phillip-island-grand-prix-circuit/nsx-racing-line.json (326868 bytes)
+wrote data/phillip-island-grand-prix-circuit-simulation.json (873462 bytes)
+wrote pipeline-work/phillip-island-grand-prix-circuit/qa-overlay.png (5499195 bytes)
+wrote pipeline-work/phillip-island-grand-prix-circuit/qa-start-crop.png (806516 bytes)
+wrote pipeline-work/phillip-island-grand-prix-circuit/qa-width-median.png (367678 bytes)
+wrote pipeline-work/phillip-island-grand-prix-circuit/qa-width-straight-median.png (367678 bytes)
+wrote pipeline-work/phillip-island-grand-prix-circuit/qa-width-widest.png (444732 bytes)
+RESULT {"trackId":"phillip-island-grand-prix-circuit","bundlePath":"src/data/phillip-island-grand-prix-circuit-simulation.json","cycleLengthM":4454,"directionWord":"anticlockwise","turnDegRaw":360,"startSource":"pit-lane midpoint projection (median of 53 pit-way nodes within 60m)","startLL":{"lat":-38.503,"lon":145.232},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.254,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[4448,0]]},"snap":{"medianAbsM":5.28,"maxAbsM":14.75,"nullFrac":0.254},"centringRmsM":5.28,"width":{"attempted":224,"valid":41,"headline":22.25,"straightN":32,"cornerN":9,"exclusions":{"width>32":11,"no sustained edge":169,"centre not asphalt":3}},"laps":{"sigma20":85.83,"sigma5":87,"racingLine":85.65,"referenceSigma20":73.34},"qaFiles":["src/tools/track-pipeline/work/phillip-island-grand-prix-circuit/qa-overlay.png","src/tools/track-pipeline/work/phillip-island-grand-prix-circuit/qa-start-crop.png","src/tools/track-pipeline/work/phillip-island-grand-prix-circuit/qa-width-median.png","src/tools/track-pipeline/work/phillip-island-grand-prix-circuit/qa-width-straight-median.png","src/tools/track-pipeline/work/phillip-island-grand-prix-circuit/qa-width-widest.png"],"verification":{"turnMetresRaw":360,"turnSmoothed5":360,"turnSigma5_5":360,"directionWord":"anticlockwise","s0LatLon":{"lat":-38.50312093626363,"lon":145.23242686287566},"startLL":{"lat":-38.503125748815805,"lon":145.23242920826888},"hasNote":true,"headline":22.25,"laps":{"centrelineSigma5":{"lengthM":4467,"lapTimeS":87,"sectorTimesS":[26.48,35.54,24.98]},"racingLine":{"lengthM":4530,"lapTimeS":85.65,"sectorTimesS":[25.09,34.81,25.75]},"bundleSigma20":{"lengthM":4427,"lapTimeS":85.83,"sectorTimesS":[26.11,35.63,24.08]}},"tokensLeft":false}}
+per-track commit skipped for phillip-island-grand-prix-circuit: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: phillip-island-grand-prix-circuit [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

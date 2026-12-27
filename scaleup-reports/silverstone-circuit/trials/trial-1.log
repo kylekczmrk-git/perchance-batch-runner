@@ -1,0 +1,29 @@
+=== run-pipeline.mjs TRACK_ID=silverstone-circuit exit=0 ===
+wrote pipeline-work/silverstone-circuit/acc.json (194918 bytes)
+wrote pipeline-work/silverstone-circuit/centreline-plan-stageA.json (42372 bytes)
+wrote pipeline-work/silverstone-circuit/registration.json (561 bytes)
+wrote pipeline-work/silverstone-circuit/width-measurements.json (27716 bytes)
+wrote pipeline-work/silverstone-circuit/nsx-racing-line.json (431687 bytes)
+wrote data/silverstone-circuit-simulation.json (1165524 bytes)
+wrote pipeline-work/silverstone-circuit/qa-overlay.png (4401883 bytes)
+wrote pipeline-work/silverstone-circuit/qa-start-crop.png (1057297 bytes)
+wrote pipeline-work/silverstone-circuit/qa-width-median.png (766786 bytes)
+wrote pipeline-work/silverstone-circuit/qa-width-straight-median.png (766786 bytes)
+wrote pipeline-work/silverstone-circuit/qa-width-widest.png (739342 bytes)
+RESULT {"trackId":"silverstone-circuit","bundlePath":"src/data/silverstone-circuit-simulation.json","cycleLengthM":5890,"directionWord":"anticlockwise","turnDegRaw":360,"startSource":"pit-lane midpoint projection (median of 138 pit-way nodes within 60m)","startLL":{"lat":52.071,"lon":-1.016},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.374,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0]]},"snap":{"medianAbsM":2.82,"maxAbsM":11.38,"nullFrac":0.374},"centringRmsM":2.82,"width":{"attempted":295,"valid":11,"headline":20.5,"straightN":9,"cornerN":2,"exclusions":{"no sustained edge":230,"width>32":7,"centre not asphalt":47}},"laps":{"sigma20":122.48,"sigma5":127.75,"racingLine":114.84,"referenceSigma20":104.7},"qaFiles":["src/tools/track-pipeline/work/silverstone-circuit/qa-overlay.png","src/tools/track-pipeline/work/silverstone-circuit/qa-start-crop.png","src/tools/track-pipeline/work/silverstone-circuit/qa-width-median.png","src/tools/track-pipeline/work/silverstone-circuit/qa-width-straight-median.png","src/tools/track-pipeline/work/silverstone-circuit/qa-width-widest.png"],"verification":{"turnMetresRaw":360,"turnSmoothed5":360,"turnSigma5_5":360,"directionWord":"anticlockwise","s0LatLon":{"lat":52.07137391516498,"lon":-1.0159520910490554},"startLL":{"lat":52.07137704316867,"lon":-1.0159601847720547},"hasNote":true,"headline":20.5,"laps":{"centrelineSigma5":{"lengthM":5883,"lapTimeS":127.75,"sectorTimesS":[43.92,42.96,40.87]},"racingLine":{"lengthM":5847,"lapTimeS":114.84,"sectorTimesS":[38.37,38.36,38.11]},"bundleSigma20":{"lengthM":5821,"lapTimeS":122.48,"sectorTimesS":[42.19,41.76,38.53]}},"tokensLeft":false}}
+per-track commit skipped for silverstone-circuit: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: silverstone-circuit [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

@@ -1,0 +1,31 @@
+=== run-pipeline.mjs TRACK_ID=symmons-plains-raceway exit=0 ===
+[page:error] Failed to load resource: the server responded with a status of 504 (Gateway Time-out)
+[page:error] Failed to load resource: the server responded with a status of 504 ()
+wrote pipeline-work/symmons-plains-raceway/acc.json (13767 bytes)
+wrote pipeline-work/symmons-plains-raceway/centreline-plan-stageA.json (8235 bytes)
+wrote pipeline-work/symmons-plains-raceway/registration.json (566 bytes)
+wrote pipeline-work/symmons-plains-raceway/width-measurements.json (11884 bytes)
+wrote pipeline-work/symmons-plains-raceway/nsx-racing-line.json (174691 bytes)
+wrote data/symmons-plains-raceway-simulation.json (469058 bytes)
+wrote pipeline-work/symmons-plains-raceway/qa-overlay.png (2759530 bytes)
+wrote pipeline-work/symmons-plains-raceway/qa-start-crop.png (721603 bytes)
+wrote pipeline-work/symmons-plains-raceway/qa-width-median.png (478665 bytes)
+wrote pipeline-work/symmons-plains-raceway/qa-width-straight-median.png (459576 bytes)
+wrote pipeline-work/symmons-plains-raceway/qa-width-widest.png (511428 bytes)
+RESULT {"trackId":"symmons-plains-raceway","bundlePath":"src/data/symmons-plains-raceway-simulation.json","cycleLengthM":2409,"directionWord":"clockwise","turnDegRaw":-360,"startSource":"pit-lane midpoint projection (median of 26 pit-way nodes within 60m)","startLL":{"lat":-41.658,"lon":147.25},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.721,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[2410,0]]},"snap":{"medianAbsM":3.85,"maxAbsM":6.96,"nullFrac":0.721},"centringRmsM":3.85,"width":{"attempted":120,"valid":10,"headline":19.75,"straightN":1,"cornerN":9,"exclusions":{"no sustained edge":110}},"laps":{"sigma20":54.94,"sigma5":56.96,"racingLine":52.3,"referenceSigma20":46.73},"qaFiles":["src/tools/track-pipeline/work/symmons-plains-raceway/qa-overlay.png","src/tools/track-pipeline/work/symmons-plains-raceway/qa-start-crop.png","src/tools/track-pipeline/work/symmons-plains-raceway/qa-width-median.png","src/tools/track-pipeline/work/symmons-plains-raceway/qa-width-straight-median.png","src/tools/track-pipeline/work/symmons-plains-raceway/qa-width-widest.png"],"verification":{"turnMetresRaw":-360,"turnSmoothed5":-360,"turnSigma5_5":-360,"directionWord":"clockwise","s0LatLon":{"lat":-41.657990224248096,"lon":147.2500416006433},"startLL":{"lat":-41.65798790801245,"lon":147.25003899981314},"hasNote":true,"headline":19.75,"laps":{"centrelineSigma5":{"lengthM":2388,"lapTimeS":56.96,"sectorTimesS":[18.48,21.75,16.73]},"racingLine":{"lengthM":2390,"lapTimeS":52.3,"sectorTimesS":[16.29,21.11,14.9]},"bundleSigma20":{"lengthM":2352,"lapTimeS":54.94,"sectorTimesS":[18.04,21.88,15.02]}},"tokensLeft":false}}
+per-track commit skipped for symmons-plains-raceway: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: symmons-plains-raceway [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

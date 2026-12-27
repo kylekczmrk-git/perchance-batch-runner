@@ -1,0 +1,28 @@
+=== run-pipeline.mjs TRACK_ID=shannonville-motorsport-park exit=0 ===
+wrote pipeline-work/shannonville-motorsport-park/acc.json (36829 bytes)
+wrote pipeline-work/shannonville-motorsport-park/centreline-plan-stageA.json (11873 bytes)
+wrote pipeline-work/shannonville-motorsport-park/registration.json (557 bytes)
+wrote pipeline-work/shannonville-motorsport-park/width-measurements.json (18398 bytes)
+wrote pipeline-work/shannonville-motorsport-park/nsx-racing-line.json (274717 bytes)
+wrote data/shannonville-motorsport-park-simulation.json (746326 bytes)
+wrote pipeline-work/shannonville-motorsport-park/qa-overlay.png (1736818 bytes)
+wrote pipeline-work/shannonville-motorsport-park/qa-start-crop.png (811426 bytes)
+wrote pipeline-work/shannonville-motorsport-park/qa-width-median.png (359918 bytes)
+wrote pipeline-work/shannonville-motorsport-park/qa-width-widest.png (446615 bytes)
+RESULT {"trackId":"shannonville-motorsport-park","bundlePath":"src/data/shannonville-motorsport-park-simulation.json","cycleLengthM":3874,"directionWord":"clockwise","turnDegRaw":-360,"startSource":"street-via origin + STREET_START_S offset (no pit evidence)","startLL":{"lat":44.225,"lon":-77.158},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.714,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[4030,0]]},"snap":{"medianAbsM":5.25,"maxAbsM":10.84,"nullFrac":0.714},"centringRmsM":5.25,"width":{"attempted":194,"valid":4,"headline":19.75,"straightN":0,"cornerN":4,"exclusions":{"no sustained edge":184,"centre not asphalt":3,"width>32":2,"width<6":1}},"laps":{"sigma20":96.06,"sigma5":101.89,"racingLine":92.31,"referenceSigma20":82.79},"qaFiles":["src/tools/track-pipeline/work/shannonville-motorsport-park/qa-overlay.png","src/tools/track-pipeline/work/shannonville-motorsport-park/qa-start-crop.png","src/tools/track-pipeline/work/shannonville-motorsport-park/qa-width-median.png","src/tools/track-pipeline/work/shannonville-motorsport-park/qa-width-straight-median.png","src/tools/track-pipeline/work/shannonville-motorsport-park/qa-width-widest.png"],"verification":{"turnMetresRaw":-360,"turnSmoothed5":-360,"turnSigma5_5":-360,"directionWord":"clockwise","s0LatLon":{"lat":44.22537697850834,"lon":-77.15825831798806},"startLL":{"lat":44.225377718001994,"lon":-77.15826636194345},"hasNote":true,"headline":19.75,"laps":{"centrelineSigma5":{"lengthM":3860,"lapTimeS":101.89,"sectorTimesS":[31.54,37.45,32.9]},"racingLine":{"lengthM":3902,"lapTimeS":92.31,"sectorTimesS":[28.69,34,29.62]},"bundleSigma20":{"lengthM":3766,"lapTimeS":96.06,"sectorTimesS":[31,36.37,28.69]}},"tokensLeft":false}}
+per-track commit skipped for shannonville-motorsport-park: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: shannonville-motorsport-park [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

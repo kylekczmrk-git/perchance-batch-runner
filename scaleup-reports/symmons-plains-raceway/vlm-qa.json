@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "source": "vlm",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "verdicts": [
+    {
+      "file": "pipeline-work/symmons-plains-raceway/qa-width-straight-median.png",
+      "tick_on_tarmac": true,
+      "confidence": 0.95,
+      "note": "Tick line is centered on dark paved surface, not on grass or apron."
+    },
+    {
+      "file": "pipeline-work/symmons-plains-raceway/qa-overlay.png",
+      "overlay_tracks_ribbon": true,
+      "confidence": 0.95,
+      "note": "Overlay follows track precisely, including exits, with no folds or off-track deviations."
+    }
+  ]
+}

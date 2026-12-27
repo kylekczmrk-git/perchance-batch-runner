@@ -1,0 +1,27 @@
+{
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "photos": [
+    {
+      "title": "File:Calabogie motorsports park.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Calabogie_motorsports_park.png"
+    }
+  ],
+  "sheet": "scaleup-reports/calabogie-motorsports-park/contact-photos.png",
+  "sat": "scaleup-reports/calabogie-motorsports-park/sat-contact.png",
+  "photoVlm": {
+    "archetypes": [],
+    "roof_types": {},
+    "pit_side": "unknown",
+    "specials": [],
+    "confidence": 0,
+    "note": "no exterior photos provided"
+  },
+  "satVlm": {
+    "has_pit_strip": false,
+    "pit_strip_long_sheds": 0,
+    "paddock_blocks": 0,
+    "surrounding": "woodland",
+    "confidence": 1,
+    "note": "No motorsport infrastructure visible, appears to be forested area."
+  }
+}

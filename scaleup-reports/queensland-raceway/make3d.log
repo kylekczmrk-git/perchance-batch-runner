@@ -1,0 +1,31 @@
+=== run-make3d.mjs TRACK_ID=queensland-raceway exit=0 ===
+=== fetch-buildings (queensland-raceway) ===
+fetch-buildings ok: {"path":"src/data/queensland-raceway-buildings.json","count":18,"stats":{"heightTag":0,"levels":15,"estimated":3,"skippedFar":0,"skippedSmall":0,"relations":0,"clippedBuildings":0,"droppedTrackOverlap":0,"droppedClipPieces":0},"sample":[{"poly":[[252.2,-67.9],[259.4,-75.6],[255.1,-79.5],[248,-71.8]]
+=== fetch-terrain (queensland-raceway) ===
+fetch-terrain ok: {"path":"src/data/queensland-raceway-terrain.json","bytes":261393,"nx":219,"ny":263,"datumM":37.6,"profileRangeM":[-2.2,1.95],"maxGradePct":5,"gridRangeM":[-59,54.3],"profileEvery100m":[0.1,-0.7,-2,-0.6,-0.4,-0.6,-1,-0.1,-0.1,-2.2,-1,-0.8,-1.7,-0.5,0,-1.2,0.9,0.9,1.4,1.9,0.2,0.9,1.3,0.3,-1.4,1.3,1.1
+=== fetch-trees (queensland-raceway) ===
+fetch-trees ok: {"path":"src/data/queensland-raceway-trees.json","count":26,"archCounts":{"cedar":2,"birch":3,"sparse":5,"maple":1,"oak":5,"pine":5,"spruce":2,"old-oak":2,"poplar":1},"heightRangeM":[10.3,32.9],"candidates":3220,"forestCells":26,"excludedTrack":0,"excludedBuildings":0,"truncated":0,"bytes":3277}
+=== fetch-trackside (queensland-raceway) ===
+pit sign: -1 (garages right)
+fetch-trackside ok: {"path":"src/data/queensland-raceway-trackside.json","counts":{"tyre_stack":40,"cone":4,"marshal_post":4,"armco":201,"fence":64,"hoarding":37,"marker_board":12,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0.6,"maxBoundaryClearanceM":16.2,"rule":"every footprint point >=0.5 m outside 
+wrote data/queensland-raceway-buildings.json (3200 bytes)
+wrote data/queensland-raceway-terrain.json (261393 bytes)
+wrote data/queensland-raceway-trees.json (3277 bytes)
+wrote data/queensland-raceway-trackside.json (33815 bytes)
+per-track commit skipped for queensland-raceway: Command failed: git add data/ && git commit -m "Make3D outputs: queensland-raceway [skip ci]" && git push
+Make3D complete for queensland-raceway: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+

@@ -1,0 +1,33 @@
+=== run-make3d.mjs TRACK_ID=calabogie-motorsports-park exit=0 ===
+=== fetch-buildings (calabogie-motorsports-park) ===
+[page:error] Failed to load resource: the server responded with a status of 504 (Gateway Time-out)
+[page:error] Failed to load resource: the server responded with a status of 504 ()
+fetch-buildings ok: {"path":"src/data/calabogie-motorsports-park-buildings.json","count":5,"stats":{"heightTag":0,"levels":0,"estimated":5,"skippedFar":0,"skippedSmall":0,"relations":0,"clippedBuildings":0,"droppedTrackOverlap":0,"droppedClipPieces":0},"sample":[{"poly":[[36.4,-306.1],[34.9,-327.6],[-4.7,-325],[-3.2,-3
+=== fetch-terrain (calabogie-motorsports-park) ===
+fetch-terrain ok: {"path":"src/data/calabogie-motorsports-park-terrain.json","bytes":368901,"nx":278,"ny":270,"datumM":181.1,"profileRangeM":[-6.4,3.95],"maxGradePct":10,"gridRangeM":[-11.1,8.8],"profileEvery100m":[0.8,-1,-1,-1,-1.2,-2.9,-5,-6.2,-6.2,-6,-5.7,-3.3,-1.1,0.1,0.8,1.4,3.4,3.9,3.6,2.4,3.6,3.9,3.1,1.7,0.2,-
+=== fetch-trees (calabogie-motorsports-park) ===
+fetch-trees ok: {"path":"src/data/calabogie-motorsports-park-trees.json","count":674,"archCounts":{"spruce":62,"oak":121,"birch":59,"pine":108,"cedar":33,"fir":86,"old-oak":28,"poplar":35,"maple":106,"sparse":36},"heightRangeM":[10.3,33.7],"candidates":5846,"forestCells":674,"excludedTrack":0,"excludedBuildings":0,
+=== fetch-trackside (calabogie-motorsports-park) ===
+pit sign: +1 (garages left)
+fetch-trackside ok: {"path":"src/data/calabogie-motorsports-park-trackside.json","counts":{"tyre_stack":90,"cone":9,"marshal_post":9,"armco":356,"fence":64,"hoarding":37,"marker_board":28,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0.6,"maxBoundaryClearanceM":16.2,"rule":"every footprint point >=0.5 m 
+wrote data/calabogie-motorsports-park-buildings.json (1645 bytes)
+wrote data/calabogie-motorsports-park-terrain.json (368901 bytes)
+wrote data/calabogie-motorsports-park-trees.json (46239 bytes)
+wrote data/calabogie-motorsports-park-trackside.json (56891 bytes)
+per-track commit skipped for calabogie-motorsports-park: Command failed: git add data/ && git commit -m "Make3D outputs: calabogie-motorsports-park [skip ci]" && git push
+Make3D complete for calabogie-motorsports-park: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+
