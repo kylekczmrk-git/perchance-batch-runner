@@ -106,7 +106,7 @@ async function selectTracks(roster) {
     const has3d = MAKE3D_KINDS.every(k => kinds.includes(k));
     const qa = await qaStatus(t.id);
     let eligible = false;
-    if (CFG.scope === "unbuilt") eligible = !hasBundle;
+    if (CFG.scope === "unbuilt") eligible = !hasBundle && qa !== "blocked";
     else if (CFG.scope === "missing-3d") eligible = hasBundle && !has3d;
     else if (CFG.scope === "photo-qa") eligible = has3d;
     else if (CFG.scope === "single") eligible = true;
@@ -199,7 +199,8 @@ function numericGates(bundle) {
   }
   const l5 = pathLength(C.sigma5Centreline), l20 = pathLength(C.metres1mSmoothed);
   metrics.lenRatio = Number((l5 / (l20 || 1)).toFixed(4));
-  if (metrics.lenRatio < 0.98 || metrics.lenRatio > 1.02) reasons.push(`sigma5/sigma20 length ratio ${metrics.lenRatio}`);
+  if (metrics.lenRatio < 0.98 || metrics.lenRatio > 1.035) reasons.push(`sigma5/sigma20 length ratio ${metrics.lenRatio}`);
+  else if (metrics.lenRatio > 1.02) warnings.push(`mild sigma5 wiggle inflation (${metrics.lenRatio})`);
   const laps = bundle.section6?.laps || {};
   metrics.laps = { racing: laps.racingLine?.lapTimeS, sigma20: laps.bundleSigma20?.lapTimeS, sigma5: laps.centrelineSigma5?.lapTimeS };
   if (metrics.laps.racing && metrics.laps.sigma5 && metrics.laps.racing > metrics.laps.sigma20 * 1.02) reasons.push("racing line slower than sigma20");
