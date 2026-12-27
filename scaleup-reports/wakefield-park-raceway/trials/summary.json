@@ -1,0 +1,107 @@
+[
+  {
+    "classifier": {
+      "greenMax": 13,
+      "brightMin": 30,
+      "brightMax": 150,
+      "warmMax": 9999,
+      "satMax": 9999
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "sigma5/sigma20 length ratio 1.125",
+        "racing line slower than sigma20"
+      ],
+      "warnings": [],
+      "metrics": {
+        "headlineWidthM": 17.75,
+        "validSites": 34,
+        "nAttempted": 93,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.125,
+        "laps": {
+          "racing": 90.89,
+          "sigma20": 72.81,
+          "sigma5": 84.46
+        }
+      },
+      "score": -20
+    },
+    "vlmPass": false,
+    "score": -20
+  },
+  {
+    "classifier": {
+      "greenMax": 18,
+      "brightMin": 18,
+      "brightMax": 140,
+      "warmMax": 9999,
+      "satMax": 9999
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "sigma5/sigma20 length ratio 1.1222",
+        "racing line slower than sigma20"
+      ],
+      "warnings": [
+        "low valid-site fraction (24/92)"
+      ],
+      "metrics": {
+        "headlineWidthM": 16,
+        "validSites": 24,
+        "nAttempted": 92,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.1222,
+        "laps": {
+          "racing": 90.59,
+          "sigma20": 72.66,
+          "sigma5": 84.12
+        }
+      },
+      "score": -20
+    },
+    "vlmPass": false,
+    "score": -20
+  },
+  {
+    "classifier": {
+      "greenMax": 13,
+      "brightMin": 30,
+      "brightMax": 150,
+      "warmMax": 9999,
+      "satMax": 20
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "too few valid width sites (1/109)",
+        "sigma5/sigma20 length ratio 1.1115",
+        "racing line slower than sigma20"
+      ],
+      "warnings": [],
+      "metrics": {
+        "headlineWidthM": 10,
+        "validSites": 1,
+        "nAttempted": 109,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.1115,
+        "laps": {
+          "racing": 98.25,
+          "sigma20": 83.23,
+          "sigma5": 96.92
+        }
+      },
+      "score": -30
+    },
+    "vlmPass": false,
+    "score": -30
+  }
+]

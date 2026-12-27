@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "source": "vlm",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "verdicts": [
+    {
+      "file": "pipeline-work/baskerville-raceway/qa-width-straight-median.png",
+      "tick_on_tarmac": true,
+      "confidence": 0.95,
+      "note": "The yellow line is centered on the paved racing surface, not on grass or apron."
+    },
+    {
+      "file": "pipeline-work/baskerville-raceway/qa-overlay.png",
+      "overlay_tracks_ribbon": true,
+      "confidence": 0.95,
+      "note": "Overlay follows track precisely, including exits, with no folds or off-track deviations."
+    }
+  ]
+}

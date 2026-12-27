@@ -1,0 +1,104 @@
+[
+  {
+    "classifier": {
+      "greenMax": 13,
+      "brightMin": 30,
+      "brightMax": 150,
+      "warmMax": 9999,
+      "satMax": 9999
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "too few valid width sites (5/124)",
+        "racing line slower than sigma20"
+      ],
+      "warnings": [],
+      "metrics": {
+        "headlineWidthM": 14.5,
+        "validSites": 5,
+        "nAttempted": 124,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.0195,
+        "laps": {
+          "racing": 60.1,
+          "sigma20": 54.62,
+          "sigma5": 58.29
+        }
+      },
+      "score": -20
+    },
+    "vlmPass": false,
+    "score": -20
+  },
+  {
+    "classifier": {
+      "greenMax": 18,
+      "brightMin": 18,
+      "brightMax": 140,
+      "warmMax": 9999,
+      "satMax": 9999
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "racing line slower than sigma20"
+      ],
+      "warnings": [
+        "low valid-site fraction (10/123)"
+      ],
+      "metrics": {
+        "headlineWidthM": 15.25,
+        "validSites": 10,
+        "nAttempted": 123,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.0189,
+        "laps": {
+          "racing": 57.6,
+          "sigma20": 54.32,
+          "sigma5": 57.66
+        }
+      },
+      "score": -10
+    },
+    "vlmPass": false,
+    "score": -10
+  },
+  {
+    "classifier": {
+      "greenMax": 13,
+      "brightMin": 30,
+      "brightMax": 150,
+      "warmMax": 9999,
+      "satMax": 20
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "racing line slower than sigma20"
+      ],
+      "warnings": [],
+      "metrics": {
+        "headlineWidthM": 13.5,
+        "validSites": 105,
+        "nAttempted": 120,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.0187,
+        "laps": {
+          "racing": 57.85,
+          "sigma20": 55.04,
+          "sigma5": 57.64
+        }
+      },
+      "score": -10
+    },
+    "vlmPass": false,
+    "score": -10
+  }
+]

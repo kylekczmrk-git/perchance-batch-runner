@@ -1,0 +1,111 @@
+[
+  {
+    "classifier": {
+      "greenMax": 13,
+      "brightMin": 30,
+      "brightMax": 150,
+      "warmMax": 9999,
+      "satMax": 9999
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "metresRaw turn total 0 deg != 360",
+        "sigma5/sigma20 length ratio 1.0244",
+        "racing line slower than sigma20"
+      ],
+      "warnings": [
+        "low valid-site fraction (39/132)"
+      ],
+      "metrics": {
+        "headlineWidthM": 11.5,
+        "validSites": 39,
+        "nAttempted": 132,
+        "turn_metresRaw": 0,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.0244,
+        "laps": {
+          "racing": 70.54,
+          "sigma20": 66.88,
+          "sigma5": 72.06
+        }
+      },
+      "score": -30
+    },
+    "vlmPass": false,
+    "score": -30
+  },
+  {
+    "classifier": {
+      "greenMax": 18,
+      "brightMin": 18,
+      "brightMax": 140,
+      "warmMax": 9999,
+      "satMax": 9999
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "metresRaw turn total 720 deg != 360",
+        "sigma5 turn total 0 deg != 360",
+        "sigma5/sigma20 length ratio 1.023",
+        "racing line slower than sigma20"
+      ],
+      "warnings": [],
+      "metrics": {
+        "headlineWidthM": 10.5,
+        "validSites": 66,
+        "nAttempted": 131,
+        "turn_metresRaw": 720,
+        "turn_sigma20": 360,
+        "turn_sigma5": 0,
+        "lenRatio": 1.023,
+        "laps": {
+          "racing": 72.83,
+          "sigma20": 67.64,
+          "sigma5": 72.9
+        }
+      },
+      "score": -40
+    },
+    "vlmPass": false,
+    "score": -40
+  },
+  {
+    "classifier": {
+      "greenMax": 13,
+      "brightMin": 30,
+      "brightMax": 150,
+      "warmMax": 9999,
+      "satMax": 20
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "metresRaw turn total 0 deg != 360",
+        "sigma5 turn total 0 deg != 360",
+        "sigma5/sigma20 length ratio 1.0218",
+        "racing line slower than sigma20"
+      ],
+      "warnings": [],
+      "metrics": {
+        "headlineWidthM": 12.5,
+        "validSites": 118,
+        "nAttempted": 132,
+        "turn_metresRaw": 0,
+        "turn_sigma20": 360,
+        "turn_sigma5": 0,
+        "lenRatio": 1.0218,
+        "laps": {
+          "racing": 69.01,
+          "sigma20": 66.56,
+          "sigma5": 70.96
+        }
+      },
+      "score": -40
+    },
+    "vlmPass": false,
+    "score": -40
+  }
+]

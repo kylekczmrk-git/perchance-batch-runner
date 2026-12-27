@@ -1,0 +1,70 @@
+[
+  {
+    "classifier": {
+      "greenMax": 13,
+      "brightMin": 30,
+      "brightMax": 150,
+      "warmMax": 9999,
+      "satMax": 9999
+    },
+    "gates": {
+      "pass": false,
+      "reasons": [
+        "headline width 26.5 outside 6..18 m"
+      ],
+      "warnings": [
+        "low valid-site fraction (16/240)"
+      ],
+      "metrics": {
+        "headlineWidthM": 26.5,
+        "validSites": 16,
+        "nAttempted": 240,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.0165,
+        "laps": {
+          "racing": 105.38,
+          "sigma20": 110.19,
+          "sigma5": 114.41
+        }
+      },
+      "score": -10
+    },
+    "vlmPass": false,
+    "score": -10
+  },
+  {
+    "classifier": {
+      "greenMax": 18,
+      "brightMin": 18,
+      "brightMax": 140,
+      "warmMax": 9999,
+      "satMax": 9999
+    },
+    "gates": {
+      "pass": true,
+      "reasons": [],
+      "warnings": [
+        "low valid-site fraction (37/240)"
+      ],
+      "metrics": {
+        "headlineWidthM": 18,
+        "validSites": 37,
+        "nAttempted": 240,
+        "turn_metresRaw": 360,
+        "turn_sigma20": 360,
+        "turn_sigma5": 360,
+        "lenRatio": 1.015,
+        "laps": {
+          "racing": 105.48,
+          "sigma20": 110.32,
+          "sigma5": 114.37
+        }
+      },
+      "score": 84
+    },
+    "vlmPass": true,
+    "score": 84
+  }
+]

@@ -1,6 +1,4 @@
 === run-pipeline.mjs TRACK_ID=albert-park-circuit exit=1 ===
-[page:error] Failed to load resource: the server responded with a status of 504 (Gateway Time-out)
-[page:error] Failed to load resource: the server responded with a status of 504 ()
 
 node:internal/modules/run_main:123
     triggerUncaughtException(

@@ -1,0 +1,7 @@
+{
+  "status": "blocked",
+  "trackId": "wakefield-park-raceway",
+  "reason": "T1-T9 QA blocked: sigma5/sigma20 length ratio 1.125; racing line slower than sigma20",
+  "finishedAt": "2026-12-27T16:14:04.255Z",
+  "runId": "52135024719"
+}

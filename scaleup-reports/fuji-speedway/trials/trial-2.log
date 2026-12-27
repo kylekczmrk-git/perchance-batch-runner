@@ -1,0 +1,30 @@
+=== run-pipeline.mjs TRACK_ID=fuji-speedway exit=0 ===
+[page:error] Failed to load resource: the server responded with a status of 504 (Gateway Time-out)
+wrote pipeline-work/fuji-speedway/acc.json (75300 bytes)
+wrote pipeline-work/fuji-speedway/centreline-plan-stageA.json (19716 bytes)
+wrote pipeline-work/fuji-speedway/registration.json (568 bytes)
+wrote pipeline-work/fuji-speedway/width-measurements.json (24756 bytes)
+wrote pipeline-work/fuji-speedway/nsx-racing-line.json (333325 bytes)
+wrote data/fuji-speedway-simulation.json (873304 bytes)
+wrote pipeline-work/fuji-speedway/qa-overlay.png (3010280 bytes)
+wrote pipeline-work/fuji-speedway/qa-start-crop.png (723062 bytes)
+wrote pipeline-work/fuji-speedway/qa-width-median.png (436039 bytes)
+wrote pipeline-work/fuji-speedway/qa-width-straight-median.png (436039 bytes)
+wrote pipeline-work/fuji-speedway/qa-width-widest.png (416092 bytes)
+RESULT {"trackId":"fuji-speedway","bundlePath":"src/data/fuji-speedway-simulation.json","cycleLengthM":4554,"directionWord":"anticlockwise","turnDegRaw":360,"startSource":"pit-lane midpoint projection (median of 29 pit-way nodes within 60m)","startLL":{"lat":35.372,"lon":138.926},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.207,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[4563,0]]},"snap":{"medianAbsM":3.83,"maxAbsM":14.15,"nullFrac":0.207},"centringRmsM":3.83,"width":{"attempted":229,"valid":117,"headline":23.25,"straightN":78,"cornerN":39,"exclusions":{"width>32":42,"no sustained edge":55,"centre not asphalt":14,"width<6":1}},"laps":{"sigma20":99.53,"sigma5":103.34,"racingLine":97.19,"referenceSigma20":84.49},"qaFiles":["src/tools/track-pipeline/work/fuji-speedway/qa-overlay.png","src/tools/track-pipeline/work/fuji-speedway/qa-start-crop.png","src/tools/track-pipeline/work/fuji-speedway/qa-width-median.png","src/tools/track-pipeline/work/fuji-speedway/qa-width-straight-median.png","src/tools/track-pipeline/work/fuji-speedway/qa-width-widest.png"],"verification":{"turnMetresRaw":360,"turnSmoothed5":360,"turnSigma5_5":360,"directionWord":"anticlockwise","s0LatLon":{"lat":35.37154543680187,"lon":138.92613999166923},"startLL":{"lat":35.37154348832983,"lon":138.92613761478228},"hasNote":true,"headline":23.25,"laps":{"centrelineSigma5":{"lengthM":4561,"lapTimeS":103.34,"sectorTimesS":[36.14,41.07,26.12]},"racingLine":{"lengthM":4600,"lapTimeS":97.19,"sectorTimesS":[33.74,37.8,25.64]},"bundleSigma20":{"lengthM":4497,"lapTimeS":99.53,"sectorTimesS":[35.96,38.97,24.6]}},"tokensLeft":false}}
+per-track commit skipped for fuji-speedway: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: fuji-speedway [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.0a3chwhdls5etdcfihyuuef34f.cx.internal.cloudapp.net>) not allowed
+

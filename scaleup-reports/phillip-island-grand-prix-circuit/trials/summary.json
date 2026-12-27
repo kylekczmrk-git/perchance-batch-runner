@@ -10,8 +10,10 @@
     "gates": {
       "pass": false,
       "reasons": [
-        "headline width 21 outside 10..18 m",
-        "too few valid width sites (64/224)"
+        "headline width 21 outside 6..18 m"
+      ],
+      "warnings": [
+        "low valid-site fraction (64/224)"
       ],
       "metrics": {
         "headlineWidthM": 21,
@@ -27,10 +29,10 @@
           "sigma5": 87.24
         }
       },
-      "score": -20
+      "score": -10
     },
     "vlmPass": false,
-    "score": -50
+    "score": -10
   },
   {
     "classifier": {
@@ -43,8 +45,10 @@
     "gates": {
       "pass": false,
       "reasons": [
-        "headline width 22.25 outside 10..18 m",
-        "too few valid width sites (41/224)"
+        "headline width 22.25 outside 6..18 m"
+      ],
+      "warnings": [
+        "low valid-site fraction (41/224)"
       ],
       "metrics": {
         "headlineWidthM": 22.25,
@@ -60,10 +64,10 @@
           "sigma5": 87
         }
       },
-      "score": -20
+      "score": -10
     },
     "vlmPass": false,
-    "score": -50
+    "score": -10
   },
   {
     "classifier": {
@@ -74,10 +78,11 @@
       "satMax": 20
     },
     "gates": {
-      "pass": false,
-      "reasons": [
-        "headline width 8.5 outside 10..18 m",
-        "too few valid width sites (62/223)"
+      "pass": true,
+      "reasons": [],
+      "warnings": [
+        "narrow straight median 8.5 m (plausible for tight circuits)",
+        "low valid-site fraction (62/223)"
       ],
       "metrics": {
         "headlineWidthM": 8.5,
@@ -93,9 +98,9 @@
           "sigma5": 87.88
         }
       },
-      "score": -20
+      "score": 78
     },
-    "vlmPass": false,
-    "score": -50
+    "vlmPass": true,
+    "score": 78
   }
 ]

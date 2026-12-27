@@ -1,5 +1,7 @@
 === run-pipeline.mjs TRACK_ID=the-bend-motorsport-park exit=0 ===
-wrote pipeline-work/the-bend-motorsport-park/acc.json (134862 bytes)
+[page:error] Failed to load resource: the server responded with a status of 504 (Gateway Time-out)
+[page:error] Failed to load resource: the server responded with a status of 504 ()
+wrote pipeline-work/the-bend-motorsport-park/acc.json (134870 bytes)
 wrote pipeline-work/the-bend-motorsport-park/centreline-plan-stageA.json (23221 bytes)
 wrote pipeline-work/the-bend-motorsport-park/registration.json (565 bytes)
 wrote pipeline-work/the-bend-motorsport-park/width-measurements.json (26597 bytes)
@@ -25,5 +27,5 @@ Run
 to set your account's default identity.
 Omit --global to set the identity only in this repository.
 
-fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+fatal: empty ident name (for <runner@runnervmee2he.0a3chwhdls5etdcfihyuuef34f.cx.internal.cloudapp.net>) not allowed
 

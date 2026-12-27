@@ -1,0 +1,29 @@
+=== run-pipeline.mjs TRACK_ID=morgan-park-raceway exit=0 ===
+wrote pipeline-work/morgan-park-raceway/acc.json (40635 bytes)
+wrote pipeline-work/morgan-park-raceway/centreline-plan-stageA.json (8585 bytes)
+wrote pipeline-work/morgan-park-raceway/registration.json (551 bytes)
+wrote pipeline-work/morgan-park-raceway/width-measurements.json (16234 bytes)
+wrote pipeline-work/morgan-park-raceway/nsx-racing-line.json (190804 bytes)
+wrote data/morgan-park-raceway-simulation.json (513345 bytes)
+wrote pipeline-work/morgan-park-raceway/qa-overlay.png (3201577 bytes)
+wrote pipeline-work/morgan-park-raceway/qa-start-crop.png (555670 bytes)
+wrote pipeline-work/morgan-park-raceway/qa-width-median.png (330871 bytes)
+wrote pipeline-work/morgan-park-raceway/qa-width-straight-median.png (351582 bytes)
+wrote pipeline-work/morgan-park-raceway/qa-width-widest.png (329435 bytes)
+RESULT {"trackId":"morgan-park-raceway","bundlePath":"src/data/morgan-park-raceway-simulation.json","cycleLengthM":2690,"directionWord":"clockwise","turnDegRaw":-360,"startSource":"street-via origin + STREET_START_S offset (no pit evidence)","startLL":{"lat":-28.259,"lon":152.037},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.2,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[2700,0]]},"snap":{"medianAbsM":2.13,"maxAbsM":8.33,"nullFrac":0.2},"centringRmsM":2.13,"width":{"attempted":132,"valid":118,"headline":12.5,"straightN":60,"cornerN":58,"exclusions":{"no sustained edge":7,"centre not asphalt":6,"width>32":1}},"laps":{"sigma20":66.56,"sigma5":70.96,"racingLine":69.01,"referenceSigma20":56.96},"qaFiles":["src/tools/track-pipeline/work/morgan-park-raceway/qa-overlay.png","src/tools/track-pipeline/work/morgan-park-raceway/qa-start-crop.png","src/tools/track-pipeline/work/morgan-park-raceway/qa-width-median.png","src/tools/track-pipeline/work/morgan-park-raceway/qa-width-straight-median.png","src/tools/track-pipeline/work/morgan-park-raceway/qa-width-widest.png"],"verification":{"turnMetresRaw":0,"turnSmoothed5":-360,"turnSigma5_5":-360,"directionWord":"clockwise","s0LatLon":{"lat":-28.259373749277128,"lon":152.0368922745621},"startLL":{"lat":-28.25937658588239,"lon":152.03690093205958},"hasNote":true,"headline":12.5,"laps":{"centrelineSigma5":{"lengthM":2620,"lapTimeS":70.96,"sectorTimesS":[28.78,26.51,15.67]},"racingLine":{"lengthM":2604,"lapTimeS":69.01,"sectorTimesS":[29.46,25.61,13.94]},"bundleSigma20":{"lengthM":2564,"lapTimeS":66.56,"sectorTimesS":[27.63,24.65,14.28]}},"tokensLeft":false}}
+per-track commit skipped for morgan-park-raceway: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: morgan-park-raceway [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.0a3chwhdls5etdcfihyuuef34f.cx.internal.cloudapp.net>) not allowed
+

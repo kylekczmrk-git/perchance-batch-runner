@@ -1,0 +1,29 @@
+=== run-pipeline.mjs TRACK_ID=lakeside-raceway exit=0 ===
+wrote pipeline-work/lakeside-raceway/acc.json (19984 bytes)
+wrote pipeline-work/lakeside-raceway/centreline-plan-stageA.json (11205 bytes)
+wrote pipeline-work/lakeside-raceway/registration.json (554 bytes)
+wrote pipeline-work/lakeside-raceway/width-measurements.json (14844 bytes)
+wrote pipeline-work/lakeside-raceway/nsx-racing-line.json (174414 bytes)
+wrote data/lakeside-raceway-simulation.json (473874 bytes)
+wrote pipeline-work/lakeside-raceway/qa-overlay.png (1466452 bytes)
+wrote pipeline-work/lakeside-raceway/qa-start-crop.png (547615 bytes)
+wrote pipeline-work/lakeside-raceway/qa-width-median.png (350043 bytes)
+wrote pipeline-work/lakeside-raceway/qa-width-straight-median.png (350043 bytes)
+wrote pipeline-work/lakeside-raceway/qa-width-widest.png (361063 bytes)
+RESULT {"trackId":"lakeside-raceway","bundlePath":"src/data/lakeside-raceway-simulation.json","cycleLengthM":2437,"directionWord":"clockwise","turnDegRaw":-360,"startSource":"street-via origin + STREET_START_S offset (no pit evidence)","startLL":{"lat":-27.228,"lon":152.968},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.096,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[2410,0]]},"snap":{"medianAbsM":1.76,"maxAbsM":4.39,"nullFrac":0.096},"centringRmsM":1.76,"width":{"attempted":120,"valid":105,"headline":13.5,"straightN":68,"cornerN":37,"exclusions":{"centre not asphalt":8,"no sustained edge":5,"width>32":1,"width<6":1}},"laps":{"sigma20":55.04,"sigma5":57.64,"racingLine":57.85,"referenceSigma20":47.19},"qaFiles":["src/tools/track-pipeline/work/lakeside-raceway/qa-overlay.png","src/tools/track-pipeline/work/lakeside-raceway/qa-start-crop.png","src/tools/track-pipeline/work/lakeside-raceway/qa-width-median.png","src/tools/track-pipeline/work/lakeside-raceway/qa-width-straight-median.png","src/tools/track-pipeline/work/lakeside-raceway/qa-width-widest.png"],"verification":{"turnMetresRaw":-360,"turnSmoothed5":-360,"turnSigma5_5":-360,"directionWord":"clockwise","s0LatLon":{"lat":-27.22806473203979,"lon":152.96835339630462},"startLL":{"lat":-27.228059871977656,"lon":152.9683519270851},"hasNote":true,"headline":13.5,"laps":{"centrelineSigma5":{"lengthM":2394,"lapTimeS":57.64,"sectorTimesS":[21.88,23.14,12.63]},"racingLine":{"lengthM":2420,"lapTimeS":57.85,"sectorTimesS":[21.84,23.28,12.73]},"bundleSigma20":{"lengthM":2350,"lapTimeS":55.04,"sectorTimesS":[21.5,21.96,11.58]}},"tokensLeft":false}}
+per-track commit skipped for lakeside-raceway: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: lakeside-raceway [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.0a3chwhdls5etdcfihyuuef34f.cx.internal.cloudapp.net>) not allowed
+

@@ -12,6 +12,7 @@
       "sigma5 turn total 0 deg != 360",
       "sigma5/sigma20 length ratio 1.0229"
     ],
+    "warnings": [],
     "metrics": {
       "headlineWidthM": 11.5,
       "validSites": 179,
@@ -29,5 +30,5 @@
     "score": -20
   },
   "vlmPass": false,
-  "score": -50
+  "score": -20
 }

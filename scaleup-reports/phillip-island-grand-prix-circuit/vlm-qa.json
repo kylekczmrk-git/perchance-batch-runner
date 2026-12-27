@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "source": "vlm",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "verdicts": [
+    {
+      "file": "pipeline-work/phillip-island-grand-prix-circuit/qa-width-straight-median.png",
+      "tick_on_tarmac": true,
+      "confidence": 0.95,
+      "note": "Tick is centered on dark asphalt track surface."
+    },
+    {
+      "file": "pipeline-work/phillip-island-grand-prix-circuit/qa-overlay.png",
+      "overlay_tracks_ribbon": true,
+      "confidence": 0.95,
+      "note": "Overlay follows track precisely, including exits, with no folds or off-track deviations."
+    }
+  ]
+}

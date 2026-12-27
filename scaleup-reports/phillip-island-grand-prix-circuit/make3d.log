@@ -1,0 +1,32 @@
+=== run-make3d.mjs TRACK_ID=phillip-island-grand-prix-circuit exit=0 ===
+=== fetch-buildings (phillip-island-grand-prix-circuit) ===
+[page:error] Failed to load resource: the server responded with a status of 504 (Gateway Time-out)
+fetch-buildings ok: {"path":"src/data/phillip-island-grand-prix-circuit-buildings.json","count":25,"stats":{"heightTag":0,"levels":2,"estimated":23,"skippedFar":0,"skippedSmall":1,"relations":0,"clippedBuildings":1,"droppedTrackOverlap":0,"droppedClipPieces":0},"sample":[{"poly":[[-306.9,388.9],[-277.7,303.6],[-269.9,2
+=== fetch-terrain (phillip-island-grand-prix-circuit) ===
+fetch-terrain ok: {"path":"src/data/phillip-island-grand-prix-circuit-terrain.json","bytes":392816,"nx":246,"ny":331,"datumM":41.9,"profileRangeM":[-12.45,14.05],"maxGradePct":10,"gridRangeM":[-109.1,26.8],"profileEvery100m":[3.5,2.8,1.7,-0.9,-5.6,-6.3,-5.5,-3.8,-2.7,-0.8,-1.2,-7.1,-7.4,-10.1,-10.6,-9.3,-9.1,-6.2,-3.
+=== fetch-trees (phillip-island-grand-prix-circuit) ===
+fetch-trees ok: {"path":"src/data/phillip-island-grand-prix-circuit-trees.json","count":849,"archCounts":{"oak":128,"birch":82,"pine":160,"maple":136,"fir":76,"old-oak":37,"cedar":42,"poplar":40,"spruce":101,"sparse":47},"heightRangeM":[10.2,33.8],"candidates":6588,"forestCells":873,"excludedTrack":13,"excludedBuil
+=== fetch-trackside (phillip-island-grand-prix-circuit) ===
+pit sign: +1 (garages left)
+fetch-trackside ok: {"path":"src/data/phillip-island-grand-prix-circuit-trackside.json","counts":{"tyre_stack":50,"cone":5,"marshal_post":5,"armco":266,"fence":64,"hoarding":37,"marker_board":18,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0.6,"maxBoundaryClearanceM":16.4,"rule":"every footprint point >
+wrote data/phillip-island-grand-prix-circuit-buildings.json (4071 bytes)
+wrote data/phillip-island-grand-prix-circuit-terrain.json (392816 bytes)
+wrote data/phillip-island-grand-prix-circuit-trees.json (58020 bytes)
+wrote data/phillip-island-grand-prix-circuit-trackside.json (42811 bytes)
+per-track commit skipped for phillip-island-grand-prix-circuit: Command failed: git add data/ && git commit -m "Make3D outputs: phillip-island-grand-prix-circuit [skip ci]" && git push
+Make3D complete for phillip-island-grand-prix-circuit: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.0a3chwhdls5etdcfihyuuef34f.cx.internal.cloudapp.net>) not allowed
+

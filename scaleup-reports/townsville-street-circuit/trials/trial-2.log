@@ -1,5 +1,6 @@
 === run-pipeline.mjs TRACK_ID=townsville-street-circuit exit=0 ===
-wrote pipeline-work/townsville-street-circuit/acc.json (22335 bytes)
+[page:error] Failed to load resource: the server responded with a status of 504 (Gateway Time-out)
+wrote pipeline-work/townsville-street-circuit/acc.json (22380 bytes)
 wrote pipeline-work/townsville-street-circuit/centreline-plan-stageA.json (11030 bytes)
 wrote pipeline-work/townsville-street-circuit/registration.json (554 bytes)
 wrote pipeline-work/townsville-street-circuit/width-measurements.json (15679 bytes)
@@ -25,5 +26,5 @@ Run
 to set your account's default identity.
 Omit --global to set the identity only in this repository.
 
-fatal: empty ident name (for <runner@ip-10-0-141-130.us-west-2.compute.internal>) not allowed
+fatal: empty ident name (for <runner@runnervmee2he.0a3chwhdls5etdcfihyuuef34f.cx.internal.cloudapp.net>) not allowed
 

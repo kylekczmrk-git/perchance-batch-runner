@@ -9,8 +9,10 @@
   "gates": {
     "pass": false,
     "reasons": [
-      "headline width 22.25 outside 10..18 m",
-      "too few valid width sites (41/224)"
+      "headline width 22.25 outside 6..18 m"
+    ],
+    "warnings": [
+      "low valid-site fraction (41/224)"
     ],
     "metrics": {
       "headlineWidthM": 22.25,
@@ -26,8 +28,8 @@
         "sigma5": 87
       }
     },
-    "score": -20
+    "score": -10
   },
   "vlmPass": false,
-  "score": -50
+  "score": -10
 }

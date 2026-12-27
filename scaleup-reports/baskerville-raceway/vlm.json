@@ -1,0 +1,14 @@
+{
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "photos": [],
+  "sheet": null,
+  "sat": "scaleup-reports/baskerville-raceway/sat-contact.png",
+  "satVlm": {
+    "has_pit_strip": false,
+    "pit_strip_long_sheds": 0,
+    "paddock_blocks": 0,
+    "surrounding": "farmland",
+    "confidence": 0.95,
+    "note": "No pit strip or paddock blocks visible; surrounding area appears to be farmland."
+  }
+}

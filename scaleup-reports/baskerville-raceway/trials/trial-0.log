@@ -1,0 +1,29 @@
+=== run-pipeline.mjs TRACK_ID=baskerville-raceway exit=0 ===
+wrote pipeline-work/baskerville-raceway/acc.json (10999 bytes)
+wrote pipeline-work/baskerville-raceway/centreline-plan-stageA.json (9204 bytes)
+wrote pipeline-work/baskerville-raceway/registration.json (555 bytes)
+wrote pipeline-work/baskerville-raceway/width-measurements.json (9816 bytes)
+wrote pipeline-work/baskerville-raceway/nsx-racing-line.json (140515 bytes)
+wrote data/baskerville-raceway-simulation.json (381448 bytes)
+wrote pipeline-work/baskerville-raceway/qa-overlay.png (1945155 bytes)
+wrote pipeline-work/baskerville-raceway/qa-start-crop.png (719030 bytes)
+wrote pipeline-work/baskerville-raceway/qa-width-median.png (374057 bytes)
+wrote pipeline-work/baskerville-raceway/qa-width-straight-median.png (401396 bytes)
+wrote pipeline-work/baskerville-raceway/qa-width-widest.png (401396 bytes)
+RESULT {"trackId":"baskerville-raceway","bundlePath":"src/data/baskerville-raceway-simulation.json","cycleLengthM":1980,"directionWord":"clockwise","turnDegRaw":-360,"startSource":"street-via origin + STREET_START_S offset (no pit evidence)","startLL":{"lat":-42.747,"lon":147.292},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.67,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[2010,0]]},"snap":{"medianAbsM":5.53,"maxAbsM":14.6,"nullFrac":0.67},"centringRmsM":5.53,"width":{"attempted":98,"valid":6,"headline":21.5,"straightN":1,"cornerN":5,"exclusions":{"no sustained edge":86,"centre not asphalt":6}},"laps":{"sigma20":46.24,"sigma5":48.2,"racingLine":43.8,"referenceSigma20":39.71},"qaFiles":["src/tools/track-pipeline/work/baskerville-raceway/qa-overlay.png","src/tools/track-pipeline/work/baskerville-raceway/qa-start-crop.png","src/tools/track-pipeline/work/baskerville-raceway/qa-width-median.png","src/tools/track-pipeline/work/baskerville-raceway/qa-width-straight-median.png","src/tools/track-pipeline/work/baskerville-raceway/qa-width-widest.png"],"verification":{"turnMetresRaw":-360,"turnSmoothed5":-360,"turnSigma5_5":-360,"directionWord":"clockwise","s0LatLon":{"lat":-42.74656818847168,"lon":147.29198014528154},"startLL":{"lat":-42.74657021397851,"lon":147.29199574995363},"hasNote":true,"headline":21.5,"laps":{"centrelineSigma5":{"lengthM":1948,"lapTimeS":48.2,"sectorTimesS":[14.78,20.31,13.11]},"racingLine":{"lengthM":1970,"lapTimeS":43.8,"sectorTimesS":[13.6,17.71,12.5]},"bundleSigma20":{"lengthM":1907,"lapTimeS":46.24,"sectorTimesS":[14.63,19.9,11.7]}},"tokensLeft":false}}
+per-track commit skipped for baskerville-raceway: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: baskerville-raceway [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.0a3chwhdls5etdcfihyuuef34f.cx.internal.cloudapp.net>) not allowed
+

@@ -12,6 +12,7 @@
       "reasons": [
         "sigma5/sigma20 length ratio 1.0212"
       ],
+      "warnings": [],
       "metrics": {
         "headlineWidthM": 18,
         "validSites": 68,
@@ -29,7 +30,7 @@
       "score": -10
     },
     "vlmPass": false,
-    "score": -40
+    "score": -10
   },
   {
     "classifier": {
@@ -44,6 +45,7 @@
       "reasons": [
         "sigma5/sigma20 length ratio 1.0222"
       ],
+      "warnings": [],
       "metrics": {
         "headlineWidthM": 16.5,
         "validSites": 65,
@@ -61,7 +63,7 @@
       "score": -10
     },
     "vlmPass": false,
-    "score": -40
+    "score": -10
   },
   {
     "classifier": {
@@ -76,6 +78,7 @@
       "reasons": [
         "sigma5/sigma20 length ratio 1.0217"
       ],
+      "warnings": [],
       "metrics": {
         "headlineWidthM": 13,
         "validSites": 58,
@@ -93,6 +96,6 @@
       "score": -10
     },
     "vlmPass": false,
-    "score": -40
+    "score": -10
   }
 ]

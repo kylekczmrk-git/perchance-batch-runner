@@ -1,0 +1,29 @@
+=== run-pipeline.mjs TRACK_ID=wakefield-park-raceway exit=0 ===
+wrote pipeline-work/wakefield-park-raceway/acc.json (14938 bytes)
+wrote pipeline-work/wakefield-park-raceway/centreline-plan-stageA.json (11465 bytes)
+wrote pipeline-work/wakefield-park-raceway/registration.json (556 bytes)
+wrote pipeline-work/wakefield-park-raceway/width-measurements.json (10185 bytes)
+wrote pipeline-work/wakefield-park-raceway/nsx-racing-line.json (133534 bytes)
+wrote data/wakefield-park-raceway-simulation.json (352862 bytes)
+wrote pipeline-work/wakefield-park-raceway/qa-overlay.png (2338348 bytes)
+wrote pipeline-work/wakefield-park-raceway/qa-start-crop.png (668268 bytes)
+wrote pipeline-work/wakefield-park-raceway/qa-width-median.png (382099 bytes)
+wrote pipeline-work/wakefield-park-raceway/qa-width-straight-median.png (388905 bytes)
+wrote pipeline-work/wakefield-park-raceway/qa-width-widest.png (397107 bytes)
+RESULT {"trackId":"wakefield-park-raceway","bundlePath":"src/data/wakefield-park-raceway-simulation.json","cycleLengthM":2062,"directionWord":"clockwise","turnDegRaw":-360,"startSource":"street-via origin + STREET_START_S offset (no pit evidence)","startLL":{"lat":-34.748,"lon":149.765},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.629,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[2200,0]]},"snap":{"medianAbsM":6.68,"maxAbsM":14.32,"nullFrac":0.629},"centringRmsM":6.68,"width":{"attempted":93,"valid":34,"headline":17.75,"straightN":1,"cornerN":33,"exclusions":{"no sustained edge":14,"centre not asphalt":38,"width>32":3,"width<6":4}},"laps":{"sigma20":72.81,"sigma5":84.46,"racingLine":90.89,"referenceSigma20":64},"qaFiles":["src/tools/track-pipeline/work/wakefield-park-raceway/qa-overlay.png","src/tools/track-pipeline/work/wakefield-park-raceway/qa-start-crop.png","src/tools/track-pipeline/work/wakefield-park-raceway/qa-width-median.png","src/tools/track-pipeline/work/wakefield-park-raceway/qa-width-straight-median.png","src/tools/track-pipeline/work/wakefield-park-raceway/qa-width-widest.png"],"verification":{"turnMetresRaw":-360,"turnSmoothed5":-360,"turnSigma5_5":-360,"directionWord":"clockwise","s0LatLon":{"lat":-34.74759610535132,"lon":149.76537173631957},"startLL":{"lat":-34.74761853330332,"lon":149.76533866508976},"hasNote":true,"headline":17.75,"laps":{"centrelineSigma5":{"lengthM":1846,"lapTimeS":84.46,"sectorTimesS":[28.25,30.26,25.95]},"racingLine":{"lengthM":2063,"lapTimeS":90.89,"sectorTimesS":[27.42,30.1,33.37]},"bundleSigma20":{"lengthM":1641,"lapTimeS":72.81,"sectorTimesS":[26.12,32.07,14.62]}},"tokensLeft":false}}
+per-track commit skipped for wakefield-park-raceway: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: wakefield-park-raceway [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.0a3chwhdls5etdcfihyuuef34f.cx.internal.cloudapp.net>) not allowed
+

@@ -1,4 +1,5 @@
 === run-pipeline.mjs TRACK_ID=adelaide-street-circuit exit=1 ===
+[page:error] Failed to load resource: the server responded with a status of 504 (Gateway Time-out)
 
 node:internal/modules/run_main:123
     triggerUncaughtException(

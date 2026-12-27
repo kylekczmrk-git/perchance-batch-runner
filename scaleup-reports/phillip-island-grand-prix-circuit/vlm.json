@@ -1,0 +1,61 @@
+{
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "photos": [
+    {
+      "title": "File:Philip Island Banner.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Philip_Island_Banner.jpg"
+    },
+    {
+      "title": "File:Old cars at Phillip Island racing carpark OIC.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Old_cars_at_Phillip_Island_racing_carpark_OIC.jpg"
+    },
+    {
+      "title": "File:Mathew Radisich indycar phillip island 1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mathew_Radisich_indycar_phillip_island_1.jpg"
+    },
+    {
+      "title": "File:Phillip island grand prix circuit pano.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Phillip_island_grand_prix_circuit_pano.jpg"
+    },
+    {
+      "title": "File:2017 Paul Dumbrell.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2017_Paul_Dumbrell.jpg"
+    },
+    {
+      "title": "File:Aprilia RS 660 Phillip Island Tribute.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Aprilia_RS_660_Phillip_Island_Tribute.jpg"
+    }
+  ],
+  "sheet": "scaleup-reports/phillip-island-grand-prix-circuit/contact-photos.png",
+  "sat": "scaleup-reports/phillip-island-grand-prix-circuit/sat-contact.png",
+  "photoVlm": {
+    "archetypes": [
+      "pitgarage",
+      "paddock",
+      "grandstand"
+    ],
+    "roof_types": {
+      "pitgarage": "flat",
+      "house": "flat",
+      "barn": "flat"
+    },
+    "pit_side": "right",
+    "specials": [
+      "gantry",
+      "armco",
+      "tyre_wall",
+      "fence",
+      "hoarding"
+    ],
+    "confidence": 0.95,
+    "note": "Visible pit garages, paddock, grandstand, and safety barriers."
+  },
+  "satVlm": {
+    "has_pit_strip": false,
+    "pit_strip_long_sheds": 0,
+    "paddock_blocks": 0,
+    "surrounding": "mixed",
+    "confidence": 0,
+    "note": "No map data available to assess features."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "pass": true,
+  "source": "vlm",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "verdicts": [
+    {
+      "file": "pipeline-work/twin-ring-motegi/qa-width-straight-median.png",
+      "tick_on_tarmac": true,
+      "confidence": 0.95,
+      "note": "The red tick is centered on the paved surface, clearly on the tarmac, not on grass or apron."
+    },
+    {
+      "file": "pipeline-work/twin-ring-motegi/qa-overlay.png",
+      "overlay_tracks_ribbon": true,
+      "confidence": 0.95,
+      "note": "Overlay follows track precisely with no folds or off-track excursions."
+    }
+  ]
+}

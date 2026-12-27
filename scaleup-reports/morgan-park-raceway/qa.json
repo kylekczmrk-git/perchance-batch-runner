@@ -1,0 +1,7 @@
+{
+  "status": "blocked",
+  "trackId": "morgan-park-raceway",
+  "reason": "T1-T9 QA blocked: metresRaw turn total 0 deg != 360; sigma5/sigma20 length ratio 1.0244; racing line slower than sigma20",
+  "finishedAt": "2026-12-27T16:14:28.241Z",
+  "runId": "52135024719"
+}

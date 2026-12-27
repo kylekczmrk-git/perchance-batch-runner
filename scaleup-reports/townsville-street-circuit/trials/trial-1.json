@@ -11,6 +11,7 @@
     "reasons": [
       "sigma5/sigma20 length ratio 1.0222"
     ],
+    "warnings": [],
     "metrics": {
       "headlineWidthM": 16.5,
       "validSites": 65,
@@ -28,5 +29,5 @@
     "score": -10
   },
   "vlmPass": false,
-  "score": -40
+  "score": -10
 }

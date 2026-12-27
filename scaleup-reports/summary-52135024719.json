@@ -1,0 +1,513 @@
+{
+  "runId": "52135024719",
+  "scope": "unbuilt",
+  "dryRun": false,
+  "elapsedMin": 8.5,
+  "processed": 20,
+  "addedToManifest": 4,
+  "statusCounts": {
+    "blocked": 16,
+    "pass": 2,
+    "pass-generic": 2
+  },
+  "results": [
+    {
+      "trackId": "naval-base-coronado-circuit",
+      "name": "Naval Base Coronado Circuit",
+      "startedAt": "2026-12-27T16:07:28.024Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "no centre found and no bundle exists"
+    },
+    {
+      "trackId": "streets-of-toronto",
+      "name": "Streets of Toronto",
+      "startedAt": "2026-12-27T16:07:28.984Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "T1-T9 failed all classifier trials"
+    },
+    {
+      "trackId": "shannonville-motorsport-park",
+      "name": "Shannonville Motorsport Park",
+      "startedAt": "2026-12-27T16:07:55.047Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 2,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 20
+          },
+          "gates": {
+            "headlineWidthM": 11.5,
+            "validSites": 179,
+            "nAttempted": 190,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 0,
+            "lenRatio": 1.0229,
+            "laps": {
+              "racing": 94.55,
+              "sigma20": 95.18,
+              "sigma5": 101.41
+            }
+          },
+          "vlmPass": false,
+          "score": -20
+        }
+      ],
+      "status": "blocked",
+      "error": "T1-T9 QA blocked: sigma5 turn total 0 deg != 360; sigma5/sigma20 length ratio 1.0229"
+    },
+    {
+      "trackId": "autodromo-de-queretaro",
+      "name": "Autódromo de Querétaro",
+      "startedAt": "2026-12-27T16:08:39.552Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "T1-T9 failed all classifier trials"
+    },
+    {
+      "trackId": "albert-park-circuit",
+      "name": "Albert Park Circuit",
+      "startedAt": "2026-12-27T16:08:59.417Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "T1-T9 failed all classifier trials"
+    },
+    {
+      "trackId": "mount-panorama-circuit",
+      "name": "Mount Panorama Circuit",
+      "startedAt": "2026-12-27T16:09:22.681Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "T1-T9 failed all classifier trials"
+    },
+    {
+      "trackId": "phillip-island-grand-prix-circuit",
+      "name": "Phillip Island Grand Prix Circuit",
+      "startedAt": "2026-12-27T16:09:30.156Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 2,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 20
+          },
+          "gates": {
+            "headlineWidthM": 8.5,
+            "validSites": 62,
+            "nAttempted": 223,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0093,
+            "laps": {
+              "racing": 85.43,
+              "sigma20": 86.18,
+              "sigma5": 87.88
+            }
+          },
+          "vlmPass": true,
+          "score": 78
+        },
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        },
+        {
+          "stage": "VLM-classification",
+          "archetypes": [
+            "pitgarage",
+            "paddock",
+            "grandstand"
+          ],
+          "confidence": 0.95
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "the-bend-motorsport-park",
+      "name": "The Bend Motorsport Park",
+      "startedAt": "2026-12-27T16:10:16.737Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 2,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 20
+          },
+          "gates": {
+            "headlineWidthM": 8.5,
+            "validSites": 114,
+            "nAttempted": 251,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0116,
+            "laps": {
+              "racing": 104.19,
+              "sigma20": 108.85,
+              "sigma5": 112.54
+            }
+          },
+          "vlmPass": true,
+          "score": 78
+        },
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        },
+        {
+          "stage": "VLM-classification",
+          "archetypes": [
+            "pitgarage",
+            "paddock",
+            "grandstand"
+          ],
+          "confidence": 0.95
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "adelaide-street-circuit",
+      "name": "Adelaide Street Circuit",
+      "startedAt": "2026-12-27T16:11:12.998Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "T1-T9 failed all classifier trials"
+    },
+    {
+      "trackId": "surfers-paradise-street-circuit",
+      "name": "Surfers Paradise Street Circuit",
+      "startedAt": "2026-12-27T16:11:19.592Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "T1-T9 failed all classifier trials"
+    },
+    {
+      "trackId": "newcastle-street-circuit",
+      "name": "Newcastle Street Circuit",
+      "startedAt": "2026-12-27T16:11:32.683Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "T1-T9 failed all classifier trials"
+    },
+    {
+      "trackId": "townsville-street-circuit",
+      "name": "Townsville Street Circuit",
+      "startedAt": "2026-12-27T16:11:44.174Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 0,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 9999
+          },
+          "gates": {
+            "headlineWidthM": 18,
+            "validSites": 68,
+            "nAttempted": 145,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0212,
+            "laps": {
+              "racing": 70.94,
+              "sigma20": 72.44,
+              "sigma5": 76.9
+            }
+          },
+          "vlmPass": false,
+          "score": -10
+        }
+      ],
+      "status": "blocked",
+      "error": "T1-T9 QA blocked: sigma5/sigma20 length ratio 1.0212"
+    },
+    {
+      "trackId": "lakeside-raceway",
+      "name": "Lakeside Raceway",
+      "startedAt": "2026-12-27T16:12:18.810Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 1,
+          "classifier": {
+            "greenMax": 18,
+            "brightMin": 18,
+            "brightMax": 140,
+            "warmMax": 9999,
+            "satMax": 9999
+          },
+          "gates": {
+            "headlineWidthM": 15.25,
+            "validSites": 10,
+            "nAttempted": 123,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0189,
+            "laps": {
+              "racing": 57.6,
+              "sigma20": 54.32,
+              "sigma5": 57.66
+            }
+          },
+          "vlmPass": false,
+          "score": -10
+        }
+      ],
+      "status": "blocked",
+      "error": "T1-T9 QA blocked: racing line slower than sigma20"
+    },
+    {
+      "trackId": "baskerville-raceway",
+      "name": "Baskerville Raceway",
+      "startedAt": "2026-12-27T16:12:34.338Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 2,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 20
+          },
+          "gates": {
+            "headlineWidthM": 11,
+            "validSites": 84,
+            "nAttempted": 98,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0175,
+            "laps": {
+              "racing": 44.8,
+              "sigma20": 46.2,
+              "sigma5": 48.24
+            }
+          },
+          "vlmPass": true,
+          "score": 88
+        },
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        }
+      ],
+      "status": "pass-generic"
+    },
+    {
+      "trackId": "calder-park-raceway",
+      "name": "Calder Park Raceway",
+      "startedAt": "2026-12-27T16:13:20.394Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 0,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 9999
+          },
+          "gates": {
+            "headlineWidthM": 16.5,
+            "validSites": 11,
+            "nAttempted": 148,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.027,
+            "laps": {
+              "racing": 70.51,
+              "sigma20": 71.37,
+              "sigma5": 76.78
+            }
+          },
+          "vlmPass": false,
+          "score": -10
+        }
+      ],
+      "status": "blocked",
+      "error": "T1-T9 QA blocked: sigma5/sigma20 length ratio 1.027"
+    },
+    {
+      "trackId": "wakefield-park-raceway",
+      "name": "Wakefield Park Raceway",
+      "startedAt": "2026-12-27T16:13:41.607Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 0,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 9999
+          },
+          "gates": {
+            "headlineWidthM": 17.75,
+            "validSites": 34,
+            "nAttempted": 93,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.125,
+            "laps": {
+              "racing": 90.89,
+              "sigma20": 72.81,
+              "sigma5": 84.46
+            }
+          },
+          "vlmPass": false,
+          "score": -20
+        }
+      ],
+      "status": "blocked",
+      "error": "T1-T9 QA blocked: sigma5/sigma20 length ratio 1.125; racing line slower than sigma20"
+    },
+    {
+      "trackId": "morgan-park-raceway",
+      "name": "Morgan Park Raceway",
+      "startedAt": "2026-12-27T16:14:04.255Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 0,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 9999
+          },
+          "gates": {
+            "headlineWidthM": 11.5,
+            "validSites": 39,
+            "nAttempted": 132,
+            "turn_metresRaw": 0,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0244,
+            "laps": {
+              "racing": 70.54,
+              "sigma20": 66.88,
+              "sigma5": 72.06
+            }
+          },
+          "vlmPass": false,
+          "score": -30
+        }
+      ],
+      "status": "blocked",
+      "error": "T1-T9 QA blocked: metresRaw turn total 0 deg != 360; sigma5/sigma20 length ratio 1.0244; racing line slower than sigma20"
+    },
+    {
+      "trackId": "suzuka-international-racing-course",
+      "name": "Suzuka International Racing Course",
+      "startedAt": "2026-12-27T16:14:28.241Z",
+      "stages": [],
+      "status": "blocked",
+      "error": "T1-T9 failed all classifier trials"
+    },
+    {
+      "trackId": "fuji-speedway",
+      "name": "Fuji Speedway",
+      "startedAt": "2026-12-27T16:14:47.941Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 0,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 9999
+          },
+          "gates": {
+            "headlineWidthM": 28,
+            "validSites": 15,
+            "nAttempted": 228,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.0175,
+            "laps": {
+              "racing": 96.18,
+              "sigma20": 99.56,
+              "sigma5": 103.37
+            }
+          },
+          "vlmPass": false,
+          "score": -10
+        }
+      ],
+      "status": "blocked",
+      "error": "T1-T9 QA blocked: headline width 28 outside 6..18 m"
+    },
+    {
+      "trackId": "twin-ring-motegi",
+      "name": "Twin Ring Motegi",
+      "startedAt": "2026-12-27T16:15:13.278Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 1,
+          "classifier": {
+            "greenMax": 18,
+            "brightMin": 18,
+            "brightMax": 140,
+            "warmMax": 9999,
+            "satMax": 9999
+          },
+          "gates": {
+            "headlineWidthM": 18,
+            "validSites": 37,
+            "nAttempted": 240,
+            "turn_metresRaw": 360,
+            "turn_sigma20": 360,
+            "turn_sigma5": 360,
+            "lenRatio": 1.015,
+            "laps": {
+              "racing": 105.48,
+              "sigma20": 110.32,
+              "sigma5": 114.37
+            }
+          },
+          "vlmPass": true,
+          "score": 84
+        },
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        }
+      ],
+      "status": "pass-generic"
+    }
+  ]
+}

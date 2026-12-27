@@ -1,0 +1,29 @@
+=== run-pipeline.mjs TRACK_ID=calder-park-raceway exit=0 ===
+wrote pipeline-work/calder-park-raceway/acc.json (16826 bytes)
+wrote pipeline-work/calder-park-raceway/centreline-plan-stageA.json (8712 bytes)
+wrote pipeline-work/calder-park-raceway/registration.json (566 bytes)
+wrote pipeline-work/calder-park-raceway/width-measurements.json (14189 bytes)
+wrote pipeline-work/calder-park-raceway/nsx-racing-line.json (212756 bytes)
+wrote data/calder-park-raceway-simulation.json (564287 bytes)
+wrote pipeline-work/calder-park-raceway/qa-overlay.png (3030942 bytes)
+wrote pipeline-work/calder-park-raceway/qa-start-crop.png (692738 bytes)
+wrote pipeline-work/calder-park-raceway/qa-width-median.png (437678 bytes)
+wrote pipeline-work/calder-park-raceway/qa-width-straight-median.png (427407 bytes)
+wrote pipeline-work/calder-park-raceway/qa-width-widest.png (430997 bytes)
+RESULT {"trackId":"calder-park-raceway","bundlePath":"src/data/calder-park-raceway-simulation.json","cycleLengthM":2952,"directionWord":"clockwise","turnDegRaw":-360,"startSource":"pit-lane midpoint projection (median of 4 pit-way nodes within 60m)","startLL":{"lat":-37.671,"lon":144.759},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.758,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0],[3000,0]]},"snap":{"medianAbsM":5.39,"maxAbsM":14.42,"nullFrac":0.758},"centringRmsM":5.39,"width":{"attempted":147,"valid":5,"headline":20.5,"straightN":1,"cornerN":4,"exclusions":{"no sustained edge":141,"centre not asphalt":1}},"laps":{"sigma20":71.19,"sigma5":76.51,"racingLine":71.46,"referenceSigma20":61.58},"qaFiles":["src/tools/track-pipeline/work/calder-park-raceway/qa-overlay.png","src/tools/track-pipeline/work/calder-park-raceway/qa-start-crop.png","src/tools/track-pipeline/work/calder-park-raceway/qa-width-median.png","src/tools/track-pipeline/work/calder-park-raceway/qa-width-straight-median.png","src/tools/track-pipeline/work/calder-park-raceway/qa-width-widest.png"],"verification":{"turnMetresRaw":0,"turnSmoothed5":-360,"turnSigma5_5":-360,"directionWord":"clockwise","s0LatLon":{"lat":-37.670562013684695,"lon":144.7592874015475},"startLL":{"lat":-37.67056568352896,"lon":144.75928941478242},"hasNote":true,"headline":20.5,"laps":{"centrelineSigma5":{"lengthM":2928,"lapTimeS":76.51,"sectorTimesS":[17.56,38.42,20.53]},"racingLine":{"lengthM":3006,"lapTimeS":71.46,"sectorTimesS":[16.76,32.48,22.22]},"bundleSigma20":{"lengthM":2856,"lapTimeS":71.19,"sectorTimesS":[17.19,36.91,17.09]}},"tokensLeft":false}}
+per-track commit skipped for calder-park-raceway: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: calder-park-raceway [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.0a3chwhdls5etdcfihyuuef34f.cx.internal.cloudapp.net>) not allowed
+

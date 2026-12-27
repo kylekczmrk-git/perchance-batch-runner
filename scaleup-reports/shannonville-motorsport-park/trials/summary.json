@@ -10,10 +10,12 @@
     "gates": {
       "pass": false,
       "reasons": [
-        "headline width 21.5 outside 10..18 m",
-        "too few valid width sites (20/189)",
+        "headline width 21.5 outside 6..18 m",
         "metresRaw turn total 720 deg != 360",
         "sigma5/sigma20 length ratio 1.0239"
+      ],
+      "warnings": [
+        "low valid-site fraction (20/189)"
       ],
       "metrics": {
         "headlineWidthM": 21.5,
@@ -29,10 +31,10 @@
           "sigma5": 100.39
         }
       },
-      "score": -40
+      "score": -30
     },
     "vlmPass": false,
-    "score": -70
+    "score": -30
   },
   {
     "classifier": {
@@ -45,10 +47,11 @@
     "gates": {
       "pass": false,
       "reasons": [
-        "headline width 19.75 outside 10..18 m",
+        "headline width 19.75 outside 6..18 m",
         "too few valid width sites (4/194)",
         "sigma5/sigma20 length ratio 1.0252"
       ],
+      "warnings": [],
       "metrics": {
         "headlineWidthM": 19.75,
         "validSites": 4,
@@ -66,7 +69,7 @@
       "score": -30
     },
     "vlmPass": false,
-    "score": -60
+    "score": -30
   },
   {
     "classifier": {
@@ -82,6 +85,7 @@
         "sigma5 turn total 0 deg != 360",
         "sigma5/sigma20 length ratio 1.0229"
       ],
+      "warnings": [],
       "metrics": {
         "headlineWidthM": 11.5,
         "validSites": 179,
@@ -99,6 +103,6 @@
       "score": -20
     },
     "vlmPass": false,
-    "score": -50
+    "score": -20
   }
 ]

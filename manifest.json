@@ -344,6 +344,28 @@
       }
     },
     {
+      "id": "baskerville-raceway",
+      "label": "Baskerville Raceway",
+      "make3d": true,
+      "satFrame": {
+        "lat0": -42.7460423,
+        "lon0": 147.2962455,
+        "kx": 81658,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass-generic",
+        "vlmVerified": false,
+        "metrics": {
+          "buildCount": 12,
+          "propCount": 378,
+          "treeCount": 4,
+          "clearanceM": 7.76,
+          "gantries": 0
+        }
+      }
+    },
+    {
       "id": "bedford-autodrome",
       "label": "Bedford Autodrome",
       "make3d": true,
@@ -1070,6 +1092,28 @@
       }
     },
     {
+      "id": "phillip-island-grand-prix-circuit",
+      "label": "Phillip Island Grand Prix Circuit",
+      "make3d": true,
+      "satFrame": {
+        "lat0": -38.5034011,
+        "lon0": 145.2347346,
+        "kx": 87018,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": true,
+        "metrics": {
+          "buildCount": 25,
+          "propCount": 449,
+          "treeCount": 849,
+          "clearanceM": 4.02,
+          "gantries": 0
+        }
+      }
+    },
+    {
       "id": "portland-international-raceway",
       "label": "Portland International Raceway",
       "make3d": true,
@@ -1323,6 +1367,28 @@
       }
     },
     {
+      "id": "the-bend-motorsport-park",
+      "label": "The Bend Motorsport Park",
+      "make3d": true,
+      "satFrame": {
+        "lat0": -35.3066725,
+        "lon0": 139.5149002,
+        "kx": 90743,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": true,
+        "metrics": {
+          "buildCount": 15,
+          "propCount": 567,
+          "treeCount": 72,
+          "clearanceM": 2.78,
+          "gantries": 0
+        }
+      }
+    },
+    {
       "id": "three-sisters-circuit",
       "label": "Three Sisters Circuit",
       "make3d": true,
@@ -1353,6 +1419,28 @@
         "lon0": 6.5211812,
         "kx": 66983,
         "ky": 111195
+      }
+    },
+    {
+      "id": "twin-ring-motegi",
+      "label": "Twin Ring Motegi",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 36.5328489,
+        "lon0": 140.2312057,
+        "kx": 89347,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass-generic",
+        "vlmVerified": false,
+        "metrics": {
+          "buildCount": 30,
+          "propCount": 491,
+          "treeCount": 1309,
+          "clearanceM": 3.94,
+          "gantries": 0
+        }
       }
     },
     {

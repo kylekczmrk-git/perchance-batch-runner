@@ -1,0 +1,31 @@
+=== run-make3d.mjs TRACK_ID=baskerville-raceway exit=0 ===
+=== fetch-buildings (baskerville-raceway) ===
+fetch-buildings ok: {"path":"src/data/baskerville-raceway-buildings.json","count":12,"stats":{"heightTag":0,"levels":0,"estimated":12,"skippedFar":4,"skippedSmall":0,"relations":0,"clippedBuildings":0,"droppedTrackOverlap":0,"droppedClipPieces":0},"sample":[{"poly":[[-241.9,-49],[-234.6,-41.4],[-212.6,-62.2],[-219.8,-6
+=== fetch-terrain (baskerville-raceway) ===
+fetch-terrain ok: {"path":"src/data/baskerville-raceway-terrain.json","bytes":260026,"nx":245,"ny":219,"datumM":57.6,"profileRangeM":[-10.5,25.45],"maxGradePct":15,"gridRangeM":[-39.4,93.4],"profileEvery100m":[-7.1,-10.4,-7.4,-4.9,-0.4,3.4,11.4,20,25.4,21.1,8.6,0.8,-0.8,5.9,5.4,-0.2,-2.8,-5.5,-3.9,-4.5]}
+=== fetch-trees (baskerville-raceway) ===
+fetch-trees ok: {"path":"src/data/baskerville-raceway-trees.json","count":4,"archCounts":{"oak":1,"pine":2,"spruce":1},"heightRangeM":[15.5,32.9],"candidates":2760,"forestCells":4,"excludedTrack":0,"excludedBuildings":0,"truncated":0,"bytes":1749}
+=== fetch-trackside (baskerville-raceway) ===
+pit sign: -1 (garages right)
+fetch-trackside ok: {"path":"src/data/baskerville-raceway-trackside.json","counts":{"tyre_stack":50,"cone":5,"marshal_post":5,"armco":203,"fence":64,"hoarding":37,"marker_board":10,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0.6,"maxBoundaryClearanceM":16.3,"rule":"every footprint point >=0.5 m outside
+wrote data/baskerville-raceway-buildings.json (2461 bytes)
+wrote data/baskerville-raceway-terrain.json (260026 bytes)
+wrote data/baskerville-raceway-trees.json (1749 bytes)
+wrote data/baskerville-raceway-trackside.json (35622 bytes)
+per-track commit skipped for baskerville-raceway: Command failed: git add data/ && git commit -m "Make3D outputs: baskerville-raceway [skip ci]" && git push
+Make3D complete for baskerville-raceway: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.0a3chwhdls5etdcfihyuuef34f.cx.internal.cloudapp.net>) not allowed
+
