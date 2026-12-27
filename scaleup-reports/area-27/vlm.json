@@ -1,17 +1,14 @@
 {
-  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
-  "photos": [
-    {
-      "title": "File:Car Race 660 Speedway, New Brunswick (40597010591).jpg",
-      "url": "https://commons.wikimedia.org/wiki/File:Car_Race_660_Speedway,_New_Brunswick_(40597010591).jpg"
-    },
-    {
-      "title": "File:Car Race 660 Speedway, New Brunswick (40554634352).jpg",
-      "url": "https://commons.wikimedia.org/wiki/File:Car_Race_660_Speedway,_New_Brunswick_(40554634352).jpg"
-    }
-  ],
-  "sheet": "scaleup-reports/area-27/contact-photos.png",
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "photos": [],
+  "sheet": null,
   "sat": "scaleup-reports/area-27/sat-contact.png",
-  "photoVlm": null,
-  "satVlm": null
+  "satVlm": {
+    "has_pit_strip": false,
+    "pit_strip_long_sheds": 0,
+    "paddock_blocks": 0,
+    "surrounding": "mixed",
+    "confidence": 0,
+    "note": "No map data available to assess features."
+  }
 }
