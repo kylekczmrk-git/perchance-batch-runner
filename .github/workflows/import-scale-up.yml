@@ -1,9 +1,10 @@
-name: Import RT3 scale-up workflow
+name: Import RT3 scale-up script
 on:
   push:
     branches: [main]
     paths:
       - "scale-up-package.zip"
+      - ".github/workflows/import-scale-up.yml"
 permissions:
   contents: write
 jobs:
@@ -11,16 +12,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unzip scale-up package
+      - name: Unzip scale-up script (skip .github/workflows)
         run: |
-          unzip -o scale-up-package.zip
-          rm scale-up-package.zip
-          test -f .github/workflows/scale-up.yml
+          unzip -o scale-up-package.zip -x ".github/*"
+          rm -f scale-up-package.zip
           test -f scripts/scale-up.mjs
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@github.com"
-          git add .github/workflows/scale-up.yml scripts/scale-up.mjs
+          git add scripts/scale-up.mjs
           if ! git diff --cached --quiet; then
-            git commit -m "Install RT3 scale-up workflow [skip ci]"
+            git commit -m "Install RT3 scale-up script [skip ci]"
             git push
           fi
