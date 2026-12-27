@@ -104,8 +104,9 @@ async function selectTracks(roster) {
     else if (CFG.scope === "photo-qa") eligible = has3d;
     else if (CFG.scope === "single") eligible = true;
     else eligible = true; // all
-    if (CFG.tracks.length) eligible = CFG.tracks.includes(t.id);
-    if (eligible && qa !== "pass" && qa !== "pass-generic") chosen.push({ ...t, kinds });
+    const forced = CFG.tracks.length > 0;
+    if (forced) eligible = CFG.tracks.includes(t.id);
+    if (eligible && (forced || (qa !== "pass" && qa !== "pass-generic"))) chosen.push({ ...t, kinds });
   }
   log(`Selected ${chosen.length} candidate track(s) for scope=${CFG.scope}`);
   return chosen.slice(0, CFG.chunkSize);
@@ -452,11 +453,12 @@ async function processTrack(track) {
     }
 
     const audit = await auditOutputs(id, bundle);
+    const vlmVerified = !!(vlm?.photoVlm?.confidence >= 0.7);
+    const finalStatus = audit.status === "pass" && !vlmVerified && CFG.useVlm ? "pass-generic" : audit.status;
     await writeJson(`${dir}/qa.json`, {
-      ...audit, status: audit.status === "pass" && vlm?.photoVlm?.confidence < 0.7 ? "pass-generic" : audit.status,
-      vlmVerified: !!(vlm?.photoVlm?.confidence >= 0.7), finishedAt: new Date().toISOString(), runId: CFG.runId,
+      ...audit, status: finalStatus, vlmVerified, finishedAt: new Date().toISOString(), runId: CFG.runId,
     });
-    result.status = audit.status;
+    result.status = finalStatus;
     return result;
   } catch (e) {
     log(`  ${id} ERROR: ${causeStr(e)}`);
@@ -516,7 +518,7 @@ async function main() {
     "## RT3 scale-up batch", "",
     `**${summary.processed} tracks processed in ${summary.elapsedMin} min** | added to manifest: ${added}`,
     "", "| Track | Status | Notes |", "| --- | --- | --- |",
-    ...results.map(r => `| ${r.trackId} | ${r.status} | ${(r.error || r?.stages?.map(s => s.stage).join(" â†’ ") || "").slice(0, 160)} |`),
+    ...results.map(r => `| ${r.trackId} | ${r.status} | ${(r.error || r?.stages?.map(s => s.stage).join(" → ") || "").slice(0, 160)} |`),
     "",
     "Outputs map: see `src/github-scaleup/README.md` (also committed as `scaleup-reports/OUTPUTS.md`).",
   ];
