@@ -83,8 +83,15 @@ async function loadManifest() {
 }
 async function dataKinds(id) {
   const out = [];
-  for (const k of ["simulation", ...MAKE3D_KINDS]) if (await exists(`data/${id}-${k}.json`)) out.push(k);
+  if (await bundleFile(id)) out.push("simulation");
+  for (const k of MAKE3D_KINDS) if (await exists(`data/${id}-${k}.json`)) out.push(k);
   return out;
+}
+async function bundleFile(id) {
+  for (const p of [`data/${id}-simulation.json`, `make3d-inputs/${id}/${id}-simulation.json`]) {
+    if (await exists(p)) return p;
+  }
+  return null;
 }
 async function qaStatus(id) {
   if (!await exists(`scaleup-reports/${id}/qa.json`)) return null;
@@ -154,9 +161,11 @@ async function ensureConfig(track) {
 // ---------- Numeric QA gates ----------
 function turnTotal(arr) {
   let s = 0;
-  for (let i = 0; i < arr.length; i++) {
-    const a = arr[i], b = arr[(i + 1) % arr.length];
-    s += Math.atan2(a.x * b.y - a.y * b.x, a.x * b.x + a.y * b.y);
+  const n = arr.length;
+  for (let i = 0; i < n; i++) {
+    const a = arr[(i - 1 + n) % n], p = arr[i], b = arr[(i + 1) % n];
+    const ux = p.x - a.x, uy = p.y - a.y, vx = b.x - p.x, vy = b.y - p.y;
+    s += Math.atan2(ux * vy - uy * vx, ux * vx + uy * vy);
   }
   return s * 180 / Math.PI;
 }
@@ -423,7 +432,9 @@ async function processTrack(track) {
   log(`=== ${id} (${track.name}) ===`);
   const result = { trackId: id, name: track.name, startedAt: new Date().toISOString(), stages: [] };
   try {
-    let bundle = await exists(`data/${id}-simulation.json`) ? await readJson(`data/${id}-simulation.json`) : null;
+    const hadDataBundle = await exists(`data/${id}-simulation.json`);
+    const bf = await bundleFile(id);
+    let bundle = bf ? await readJson(bf) : null;
     const cfg = await ensureConfig(track);
     if (!cfg && !bundle) throw new Error("no centre found and no bundle exists");
 
@@ -446,10 +457,16 @@ async function processTrack(track) {
           if (gates.pass && vlm.pass) break;
         }
         await writeJson(`${dir}/trials/summary.json`, trials);
-        if (!best) throw new Error("T1-T9 failed all classifier trials");
+        if (!best) {
+          if (!hadDataBundle && await exists(`data/${id}-simulation.json`)) await fsp.unlink(P(`data/${id}-simulation.json`));
+          throw new Error("T1-T9 failed all classifier trials");
+        }
         bundle = best.bundle;
         result.stages.push({ stage: "T1-T9", trial: best.trial, classifier: best.classifier, gates: best.gates.metrics, vlmPass: best.vlm.pass, score: best.score });
-        if (!best.gates.pass) throw new Error(`T1-T9 QA blocked: ${best.gates.reasons.join("; ")}`);
+        if (!best.gates.pass) {
+          if (!hadDataBundle && await exists(`data/${id}-simulation.json`)) await fsp.unlink(P(`data/${id}-simulation.json`));
+          throw new Error(`T1-T9 QA blocked: ${best.gates.reasons.join("; ")}`);
+        }
     }
 
     const centre = bundle.centreline.centroid;
