@@ -200,20 +200,32 @@ async function download(ref, outPath) {
   await fsp.writeFile(P(outPath), Buffer.from(await r.arrayBuffer()));
 }
 async function commonsPhotos(track, dir) {
-  const q = `${track.name} circuit racing track`;
-  const url = "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=" +
-    encodeURIComponent(q) + "&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url|size&iiurlwidth=640&format=json";
-  const j = await fetchJson(url);
-  const pages = Object.values(j?.query?.pages || {}).filter(p => /\.(jpe?g|png)/i.test(p.title || ""));
-  const files = [];
+  const queries = [
+    `${track.name} circuit racing track`,
+    `${track.name} circuit`,
+    `${track.name} raceway`,
+  ];
+  const seen = new Set(), files = [];
   let i = 0;
-  for (const p of pages) {
-    const thumb = p.imageinfo?.[0]?.thumburl;
-    if (!thumb) continue;
-    const out = `${dir}/ref-${i}.jpg`;
-    try { await download(thumb, out); files.push({ path: out, title: p.title, url: p.imageinfo[0].descriptionurl }); }
-    catch (e) { log(`  photo download skipped: ${causeStr(e)}`); }
-    if (++i >= 6) break;
+  for (const q of queries) {
+    if (files.length >= 6) break;
+    const url = "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=" +
+      encodeURIComponent(q) + "&gsrnamespace=6&gsrlimit=10&prop=imageinfo&iiprop=url|size&iiurlwidth=640&format=json";
+    let j;
+    try { j = await fetchJson(url); } catch (e) { log(`  Commons search failed (${q}): ${causeStr(e)}`); continue; }
+    const pages = Object.values(j?.query?.pages || {})
+      .filter(p => /\.(jpe?g|png)$/i.test(p.title || "") && !/map|logo|diagram|plan|symbol|flag/i.test(p.title || ""))
+      .sort((a, b) => (a.index || 99) - (b.index || 99));
+    for (const p of pages) {
+      if (seen.has(p.title)) continue;
+      seen.add(p.title);
+      const thumb = p.imageinfo?.[0]?.thumburl;
+      if (!thumb) continue;
+      const out = `${dir}/ref-${i}.jpg`;
+      try { await download(thumb, out); files.push({ path: out, title: p.title, url: p.imageinfo[0].descriptionurl }); }
+      catch (e) { log(`  photo download skipped: ${causeStr(e)}`); }
+      if (++i >= 6) break;
+    }
   }
   await writeJson(`${dir}/refs.json`, files);
   return files;
