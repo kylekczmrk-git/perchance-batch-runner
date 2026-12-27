@@ -1,0 +1,123 @@
+name: RT3 Track Scale-Up (T1-T9 + Make3D + VLM QA)
+
+on:
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: "Which tracks to process"
+        required: true
+        default: "all"
+        type: choice
+        options: ["all", "unbuilt", "missing-3d", "photo-qa", "single"]
+      tracks:
+        description: "Optional comma-separated track IDs (overrides scope selection)"
+        required: false
+        default: ""
+      chunk_size:
+        description: "Max tracks per run (resumable; rerun to continue)"
+        required: true
+        default: "20"
+        type: string
+      max_minutes:
+        description: "Stop cleanly after this many minutes (300 = safe under 360m job timeout)"
+        required: true
+        default: "300"
+        type: string
+      use_vlm:
+        description: "Use HuggingFace VLM for photo evidence, classification and QA crops (requires HF_TOKEN secret)"
+        required: true
+        default: true
+        type: boolean
+      hf_model:
+        description: "HuggingFace vision-language model (OpenAI-compatible Inference Providers endpoint)"
+        required: true
+        default: "Qwen/Qwen2.5-VL-7B-Instruct"
+        type: string
+      max_trials:
+        description: "Max Q4 classifier trials per blocked track"
+        required: true
+        default: "2"
+        type: string
+      dry_run:
+        description: "Select and report tracks without generating data"
+        required: false
+        default: false
+        type: boolean
+  push:
+    branches: [main]
+    paths:
+      - "scaleup-inputs/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rt3-scaleup
+  cancel-in-progress: false
+
+jobs:
+  scale-up:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      SCOPE: ${{ inputs.scope || 'all' }}
+      TRACKS: ${{ inputs.tracks || '' }}
+      CHUNK_SIZE: ${{ inputs.chunk_size || '20' }}
+      MAX_MINUTES: ${{ inputs.max_minutes || '300' }}
+      USE_VLM: ${{ inputs.use_vlm }}
+      HF_MODEL: ${{ inputs.hf_model || 'Qwen/Qwen2.5-VL-7B-Instruct' }}
+      MAX_TRIALS: ${{ inputs.max_trials || '2' }}
+      DRY_RUN: ${{ inputs.dry_run }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Cache Playwright browsers
+        id: pw-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-${{ hashFiles('package.json') }}
+
+      - name: Install dependencies
+        run: |
+          npm install --no-audit --no-fund
+          npm install --no-audit --no-fund sharp
+          if [ "${{ steps.pw-cache.outputs.cache-hit }}" != "true" ]; then
+            npx playwright install --with-deps chromium
+          fi
+
+      - name: Run scale-up orchestrator
+        id: scaleup
+        run: node scripts/scale-up.mjs
+
+      - name: Upload QA evidence artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: scaleup-qa-${{ github.run_id }}
+          path: |
+            scaleup-reports/
+            pipeline-work/*/qa-*.png
+          if-no-files-found: ignore
+          retention-days: 90
+
+      - name: Commit outputs
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@github.com"
+          git add data/ pipeline-work/ pipeline-inputs/ make3d-inputs/ scaleup-reports/ manifest.json
+          if git diff --cached --quiet; then
+            echo "No output changes to commit."
+          else
+            git commit -m "Scale-up batch ${{ github.run_number }} (${{ inputs.scope || 'all' }}) [skip ci]"
+            git push
+          fi
