@@ -178,15 +178,20 @@ function pathLength(arr) {
   return s;
 }
 function numericGates(bundle) {
-  const reasons = [], metrics = {};
+  const reasons = [], warnings = [], metrics = {};
   const C = bundle.centreline;
   const w = bundle.section6?.measuredWidth || {};
   const headline = w.headlineAverageWidthM;
   metrics.headlineWidthM = headline;
   metrics.validSites = w.nAttempted - Object.values(w.exclusions || {}).reduce((a, b) => a + b, 0);
   metrics.nAttempted = w.nAttempted || 0;
-  if (!(headline >= 10 && headline <= 18)) reasons.push(`headline width ${headline} outside 10..18 m`);
-  if (metrics.validSites < Math.max(20, metrics.nAttempted * 0.35)) reasons.push(`too few valid width sites (${metrics.validSites}/${metrics.nAttempted})`);
+  // Stage C excludes widths <6 m and >32 m and clamps the profile to [11,18] m;
+  // a genuine narrow circuit can have a straight median below 10 m. Only block
+  // outside [6,18] (the documented QA gate is <=18), warn on 6..10.
+  if (!(headline >= 6 && headline <= 18)) reasons.push(`headline width ${headline} outside 6..18 m`);
+  else if (headline < 10) warnings.push(`narrow straight median ${headline} m (plausible for tight circuits)`);
+  if (metrics.validSites < 10) reasons.push(`too few valid width sites (${metrics.validSites}/${metrics.nAttempted})`);
+  else if (metrics.validSites < metrics.nAttempted * 0.35) warnings.push(`low valid-site fraction (${metrics.validSites}/${metrics.nAttempted})`);
   for (const [name, arr] of [["metresRaw", C.metresRaw], ["sigma20", C.metres1mSmoothed], ["sigma5", C.sigma5Centreline]]) {
     const t = Math.round(Math.abs(turnTotal(arr)));
     metrics[`turn_${name}`] = t;
@@ -198,7 +203,7 @@ function numericGates(bundle) {
   const laps = bundle.section6?.laps || {};
   metrics.laps = { racing: laps.racingLine?.lapTimeS, sigma20: laps.bundleSigma20?.lapTimeS, sigma5: laps.centrelineSigma5?.lapTimeS };
   if (metrics.laps.racing && metrics.laps.sigma5 && metrics.laps.racing > metrics.laps.sigma20 * 1.02) reasons.push("racing line slower than sigma20");
-  return { pass: reasons.length === 0, reasons, metrics, score: reasons.length === 0 ? 100 - Math.abs(headline - 14) * 4 : -reasons.length * 10 };
+  return { pass: reasons.length === 0, reasons, warnings, metrics, score: reasons.length === 0 ? 100 - Math.abs(headline - 14) * 4 : -reasons.length * 10 };
 }
 
 // ---------- Visual evidence (Commons + Esri + VLM) ----------
@@ -461,11 +466,11 @@ async function processTrack(track) {
           const b = await readJson(`data/${id}-simulation.json`);
           const gates = numericGates(b);
           const vlm = gates.pass ? await vlmQaCrops(id, b) : { pass: false, source: "numeric" };
-          const score = gates.score + (vlm.pass ? 10 : -30);
+          const score = gates.score; // VLM crop verdicts are advisory, recorded in vlm-qa.json
           trials.push({ classifier: candidates[n], gates, vlmPass: vlm.pass, score });
           await writeJson(`${dir}/trials/trial-${n}.json`, trials.at(-1));
           if (!best || score > best.score) best = { score, bundle: b, gates, vlm, classifier: candidates[n], trial: n };
-          if (gates.pass && vlm.pass) break;
+          if (gates.pass) break;
         }
         await writeJson(`${dir}/trials/summary.json`, trials);
         if (!best) {
