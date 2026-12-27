@@ -209,9 +209,20 @@ async function download(ref, outPath) {
   await fsp.writeFile(P(outPath), Buffer.from(await r.arrayBuffer()));
 }
 async function commonsPhotos(track, dir) {
+  // Reuse already-downloaded photos so a later rerun cannot lose evidence to a flaky API.
+  if (await exists(`${dir}/refs.json`)) {
+    try {
+      const cached = await readJson(`${dir}/refs.json`);
+      if (cached.length && await exists(cached[0].path)) {
+        log(`  reusing ${cached.length} cached Commons photos`);
+        return cached;
+      }
+    } catch {}
+  }
   const queries = [
     `${track.name} circuit racing track`,
     `${track.name} circuit`,
+    `incategory:"${track.name}"`,
     `${track.name} raceway`,
   ];
   const seen = new Set(), files = [];
@@ -469,7 +480,8 @@ async function processTrack(track) {
         }
     }
 
-    const centre = bundle.centreline.centroid;
+    const c0 = bundle.centreline.centroid;
+    const centre = { lat: c0.lat0, lon: c0.lon0 };
     // Registration for Make3D: pipeline-work/<id>/registration.json or derive from centroid.
     if (!await exists(`make3d-inputs/${id}/registration.json`) && !await exists(`pipeline-work/${id}/registration.json`)) {
       const kx = Math.round(111320 * Math.cos(centre.lat0 * Math.PI / 180) * 1000) / 1000;
