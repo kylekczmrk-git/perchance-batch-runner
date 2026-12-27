@@ -79,7 +79,7 @@
         "ky": 111195
       },
       "qa": {
-        "status": "pass",
+        "status": "pass-generic",
         "vlmVerified": false,
         "metrics": {
           "buildCount": 1,

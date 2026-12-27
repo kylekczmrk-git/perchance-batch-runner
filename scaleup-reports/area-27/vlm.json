@@ -1,7 +1,17 @@
 {
   "model": "Qwen/Qwen2.5-VL-7B-Instruct",
-  "photos": [],
-  "sheet": null,
+  "photos": [
+    {
+      "title": "File:Car Race 660 Speedway, New Brunswick (40597010591).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Car_Race_660_Speedway,_New_Brunswick_(40597010591).jpg"
+    },
+    {
+      "title": "File:Car Race 660 Speedway, New Brunswick (40554634352).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Car_Race_660_Speedway,_New_Brunswick_(40554634352).jpg"
+    }
+  ],
+  "sheet": "scaleup-reports/area-27/contact-photos.png",
   "sat": "scaleup-reports/area-27/sat-contact.png",
+  "photoVlm": null,
   "satVlm": null
 }

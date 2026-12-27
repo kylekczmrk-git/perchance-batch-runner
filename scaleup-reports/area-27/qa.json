@@ -90940,9 +90940,9 @@
     "clearanceM": 69.23,
     "gantries": 0
   },
-  "status": "pass",
+  "status": "pass-generic",
   "problems": [],
   "vlmVerified": false,
-  "finishedAt": "2026-12-27T14:36:58.997Z",
-  "runId": "52123759764"
+  "finishedAt": "2026-12-27T15:02:03.058Z",
+  "runId": "52126571922"
 }

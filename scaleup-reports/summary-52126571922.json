@@ -1,0 +1,25 @@
+{
+  "runId": "52126571922",
+  "scope": "single",
+  "dryRun": false,
+  "elapsedMin": 2.4,
+  "processed": 1,
+  "addedToManifest": 0,
+  "statusCounts": {
+    "pass-generic": 1
+  },
+  "results": [
+    {
+      "trackId": "area-27",
+      "name": "Area 27",
+      "startedAt": "2026-12-27T14:59:39.730Z",
+      "stages": [
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        }
+      ],
+      "status": "pass-generic"
+    }
+  ]
+}
