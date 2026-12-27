@@ -258,21 +258,45 @@ async function contactSheet(files, outPath, cols = 3, cell = 320) {
     .composite(comps).png().toFile(P(outPath));
   return outPath;
 }
+const MODEL_CANDIDATES = [
+  "Qwen/Qwen3-VL-8B-Instruct",
+  "google/gemma-3-4b-it",
+  "google/gemma-3-12b-it",
+  "Qwen/Qwen3-VL-30B-A3B-Instruct",
+  "Qwen/Qwen2.5-VL-72B-Instruct",
+  "google/gemma-3-27b-it",
+  "Qwen/Qwen2.5-VL-7B-Instruct",
+  "meta-llama/Llama-3.2-11B-Vision-Instruct",
+];
+let activeModels = [];
+async function initVlmModels() {
+  const list = [...new Set([CFG.hfModel, ...MODEL_CANDIDATES])];
+  try {
+    const r = await fetchRetry("https://router.huggingface.co/v1/models", {
+      headers: { Authorization: `Bearer ${CFG.hfToken}` },
+    }, 2);
+    const j = await r.json();
+    const vision = new Set((j.data || [])
+      .filter(m => m.architecture?.input_modalities?.includes("image") && m.providers?.some(p => p.status === "live"))
+      .map(m => m.id));
+    log(`HF router: ${vision.size} live vision models`);
+    activeModels = list.filter(id => vision.has(id));
+    if (!vision.has(CFG.hfModel)) log(`Requested model ${CFG.hfModel} unavailable on router; trying ${activeModels.slice(0, 3).join(", ")}`);
+  } catch (e) { log(`HF model probe failed: ${causeStr(e)}`); activeModels = list; }
+  if (!activeModels.length) activeModels = [CFG.hfModel];
+}
 async function vlmAsk(prompt, imagePath) {
   const b64 = (await fsp.readFile(P(imagePath))).toString("base64");
   const mime = /\.png$/i.test(imagePath) ? "image/png" : "image/jpeg";
-  const urls = [
-    "https://router.huggingface.co/v1/chat/completions",
-    `https://api-inference.huggingface.co/models/${CFG.hfModel}/v1/chat/completions`,
-  ];
-  for (let attempt = 0; attempt < 6; attempt++) {
-    const url = urls[attempt % urls.length];
+  const url = "https://router.huggingface.co/v1/chat/completions";
+  for (let attempt = 0; attempt < 10; attempt++) {
+    const model = activeModels[attempt % activeModels.length];
     try {
       const r = await fetchRetry(url, {
         method: "POST",
         headers: { Authorization: `Bearer ${CFG.hfToken}`, "Content-Type": "application/json" },
         body: JSON.stringify({
-          model: CFG.hfModel, temperature: 0.1, max_tokens: 1200,
+          model, temperature: 0.1, max_tokens: 1200,
           messages: [{ role: "user", content: [
             { type: "text", text: prompt },
             { type: "image_url", image_url: { url: `data:${mime};base64,${b64}` } },
@@ -280,15 +304,22 @@ async function vlmAsk(prompt, imagePath) {
         }),
       }, 2);
       if (r.status === 503 || r.status === 429) { await sleep(5000 * (attempt + 1)); continue; }
-      if (!r.ok) throw new Error(`HF ${r.status}: ${(await r.text()).slice(0, 300)}`);
+      if (!r.ok) {
+        const body = (await r.text()).slice(0, 300);
+        if (r.status === 400 && /not supported|model_not_supported/i.test(body)) {
+          log(`  VLM model ${model} not enabled; rotating`);
+          continue;
+        }
+        throw new Error(`HF ${r.status}: ${body}`);
+      }
       const j = await r.json();
       const txt = j.choices?.[0]?.message?.content || "";
       const m = txt.match(/\{[\s\S]*\}/);
       if (m) return JSON.parse(m[0]);
       return { raw: txt };
     } catch (e) {
-      log(`  VLM attempt ${attempt + 1} (${url}) failed: ${causeStr(e)}`);
-      if (attempt === 5) return null;
+      log(`  VLM attempt ${attempt + 1} (${model}) failed: ${causeStr(e)}`);
+      if (attempt === 9) return null;
       await sleep(3000 * (attempt + 1));
     }
   }
@@ -313,7 +344,7 @@ async function vlmQaCrops(id, bundle) {
   }
   const pass = verdicts.length === files.length && verdicts.every(v =>
     (v.tick_on_tarmac === true || v.overlay_tracks_ribbon === true) && (v.confidence ?? 0) >= 0.6);
-  const out = { pass, source: "vlm", model: CFG.hfModel, verdicts };
+  const out = { pass, source: "vlm", model: activeModels[0] || CFG.hfModel, verdicts };
   await writeJson(qa, out);
   return out;
 }
@@ -322,7 +353,7 @@ async function vlmClassifyTrack(track, centre, dir) {
   const photos = await commonsPhotos(track, dir);
   const sheet = await contactSheet(photos.map(p => p.path), `${dir}/contact-photos.png`);
   const sat = await esriCrop(centre, dir);
-  const out = { model: CFG.hfModel, photos: photos.map(p => ({ title: p.title, url: p.url })), sheet, sat };
+  const out = { model: activeModels[0] || CFG.hfModel, photos: photos.map(p => ({ title: p.title, url: p.url })), sheet, sat };
   if (sheet) {
     const prompt = "These are exterior photographs of a motorsport circuit. Identify architectural archetypes " +
       "visible in the pit/paddock area. Answer strictly as JSON: " +
@@ -470,6 +501,7 @@ async function processTrack(track) {
 
 // ---------- Main ----------
 async function main() {
+  if (CFG.useVlm) await initVlmModels();
   const roster = await loadRoster();
   const manifest = await loadManifest();
   const selected = await selectTracks(roster);
