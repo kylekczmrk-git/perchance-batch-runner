@@ -1,0 +1,31 @@
+=== run-make3d.mjs TRACK_ID=autodromo-internacional-ayrton-senna exit=0 ===
+=== fetch-buildings (autodromo-internacional-ayrton-senna) ===
+fetch-buildings ok: {"path":"src/data/autodromo-internacional-ayrton-senna-buildings.json","count":3,"stats":{"heightTag":0,"levels":0,"estimated":3,"skippedFar":0,"skippedSmall":0,"relations":0,"clippedBuildings":0,"droppedTrackOverlap":0,"droppedClipPieces":0},"sample":[{"poly":[[-111.9,-214.4],[-63.3,-265.4],[-78.5,
+=== fetch-terrain (autodromo-internacional-ayrton-senna) ===
+fetch-terrain ok: {"path":"src/data/autodromo-internacional-ayrton-senna-terrain.json","bytes":392827,"nx":268,"ny":274,"datumM":753.8,"profileRangeM":[-9.6,13.85],"maxGradePct":10,"gridRangeM":[-74.5,37],"profileEvery100m":[1,3.3,6.1,7.4,10.4,13.1,9.5,5.3,6.2,5.6,5.5,4.8,1.8,-1,-2.8,-4.9,-9.1,-8.7,-7.3,-4.9,-2.8,-1,
+=== fetch-trees (autodromo-internacional-ayrton-senna) ===
+fetch-trees ok: {"path":"src/data/autodromo-internacional-ayrton-senna-trees.json","count":549,"archCounts":{"pine":98,"oak":89,"maple":88,"fir":48,"spruce":72,"birch":47,"cedar":25,"sparse":20,"poplar":36,"old-oak":26},"heightRangeM":[10.5,33.3],"candidates":5548,"forestCells":551,"excludedTrack":2,"excludedBuildi
+=== fetch-trackside (autodromo-internacional-ayrton-senna) ===
+pit sign: +1 (garages left)
+fetch-trackside ok: {"path":"src/data/autodromo-internacional-ayrton-senna-trackside.json","counts":{"tyre_stack":50,"cone":5,"marshal_post":5,"armco":330,"fence":64,"hoarding":37,"marker_board":18,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0.6,"maxBoundaryClearanceM":16.2,"rule":"every footprint poin
+wrote data/autodromo-internacional-ayrton-senna-buildings.json (1461 bytes)
+wrote data/autodromo-internacional-ayrton-senna-terrain.json (392827 bytes)
+wrote data/autodromo-internacional-ayrton-senna-trees.json (38442 bytes)
+wrote data/autodromo-internacional-ayrton-senna-trackside.json (48435 bytes)
+per-track commit skipped for autodromo-internacional-ayrton-senna: Command failed: git add data/ && git commit -m "Make3D outputs: autodromo-internacional-ayrton-senna [skip ci]" && git push
+Make3D complete for autodromo-internacional-ayrton-senna: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.ohnoakm2mbue3dlrlcgrxril2f.gx.internal.cloudapp.net>) not allowed
+

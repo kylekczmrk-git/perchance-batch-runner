@@ -1,0 +1,31 @@
+=== run-make3d.mjs TRACK_ID=autodromo-ciudad-de-rafaela exit=0 ===
+=== fetch-buildings (autodromo-ciudad-de-rafaela) ===
+fetch-buildings ok: {"path":"src/data/autodromo-ciudad-de-rafaela-buildings.json","count":2,"stats":{"heightTag":0,"levels":0,"estimated":2,"skippedFar":1,"skippedSmall":0,"relations":0,"clippedBuildings":0,"droppedTrackOverlap":0,"droppedClipPieces":0},"sample":[{"poly":[[-251.8,287.3],[-233.8,283.8],[-241.4,245.3],[-
+=== fetch-terrain (autodromo-ciudad-de-rafaela) ===
+fetch-terrain ok: {"path":"src/data/autodromo-ciudad-de-rafaela-terrain.json","bytes":471750,"nx":266,"ny":385,"datumM":98.7,"profileRangeM":[-3.15,4],"maxGradePct":5,"gridRangeM":[-8.7,12.6],"profileEvery100m":[-0.3,0.9,0,-0.4,0,-0.8,0.1,-1.2,0,-0.7,-0.6,0.4,-0.8,-0.1,-0.7,-0.2,1.7,0.5,-1,-1,-2,-1.9,-0.4,-1.9,-2.3,-
+=== fetch-trees (autodromo-ciudad-de-rafaela) ===
+fetch-trees ok: {"path":"src/data/autodromo-ciudad-de-rafaela-trees.json","count":2329,"archCounts":{"pine":353,"cedar":137,"birch":238,"spruce":261,"oak":334,"maple":395,"poplar":138,"fir":223,"old-oak":110,"sparse":140},"heightRangeM":[10.4,33.8],"candidates":9798,"forestCells":2421,"excludedTrack":86,"excludedBu
+=== fetch-trackside (autodromo-ciudad-de-rafaela) ===
+pit sign: +1 (garages left)
+fetch-trackside ok: {"path":"src/data/autodromo-ciudad-de-rafaela-trackside.json","counts":{"tyre_stack":10,"cone":1,"marshal_post":1,"armco":113,"fence":64,"hoarding":37,"marker_board":12,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0.7,"maxBoundaryClearanceM":16.2,"rule":"every footprint point >=0.5 m
+wrote data/autodromo-ciudad-de-rafaela-buildings.json (1312 bytes)
+wrote data/autodromo-ciudad-de-rafaela-terrain.json (471750 bytes)
+wrote data/autodromo-ciudad-de-rafaela-trees.json (157483 bytes)
+wrote data/autodromo-ciudad-de-rafaela-trackside.json (23140 bytes)
+per-track commit skipped for autodromo-ciudad-de-rafaela: Command failed: git add data/ && git commit -m "Make3D outputs: autodromo-ciudad-de-rafaela [skip ci]" && git push
+Make3D complete for autodromo-ciudad-de-rafaela: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.ohnoakm2mbue3dlrlcgrxril2f.gx.internal.cloudapp.net>) not allowed
+

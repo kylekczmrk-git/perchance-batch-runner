@@ -1,0 +1,31 @@
+=== run-make3d.mjs TRACK_ID=autodromo-hermanos-rodriguez exit=0 ===
+=== fetch-buildings (autodromo-hermanos-rodriguez) ===
+fetch-buildings ok: {"path":"src/data/autodromo-hermanos-rodriguez-buildings.json","count":377,"stats":{"heightTag":2,"levels":27,"estimated":348,"skippedFar":1227,"skippedSmall":4,"relations":7,"clippedBuildings":1,"droppedTrackOverlap":0,"droppedClipPieces":1},"sample":[{"poly":[[-894,398.4],[-888.8,398.1],[-889.5,38
+=== fetch-terrain (autodromo-hermanos-rodriguez) ===
+fetch-terrain ok: {"path":"src/data/autodromo-hermanos-rodriguez-terrain.json","bytes":396468,"nx":327,"ny":287,"datumM":2235.2,"profileRangeM":[-10.8,9.5],"maxGradePct":20,"gridRangeM":[-15.9,28.8],"profileEvery100m":[2.6,8.4,6.8,1.1,-4.8,2.1,2.8,-1.7,-2,-2.5,0.2,1.9,-0.5,0.4,2.8,-3.4,-10.7,-0.8,1.8,4.4,-2.4,-0.3,-1
+=== fetch-trees (autodromo-hermanos-rodriguez) ===
+fetch-trees ok: {"path":"src/data/autodromo-hermanos-rodriguez-trees.json","count":1302,"archCounts":{"maple":238,"poplar":75,"pine":203,"spruce":123,"sparse":78,"fir":134,"birch":118,"cedar":60,"old-oak":62,"oak":211},"heightRangeM":[10.1,33.8],"candidates":8715,"forestCells":1490,"excludedTrack":18,"excludedBuild
+=== fetch-trackside (autodromo-hermanos-rodriguez) ===
+pit sign: +1 (garages left)
+fetch-trackside ok: {"path":"src/data/autodromo-hermanos-rodriguez-trackside.json","counts":{"tyre_stack":70,"cone":7,"marshal_post":7,"armco":253,"fence":64,"hoarding":37,"marker_board":18,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0.6,"maxBoundaryClearanceM":16.2,"rule":"every footprint point >=0.5 
+wrote data/autodromo-hermanos-rodriguez-buildings.json (47518 bytes)
+wrote data/autodromo-hermanos-rodriguez-terrain.json (396468 bytes)
+wrote data/autodromo-hermanos-rodriguez-trees.json (88272 bytes)
+wrote data/autodromo-hermanos-rodriguez-trackside.json (44045 bytes)
+per-track commit skipped for autodromo-hermanos-rodriguez: Command failed: git add data/ && git commit -m "Make3D outputs: autodromo-hermanos-rodriguez [skip ci]" && git push
+Make3D complete for autodromo-hermanos-rodriguez: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.ohnoakm2mbue3dlrlcgrxril2f.gx.internal.cloudapp.net>) not allowed
+

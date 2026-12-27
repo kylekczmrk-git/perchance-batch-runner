@@ -1,0 +1,31 @@
+=== run-make3d.mjs TRACK_ID=area-27 exit=0 ===
+=== fetch-buildings (area-27) ===
+fetch-buildings ok: {"path":"src/data/area-27-buildings.json","count":1,"stats":{"heightTag":0,"levels":0,"estimated":1,"skippedFar":0,"skippedSmall":0,"relations":0,"clippedBuildings":0,"droppedTrackOverlap":0,"droppedClipPieces":0},"sample":[{"poly":[[-460.8,-145.2],[-437.5,-153.2],[-427.6,-124.3],[-442,-119.3],[-441
+=== fetch-terrain (area-27) ===
+fetch-terrain ok: {"path":"src/data/area-27-terrain.json","bytes":381417,"nx":261,"ny":275,"datumM":431.7,"profileRangeM":[-5.75,6.3],"maxGradePct":10,"gridRangeM":[-64.4,280],"profileEvery100m":[1,2.5,2.6,0.4,-1.1,-1.7,-0.7,0.7,2.6,2,1.7,1.8,1.2,0.8,1.2,1.3,0.7,-1,-1.1,2.3,-2.4,-5.5,-5.7,-5.5,-2.6,-0.4,-3.1,-5.3,-4.
+=== fetch-trees (area-27) ===
+fetch-trees ok: {"path":"src/data/area-27-trees.json","count":34,"archCounts":{"oak":8,"fir":6,"pine":3,"poplar":2,"sparse":3,"spruce":4,"maple":1,"birch":4,"old-oak":3},"heightRangeM":[10.9,31.8],"candidates":5244,"forestCells":34,"excludedTrack":0,"excludedBuildings":0,"truncated":0,"bytes":3830}
+=== fetch-trackside (area-27) ===
+pit sign: +1 (garages left)
+fetch-trackside ok: {"path":"src/data/area-27-trackside.json","counts":{"tyre_stack":100,"cone":10,"marshal_post":10,"armco":381,"fence":64,"hoarding":37,"marker_board":24,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0.6,"maxBoundaryClearanceM":16.2,"rule":"every footprint point >=0.5 m outside and <=20
+wrote data/area-27-buildings.json (1170 bytes)
+wrote data/area-27-terrain.json (381417 bytes)
+wrote data/area-27-trees.json (3830 bytes)
+wrote data/area-27-trackside.json (60160 bytes)
+per-track commit skipped for area-27: Command failed: git add data/ && git commit -m "Make3D outputs: area-27 [skip ci]" && git push
+Make3D complete for area-27: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.ohnoakm2mbue3dlrlcgrxril2f.gx.internal.cloudapp.net>) not allowed
+

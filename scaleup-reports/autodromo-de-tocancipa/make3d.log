@@ -1,0 +1,31 @@
+=== run-make3d.mjs TRACK_ID=autodromo-de-tocancipa exit=0 ===
+=== fetch-buildings (autodromo-de-tocancipa) ===
+fetch-buildings ok: {"path":"src/data/autodromo-de-tocancipa-buildings.json","count":12,"stats":{"heightTag":0,"levels":0,"estimated":12,"skippedFar":14,"skippedSmall":0,"relations":0,"clippedBuildings":0,"droppedTrackOverlap":0,"droppedClipPieces":0},"sample":[{"poly":[[-403.8,-180.3],[-380.9,-198.1],[-370,-184.2],[-3
+=== fetch-terrain (autodromo-de-tocancipa) ===
+fetch-terrain ok: {"path":"src/data/autodromo-de-tocancipa-terrain.json","bytes":258447,"nx":247,"ny":239,"datumM":2561.9,"profileRangeM":[-1.95,3],"maxGradePct":5,"gridRangeM":[-16.2,29.6],"profileEvery100m":[0.9,0,-1.6,0.3,0,-1.5,-1,-1,-1.8,0.1,0.1,-0.5,2.2,1.8,-0.4,-0.2,1.1,1.7,1.8,2.1]}
+=== fetch-trees (autodromo-de-tocancipa) ===
+fetch-trees ok: {"path":"src/data/autodromo-de-tocancipa-trees.json","count":549,"archCounts":{"maple":87,"poplar":27,"oak":90,"old-oak":20,"birch":65,"fir":56,"pine":88,"spruce":60,"cedar":32,"sparse":24},"heightRangeM":[10.3,33.6],"candidates":3416,"forestCells":593,"excludedTrack":36,"excludedBuildings":8,"trunc
+=== fetch-trackside (autodromo-de-tocancipa) ===
+pit sign: +1 (garages left)
+fetch-trackside ok: {"path":"src/data/autodromo-de-tocancipa-trackside.json","counts":{"tyre_stack":30,"cone":3,"marshal_post":3,"armco":243,"fence":64,"hoarding":37,"marker_board":8,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":-0.5,"maxBoundaryClearanceM":16.2,"rule":"every footprint point >=0.5 m outs
+wrote data/autodromo-de-tocancipa-buildings.json (2621 bytes)
+wrote data/autodromo-de-tocancipa-terrain.json (258447 bytes)
+wrote data/autodromo-de-tocancipa-trees.json (38001 bytes)
+wrote data/autodromo-de-tocancipa-trackside.json (37083 bytes)
+per-track commit skipped for autodromo-de-tocancipa: Command failed: git add data/ && git commit -m "Make3D outputs: autodromo-de-tocancipa [skip ci]" && git push
+Make3D complete for autodromo-de-tocancipa: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.ohnoakm2mbue3dlrlcgrxril2f.gx.internal.cloudapp.net>) not allowed
+

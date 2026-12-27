@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-27",
   "note": "Entire completed-track bundle (94 tracks) for the headless Make3D pass. RT3 merges these into its track list; data files live in data/<id>-<kind>.json. make3d:true enables facade textures/pitched roofs; satFrame enables the satellite underlay. Shipped in make3d-package-v2.zip (includes make3d-inputs/ for every track listed).",
   "tracks": [
     {
@@ -69,6 +69,28 @@
       }
     },
     {
+      "id": "area-27",
+      "label": "Area 27",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 49.1645909,
+        "lon0": -119.5152401,
+        "kx": 72709,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": false,
+        "metrics": {
+          "buildCount": 1,
+          "propCount": 630,
+          "treeCount": 34,
+          "clearanceM": 69.23,
+          "gantries": 0
+        }
+      }
+    },
+    {
       "id": "autodrom-most",
       "label": "Autodrom Most",
       "make3d": true,
@@ -77,6 +99,50 @@
         "lon0": 13.6018682,
         "kx": 70701,
         "ky": 111195
+      }
+    },
+    {
+      "id": "autodromo-ciudad-de-rafaela",
+      "label": "Autódromo Ciudad de Rafaela",
+      "make3d": true,
+      "satFrame": {
+        "lat0": -31.2057707,
+        "lon0": -61.4770667,
+        "kx": 95106,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": false,
+        "metrics": {
+          "buildCount": 2,
+          "propCount": 242,
+          "treeCount": 2329,
+          "clearanceM": 22.18,
+          "gantries": 0
+        }
+      }
+    },
+    {
+      "id": "autodromo-de-tocancipa",
+      "label": "Autódromo de Tocancipá",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 4.961398,
+        "lon0": -73.946274,
+        "kx": 110778,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": false,
+        "metrics": {
+          "buildCount": 12,
+          "propCount": 392,
+          "treeCount": 549,
+          "clearanceM": 8.24,
+          "gantries": 0
+        }
       }
     },
     {
@@ -91,6 +157,28 @@
       }
     },
     {
+      "id": "autodromo-el-zonda",
+      "label": "Autódromo El Zonda",
+      "make3d": true,
+      "satFrame": {
+        "lat0": -31.55006,
+        "lon0": -68.689547,
+        "kx": 94759,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": false,
+        "metrics": {
+          "buildCount": 16,
+          "propCount": 474,
+          "treeCount": 377,
+          "clearanceM": 3.15,
+          "gantries": 0
+        }
+      }
+    },
+    {
       "id": "autodromo-enzo-e-dino-ferrari",
       "label": "Autodromo Enzo e Dino Ferrari",
       "make3d": true,
@@ -99,6 +187,116 @@
         "lon0": 11.7136255,
         "kx": 79526,
         "ky": 111195
+      }
+    },
+    {
+      "id": "autodromo-hermanos-rodriguez",
+      "label": "Autódromo Hermanos Rodríguez",
+      "make3d": true,
+      "satFrame": {
+        "lat0": 19.4025531,
+        "lon0": -99.0895795,
+        "kx": 104880,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": false,
+        "metrics": {
+          "buildCount": 377,
+          "propCount": 460,
+          "treeCount": 1302,
+          "clearanceM": 3.92,
+          "gantries": 0
+        }
+      }
+    },
+    {
+      "id": "autodromo-internacional-ayrton-senna",
+      "label": "Autódromo Internacional Ayrton Senna",
+      "make3d": true,
+      "satFrame": {
+        "lat0": -16.7173993,
+        "lon0": -49.1927382,
+        "kx": 106495,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": false,
+        "metrics": {
+          "buildCount": 3,
+          "propCount": 513,
+          "treeCount": 549,
+          "clearanceM": 13.48,
+          "gantries": 0
+        }
+      }
+    },
+    {
+      "id": "autodromo-internacional-de-cascavel",
+      "label": "Autódromo Internacional de Cascavel",
+      "make3d": true,
+      "satFrame": {
+        "lat0": -24.98267,
+        "lon0": -53.3860037,
+        "kx": 100791,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": false,
+        "metrics": {
+          "buildCount": 6,
+          "propCount": 438,
+          "treeCount": 1732,
+          "clearanceM": 60.51,
+          "gantries": 0
+        }
+      }
+    },
+    {
+      "id": "autodromo-internacional-de-codegua",
+      "label": "Autódromo Internacional de Codegua",
+      "make3d": true,
+      "satFrame": {
+        "lat0": -34.037367,
+        "lon0": -70.6311801,
+        "kx": 92144,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": false,
+        "metrics": {
+          "buildCount": 5,
+          "propCount": 545,
+          "treeCount": 108,
+          "clearanceM": 11.46,
+          "gantries": 0
+        }
+      }
+    },
+    {
+      "id": "autodromo-internacional-de-curitiba",
+      "label": "Autódromo Internacional de Curitiba",
+      "make3d": true,
+      "satFrame": {
+        "lat0": -25.4504262,
+        "lon0": -49.1960641,
+        "kx": 100404,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": false,
+        "metrics": {
+          "buildCount": 33,
+          "propCount": 522,
+          "treeCount": 754,
+          "clearanceM": 97.81,
+          "gantries": 0
+        }
       }
     },
     {

@@ -1,0 +1,31 @@
+=== run-make3d.mjs TRACK_ID=autodromo-internacional-de-codegua exit=0 ===
+=== fetch-buildings (autodromo-internacional-de-codegua) ===
+fetch-buildings ok: {"path":"src/data/autodromo-internacional-de-codegua-buildings.json","count":5,"stats":{"heightTag":0,"levels":0,"estimated":5,"skippedFar":1,"skippedSmall":0,"relations":0,"clippedBuildings":0,"droppedTrackOverlap":0,"droppedClipPieces":0},"sample":[{"poly":[[-138.8,17.7],[-134.5,35.3],[-166.8,43.3
+=== fetch-terrain (autodromo-internacional-de-codegua) ===
+fetch-terrain ok: {"path":"src/data/autodromo-internacional-de-codegua-terrain.json","bytes":376315,"nx":287,"ny":254,"datumM":617.3,"profileRangeM":[-9,15.6],"maxGradePct":10,"gridRangeM":[-30.3,37.3],"profileEvery100m":[9.4,8.5,4.9,2.1,0.5,-0.6,-3.4,-2.2,-1.3,-3.6,-5.4,-6.6,-9,-5.9,-4.1,0.1,2.2,5,6.1,8.8,11.7,13.8,
+=== fetch-trees (autodromo-internacional-de-codegua) ===
+fetch-trees ok: {"path":"src/data/autodromo-internacional-de-codegua-trees.json","count":108,"archCounts":{"sparse":6,"pine":13,"oak":20,"birch":9,"maple":14,"old-oak":8,"spruce":13,"fir":12,"poplar":7,"cedar":6},"heightRangeM":[10.1,33.4],"candidates":5395,"forestCells":108,"excludedTrack":0,"excludedBuildings":0,
+=== fetch-trackside (autodromo-internacional-de-codegua) ===
+pit sign: -1 (garages right)
+fetch-trackside ok: {"path":"src/data/autodromo-internacional-de-codegua-trackside.json","counts":{"tyre_stack":70,"cone":7,"marshal_post":7,"armco":336,"fence":64,"hoarding":37,"marker_board":20,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0.6,"maxBoundaryClearanceM":16.2,"rule":"every footprint point 
+wrote data/autodromo-internacional-de-codegua-buildings.json (1608 bytes)
+wrote data/autodromo-internacional-de-codegua-terrain.json (376315 bytes)
+wrote data/autodromo-internacional-de-codegua-trees.json (8797 bytes)
+wrote data/autodromo-internacional-de-codegua-trackside.json (51031 bytes)
+per-track commit skipped for autodromo-internacional-de-codegua: Command failed: git add data/ && git commit -m "Make3D outputs: autodromo-internacional-de-codegua [skip ci]" && git push
+Make3D complete for autodromo-internacional-de-codegua: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.ohnoakm2mbue3dlrlcgrxril2f.gx.internal.cloudapp.net>) not allowed
+

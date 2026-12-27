@@ -1,0 +1,33 @@
+=== run-make3d.mjs TRACK_ID=autodromo-internacional-de-cascavel exit=0 ===
+=== fetch-buildings (autodromo-internacional-de-cascavel) ===
+[page:error] Failed to load resource: the server responded with a status of 504 (Gateway Time-out)
+[page:error] Failed to load resource: the server responded with a status of 504 ()
+fetch-buildings ok: {"path":"src/data/autodromo-internacional-de-cascavel-buildings.json","count":6,"stats":{"heightTag":0,"levels":0,"estimated":6,"skippedFar":1,"skippedSmall":0,"relations":0,"clippedBuildings":0,"droppedTrackOverlap":0,"droppedClipPieces":0},"sample":[{"poly":[[253.3,81.2],[258.1,96.1],[246.9,99.7],
+=== fetch-terrain (autodromo-internacional-de-cascavel) ===
+fetch-terrain ok: {"path":"src/data/autodromo-internacional-de-cascavel-terrain.json","bytes":347136,"nx":281,"ny":250,"datumM":755,"profileRangeM":[-25.1,16.4],"maxGradePct":10,"gridRangeM":[-40.6,44.9],"profileEvery100m":[-10.2,-4.9,-2.1,-2.6,-1.7,-0.5,1.1,6.2,13.3,16.3,14.1,9.8,2.6,0.3,1,4.4,7.4,8.3,8.3,5.9,4.2,-1
+=== fetch-trees (autodromo-internacional-de-cascavel) ===
+fetch-trees ok: {"path":"src/data/autodromo-internacional-de-cascavel-trees.json","count":1732,"archCounts":{"sparse":98,"maple":268,"fir":181,"oak":281,"birch":168,"pine":259,"spruce":160,"poplar":109,"old-oak":108,"cedar":100},"heightRangeM":[10.2,33.8],"candidates":5040,"forestCells":1736,"excludedTrack":4,"excl
+=== fetch-trackside (autodromo-internacional-de-cascavel) ===
+pit sign: +1 (garages left)
+fetch-trackside ok: {"path":"src/data/autodromo-internacional-de-cascavel-trackside.json","counts":{"tyre_stack":60,"cone":6,"marshal_post":6,"armco":245,"fence":64,"hoarding":37,"marker_board":16,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0.6,"maxBoundaryClearanceM":16.2,"rule":"every footprint point
+wrote data/autodromo-internacional-de-cascavel-buildings.json (1796 bytes)
+wrote data/autodromo-internacional-de-cascavel-terrain.json (347136 bytes)
+wrote data/autodromo-internacional-de-cascavel-trees.json (117479 bytes)
+wrote data/autodromo-internacional-de-cascavel-trackside.json (40101 bytes)
+per-track commit skipped for autodromo-internacional-de-cascavel: Command failed: git add data/ && git commit -m "Make3D outputs: autodromo-internacional-de-cascavel [skip ci]" && git push
+Make3D complete for autodromo-internacional-de-cascavel: 4 outputs
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.ohnoakm2mbue3dlrlcgrxril2f.gx.internal.cloudapp.net>) not allowed
+

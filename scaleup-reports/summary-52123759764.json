@@ -1,0 +1,121 @@
+{
+  "runId": "52123759764",
+  "scope": "missing-3d",
+  "dryRun": false,
+  "elapsedMin": 6.5,
+  "processed": 9,
+  "addedToManifest": 9,
+  "statusCounts": {
+    "pass": 9
+  },
+  "results": [
+    {
+      "trackId": "area-27",
+      "name": "Area 27",
+      "startedAt": "2026-12-27T14:36:14.490Z",
+      "stages": [
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "autodromo-hermanos-rodriguez",
+      "name": "Autódromo Hermanos Rodríguez",
+      "startedAt": "2026-12-27T14:36:59.010Z",
+      "stages": [
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "autodromo-internacional-ayrton-senna",
+      "name": "Autódromo Internacional Ayrton Senna",
+      "startedAt": "2026-12-27T14:37:50.423Z",
+      "stages": [
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "autodromo-internacional-de-curitiba",
+      "name": "Autódromo Internacional de Curitiba",
+      "startedAt": "2026-12-27T14:38:34.435Z",
+      "stages": [
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "autodromo-internacional-de-cascavel",
+      "name": "Autódromo Internacional de Cascavel",
+      "startedAt": "2026-12-27T14:39:14.204Z",
+      "stages": [
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "autodromo-ciudad-de-rafaela",
+      "name": "Autódromo Ciudad de Rafaela",
+      "startedAt": "2026-12-27T14:39:51.547Z",
+      "stages": [
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "autodromo-el-zonda",
+      "name": "Autódromo El Zonda",
+      "startedAt": "2026-12-27T14:40:37.329Z",
+      "stages": [
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "autodromo-internacional-de-codegua",
+      "name": "Autódromo Internacional de Codegua",
+      "startedAt": "2026-12-27T14:41:17.536Z",
+      "stages": [
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "trackId": "autodromo-de-tocancipa",
+      "name": "Autódromo de Tocancipá",
+      "startedAt": "2026-12-27T14:42:01.851Z",
+      "stages": [
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        }
+      ],
+      "status": "pass"
+    }
+  ]
+}
