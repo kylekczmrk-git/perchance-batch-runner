@@ -1,0 +1,49 @@
+{
+  "runId": "52128328027",
+  "scope": "single",
+  "dryRun": false,
+  "elapsedMin": 0.9,
+  "processed": 1,
+  "addedToManifest": 0,
+  "statusCounts": {
+    "blocked": 1
+  },
+  "results": [
+    {
+      "trackId": "brands-hatch",
+      "name": "Brands Hatch",
+      "startedAt": "2026-12-27T15:13:30.944Z",
+      "stages": [
+        {
+          "stage": "T1-T9",
+          "trial": 0,
+          "classifier": {
+            "greenMax": 13,
+            "brightMin": 30,
+            "brightMax": 150,
+            "warmMax": 9999,
+            "satMax": 9999
+          },
+          "gates": {
+            "headlineWidthM": 14,
+            "validSites": 113,
+            "nAttempted": 195,
+            "turn_metresRaw": 0,
+            "turn_sigma20": 0,
+            "turn_sigma5": 0,
+            "lenRatio": 1.0089,
+            "laps": {
+              "racing": 74.48,
+              "sigma20": 81.67,
+              "sigma5": 84.86
+            }
+          },
+          "vlmPass": false,
+          "score": -60
+        }
+      ],
+      "status": "blocked",
+      "error": "T1-T9 QA blocked: metresRaw turn total 0 deg != 360; sigma20 turn total 0 deg != 360; sigma5 turn total 0 deg != 360"
+    }
+  ]
+}

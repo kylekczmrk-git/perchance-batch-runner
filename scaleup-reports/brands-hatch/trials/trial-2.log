@@ -1,0 +1,29 @@
+=== run-pipeline.mjs TRACK_ID=brands-hatch exit=0 ===
+wrote pipeline-work/brands-hatch/acc.json (70361 bytes)
+wrote pipeline-work/brands-hatch/centreline-plan-stageA.json (15557 bytes)
+wrote pipeline-work/brands-hatch/registration.json (551 bytes)
+wrote pipeline-work/brands-hatch/width-measurements.json (22543 bytes)
+wrote pipeline-work/brands-hatch/nsx-racing-line.json (284889 bytes)
+wrote data/brands-hatch-simulation.json (767001 bytes)
+wrote pipeline-work/brands-hatch/qa-overlay.png (2863663 bytes)
+wrote pipeline-work/brands-hatch/qa-start-crop.png (1144182 bytes)
+wrote pipeline-work/brands-hatch/qa-width-median.png (742221 bytes)
+wrote pipeline-work/brands-hatch/qa-width-straight-median.png (742221 bytes)
+wrote pipeline-work/brands-hatch/qa-width-widest.png (679733 bytes)
+RESULT {"trackId":"brands-hatch","bundlePath":"src/data/brands-hatch-simulation.json","cycleLengthM":3895,"directionWord":"clockwise","turnDegRaw":-360,"startSource":"pit-lane midpoint projection (median of 59 pit-way nodes within 60m)","startLL":{"lat":51.359,"lon":0.257},"registrationOffsetM":{"x":0,"y":0},"registrationAffine":{"dx":0,"dy":0,"rotDeg":0,"scale":1,"rmsHitM":null,"missFrac":0.318,"snapApplied":true,"mode":"anchor-field+snap","anchors":[[0,0]]},"snap":{"medianAbsM":2.3,"maxAbsM":10.55,"nullFrac":0.318},"centringRmsM":2.3,"width":{"attempted":195,"valid":140,"headline":12,"straightN":86,"cornerN":54,"exclusions":{"no sustained edge":5,"centre not asphalt":38,"width<6":11,"width>32":1}},"laps":{"sigma20":81.52,"sigma5":84.67,"racingLine":76.17,"referenceSigma20":69.66},"qaFiles":["src/tools/track-pipeline/work/brands-hatch/qa-overlay.png","src/tools/track-pipeline/work/brands-hatch/qa-start-crop.png","src/tools/track-pipeline/work/brands-hatch/qa-width-median.png","src/tools/track-pipeline/work/brands-hatch/qa-width-straight-median.png","src/tools/track-pipeline/work/brands-hatch/qa-width-widest.png"],"verification":{"turnMetresRaw":-360,"turnSmoothed5":-360,"turnSigma5_5":-360,"directionWord":"clockwise","s0LatLon":{"lat":51.359157572420166,"lon":0.2572154510428466},"startLL":{"lat":51.359159485291016,"lon":0.2572227244954851},"hasNote":true,"headline":12,"laps":{"centrelineSigma5":{"lengthM":3887,"lapTimeS":84.67,"sectorTimesS":[29.8,30.81,24.06]},"racingLine":{"lengthM":3907,"lapTimeS":76.17,"sectorTimesS":[27.13,28.18,20.86]},"bundleSigma20":{"lengthM":3853,"lapTimeS":81.52,"sectorTimesS":[29.3,30.02,22.2]}},"tokensLeft":false}}
+per-track commit skipped for brands-hatch: Command failed: git add data/ pipeline-work && git commit -m "Pipeline prep: brands-hatch [skip ci]" && git push
+
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervmee2he.n2mglp42zwkedjd4qwbjtvnctb.xx.internal.cloudapp.net>) not allowed
+

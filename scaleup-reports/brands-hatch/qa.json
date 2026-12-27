@@ -1,0 +1,7 @@
+{
+  "status": "blocked",
+  "trackId": "brands-hatch",
+  "reason": "T1-T9 QA blocked: metresRaw turn total 0 deg != 360; sigma20 turn total 0 deg != 360; sigma5 turn total 0 deg != 360",
+  "finishedAt": "2026-12-27T15:14:26.883Z",
+  "runId": "52128328027"
+}
