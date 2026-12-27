@@ -381,10 +381,21 @@
       "label": "Brands Hatch",
       "make3d": true,
       "satFrame": {
-        "lat0": 51.3567044,
-        "lon0": 0.2623837,
-        "kx": 69515.998,
-        "ky": 110540
+        "lat0": 51.3576702,
+        "lon0": 0.2624123,
+        "kx": 69437,
+        "ky": 111195
+      },
+      "qa": {
+        "status": "pass",
+        "vlmVerified": true,
+        "metrics": {
+          "buildCount": 85,
+          "propCount": 494,
+          "treeCount": 1601,
+          "clearanceM": 9.06,
+          "gantries": 0
+        }
       }
     },
     {
