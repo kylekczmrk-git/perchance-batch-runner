@@ -97,8 +97,21 @@ async function qaStatus(id) {
   if (!await exists(`scaleup-reports/${id}/qa.json`)) return null;
   try { return (await readJson(`scaleup-reports/${id}/qa.json`)).status; } catch { return null; }
 }
+async function blockedTrackIds() {
+  const out = new Set();
+  if (!await exists("scaleup-reports")) return out;
+  for (const f of await fsp.readdir(P("scaleup-reports"))) {
+    if (!/^summary-.*\.json$/.test(f)) continue;
+    try {
+      const j = await readJson(`scaleup-reports/${f}`);
+      for (const r of j.results || []) if (r.status === "blocked") out.add(r.trackId);
+    } catch {}
+  }
+  return out;
+}
 async function selectTracks(roster) {
   const chosen = [];
+  const blocked = await blockedTrackIds();
   for (const t of roster) {
     if (DEFERRED.has(t.id)) continue;
     const kinds = await dataKinds(t.id);
@@ -106,7 +119,7 @@ async function selectTracks(roster) {
     const has3d = MAKE3D_KINDS.every(k => kinds.includes(k));
     const qa = await qaStatus(t.id);
     let eligible = false;
-    if (CFG.scope === "unbuilt") eligible = !hasBundle && qa !== "blocked";
+    if (CFG.scope === "unbuilt") eligible = !hasBundle && qa !== "blocked" && !blocked.has(t.id);
     else if (CFG.scope === "missing-3d") eligible = hasBundle && !has3d;
     else if (CFG.scope === "photo-qa") eligible = has3d;
     else if (CFG.scope === "single") eligible = true;
