@@ -1,29 +1,8 @@
 {
   "model": "Qwen/Qwen3-VL-8B-Instruct",
-  "photos": [
-    {
-      "title": "File:IMGP0053 (47936482342).jpg",
-      "url": "https://commons.wikimedia.org/wiki/File:IMGP0053_(47936482342).jpg"
-    },
-    {
-      "title": "File:Jonathan Coggan July 2023.png",
-      "url": "https://commons.wikimedia.org/wiki/File:Jonathan_Coggan_July_2023.png"
-    }
-  ],
-  "sheet": "scaleup-reports/brands-hatch/contact-photos.png",
+  "photos": [],
+  "sheet": null,
   "sat": "scaleup-reports/brands-hatch/sat-contact.png",
-  "photoVlm": {
-    "archetypes": [],
-    "roof_types": {},
-    "pit_side": "unknown",
-    "specials": [
-      "armco",
-      "tyre_wall",
-      "fence"
-    ],
-    "confidence": 0.95,
-    "note": "No pit/paddock buildings visible, only trackside safety barriers."
-  },
   "satVlm": {
     "has_pit_strip": false,
     "pit_strip_long_sheds": 0,

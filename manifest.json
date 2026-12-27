@@ -387,13 +387,13 @@
         "ky": 111195
       },
       "qa": {
-        "status": "pass",
-        "vlmVerified": true,
+        "status": "pass-generic",
+        "vlmVerified": false,
         "metrics": {
-          "buildCount": 85,
-          "propCount": 494,
-          "treeCount": 1601,
-          "clearanceM": 9.06,
+          "buildCount": 67,
+          "propCount": 486,
+          "treeCount": 1613,
+          "clearanceM": 3.97,
           "gantries": 0
         }
       }

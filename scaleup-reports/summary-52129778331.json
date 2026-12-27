@@ -1,0 +1,25 @@
+{
+  "runId": "52129778331",
+  "scope": "single",
+  "dryRun": false,
+  "elapsedMin": 0.3,
+  "processed": 1,
+  "addedToManifest": 0,
+  "statusCounts": {
+    "pass-generic": 1
+  },
+  "results": [
+    {
+      "trackId": "brands-hatch",
+      "name": "Brands Hatch",
+      "startedAt": "2026-12-27T15:25:00.205Z",
+      "stages": [
+        {
+          "stage": "Make3D",
+          "vlmEvidence": true
+        }
+      ],
+      "status": "pass-generic"
+    }
+  ]
+}

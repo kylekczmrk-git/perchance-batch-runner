@@ -1,17 +1,17 @@
 === run-make3d.mjs TRACK_ID=brands-hatch exit=0 ===
 === fetch-buildings (brands-hatch) ===
-fetch-buildings ok: {"path":"src/data/brands-hatch-buildings.json","count":85,"stats":{"heightTag":0,"levels":4,"estimated":81,"skippedFar":67,"skippedSmall":7,"relations":1,"clippedBuildings":0,"droppedTrackOverlap":0,"droppedClipPieces":0},"sample":[{"poly":[[-452.3,76],[-453.2,69.8],[-456.6,70.4],[-459.5,54],[-462.6
+fetch-buildings ok: {"path":"src/data/brands-hatch-buildings.json","count":67,"stats":{"heightTag":0,"levels":5,"estimated":62,"skippedFar":84,"skippedSmall":7,"relations":1,"clippedBuildings":5,"droppedTrackOverlap":0,"droppedClipPieces":2},"sample":[{"poly":[[-452.3,76],[-453.2,69.8],[-456.6,70.4],[-459.5,54],[-462.6
 === fetch-terrain (brands-hatch) ===
-fetch-terrain ok: {"path":"src/data/brands-hatch-terrain.json","bytes":357838,"nx":265,"ny":275,"datumM":134.8,"profileRangeM":[-18.75,13.9],"maxGradePct":15,"gridRangeM":[-47.2,28.6],"profileEvery100m":[-2.1,-3.8,-6.2,-5.3,-4,-8.5,-18.2,-13.1,-2.7,-2.5,-11.6,-16.7,-15.2,-12.3,-9.4,-5.6,1.2,3.9,4.2,4.2,0.3,-6,-0.7,6.
+fetch-terrain ok: {"path":"src/data/brands-hatch-terrain.json","bytes":357674,"nx":265,"ny":275,"datumM":134.7,"profileRangeM":[-18.55,11.9],"maxGradePct":15,"gridRangeM":[-47.9,27.6],"profileEvery100m":[3.8,3.8,1.3,-6.1,-14.7,-17.2,-11,-16.7,-10.8,-2.8,-2.5,-4,-4.6,-7.4,-3.4,-1.5,-1.9,1.5,-4.3,-10.8,0.4,4.8,7.8,10.1
 === fetch-trees (brands-hatch) ===
-fetch-trees ok: {"path":"src/data/brands-hatch-trees.json","count":1601,"archCounts":{"fir":184,"maple":247,"cedar":95,"birch":169,"oak":258,"sparse":79,"poplar":77,"pine":258,"spruce":148,"old-oak":86},"heightRangeM":[10.1,33.8],"candidates":5467,"forestCells":1712,"excludedTrack":65,"excludedBuildings":46,"trunca
+fetch-trees ok: {"path":"src/data/brands-hatch-trees.json","count":1613,"archCounts":{"fir":181,"maple":267,"spruce":155,"oak":272,"birch":164,"pine":252,"sparse":73,"poplar":81,"cedar":97,"old-oak":71},"heightRangeM":[10.2,33.6],"candidates":5396,"forestCells":1715,"excludedTrack":70,"excludedBuildings":32,"trunca
 === fetch-trackside (brands-hatch) ===
 pit sign: -1 (garages right)
-fetch-trackside ok: {"path":"src/data/brands-hatch-trackside.json","counts":{"tyre_stack":80,"cone":8,"marshal_post":8,"armco":273,"fence":64,"hoarding":37,"marker_board":20,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":-0.5,"maxBoundaryClearanceM":16.2,"rule":"every footprint point >=0.5 m outside and <
-wrote data/brands-hatch-buildings.json (13354 bytes)
-wrote data/brands-hatch-terrain.json (357838 bytes)
-wrote data/brands-hatch-trees.json (108351 bytes)
-wrote data/brands-hatch-trackside.json (46441 bytes)
+fetch-trackside ok: {"path":"src/data/brands-hatch-trackside.json","counts":{"tyre_stack":90,"cone":9,"marshal_post":9,"armco":249,"fence":64,"hoarding":37,"marker_board":24,"floodlight":4},"gantry":[],"audit":{"minBoundaryClearanceM":0.6,"maxBoundaryClearanceM":16.3,"rule":"every footprint point >=0.5 m outside and <=
+wrote data/brands-hatch-buildings.json (10917 bytes)
+wrote data/brands-hatch-terrain.json (357674 bytes)
+wrote data/brands-hatch-trees.json (109244 bytes)
+wrote data/brands-hatch-trackside.json (45694 bytes)
 per-track commit skipped for brands-hatch: Command failed: git add data/ && git commit -m "Make3D outputs: brands-hatch [skip ci]" && git push
 Make3D complete for brands-hatch: 4 outputs
 
@@ -27,5 +27,5 @@ Run
 to set your account's default identity.
 Omit --global to set the identity only in this repository.
 
-fatal: empty ident name (for <runner@runnervmee2he.nt0yk5h4tmvexganyvvao3j2mc.ftyx.internal.cloudapp.net>) not allowed
+fatal: empty ident name (for <runner@runnervmee2he.hpl1cukxaayuza5kmdiusrkg4h.gx.internal.cloudapp.net>) not allowed
 
