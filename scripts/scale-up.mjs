@@ -3,9 +3,13 @@
 // evidence/classification/QA, output audits and manifest updates in one batch.
 // All paths are relative to the batch-repo root; see README.md for the output map.
 import { spawnSync } from "node:child_process";
+import dns from "node:dns";
 import { promises as fsp } from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
+// GitHub runners can resolve external hosts to IPv6 first; Node's undici does not
+// fall back to IPv4 the way Chromium does, producing generic "fetch failed".
+dns.setDefaultResultOrder("ipv4first");
 
 const ROOT = process.cwd();
 const CFG = {
@@ -51,8 +55,20 @@ function runNode(script, trackId, logPath) {
   return r.status === 0;
 }
 
+const causeStr = e => `${e?.message || e}${e?.cause ? ` (cause: ${e.cause.code || e.cause.message || e.cause})` : ""}`;
+async function fetchRetry(url, opts = {}, attempts = 3) {
+  let last;
+  for (let i = 0; i < attempts; i++) {
+    try {
+      const r = await fetch(url, { ...opts, signal: AbortSignal.timeout(30000), headers: { "User-Agent": UA, ...(opts.headers || {}) } });
+      if (r.status === 429 || r.status >= 500) { last = new Error(`${url} -> ${r.status}`); await sleep(2000 * (i + 1)); continue; }
+      return r;
+    } catch (e) { last = new Error(causeStr(e)); await sleep(2000 * (i + 1)); }
+  }
+  throw last;
+}
 async function fetchJson(url, opts = {}) {
-  const r = await fetch(url, { ...opts, headers: { "User-Agent": UA, ...(opts.headers || {}) } });
+  const r = await fetchRetry(url, opts);
   if (!r.ok) throw new Error(`${url} -> ${r.status}`);
   return r.json();
 }
@@ -105,12 +121,12 @@ async function lookupCentre(track) {
     const wkt = j?.results?.bindings?.[0]?.coord?.value;
     const m = wkt && wkt.match(/Point\(([-\d.]+) ([-\d.]+)\)/);
     if (m) return { lat: Number(m[2]), lon: Number(m[1]), source: "wikidata" };
-  } catch (e) { log(`  Wikidata lookup failed for ${track.id}: ${e.message}`); }
+  } catch (e) { log(`  Wikidata lookup failed for ${track.id}: ${causeStr(e)}`); }
   try {
     const url = "https://nominatim.openstreetmap.org/search?format=json&limit=1&q=" + encodeURIComponent(`${track.name}, ${track.country}`);
     const j = await fetchJson(url);
     if (j?.[0]) return { lat: Number(j[0].lat), lon: Number(j[0].lon), source: "nominatim" };
-  } catch (e) { log(`  Nominatim lookup failed for ${track.id}: ${e.message}`); }
+  } catch (e) { log(`  Nominatim lookup failed for ${track.id}: ${causeStr(e)}`); }
   return null;
 }
 async function ensureConfig(track) {
@@ -177,7 +193,7 @@ function numericGates(bundle) {
 
 // ---------- Visual evidence (Commons + Esri + VLM) ----------
 async function download(ref, outPath) {
-  const r = await fetch(ref, { headers: { "User-Agent": UA } });
+  const r = await fetchRetry(ref);
   if (!r.ok) throw new Error(`${ref} -> ${r.status}`);
   await fsp.mkdir(path.dirname(P(outPath)), { recursive: true });
   await fsp.writeFile(P(outPath), Buffer.from(await r.arrayBuffer()));
@@ -195,7 +211,7 @@ async function commonsPhotos(track, dir) {
     if (!thumb) continue;
     const out = `${dir}/ref-${i}.jpg`;
     try { await download(thumb, out); files.push({ path: out, title: p.title, url: p.imageinfo[0].descriptionurl }); }
-    catch (e) { log(`  photo download skipped: ${e.message}`); }
+    catch (e) { log(`  photo download skipped: ${causeStr(e)}`); }
     if (++i >= 6) break;
   }
   await writeJson(`${dir}/refs.json`, files);
@@ -216,7 +232,7 @@ async function esriCrop(centre, dir, z = 19) {
     try {
       await download(`https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x}`, out);
       tiles.push(out);
-    } catch (e) { log(`  Esri tile skipped: ${e.message}`); }
+    } catch (e) { log(`  Esri tile skipped: ${causeStr(e)}`); }
   }
   if (!tiles.length) return null;
   const size = 256, cols = 3, rows = 3;
@@ -244,10 +260,14 @@ async function contactSheet(files, outPath, cols = 3, cell = 320) {
 async function vlmAsk(prompt, imagePath) {
   const b64 = (await fsp.readFile(P(imagePath))).toString("base64");
   const mime = /\.png$/i.test(imagePath) ? "image/png" : "image/jpeg";
-  const url = `https://api-inference.huggingface.co/models/${CFG.hfModel}/v1/chat/completions`;
-  for (let attempt = 0; attempt < 5; attempt++) {
+  const urls = [
+    "https://router.huggingface.co/v1/chat/completions",
+    `https://api-inference.huggingface.co/models/${CFG.hfModel}/v1/chat/completions`,
+  ];
+  for (let attempt = 0; attempt < 6; attempt++) {
+    const url = urls[attempt % urls.length];
     try {
-      const r = await fetch(url, {
+      const r = await fetchRetry(url, {
         method: "POST",
         headers: { Authorization: `Bearer ${CFG.hfToken}`, "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -257,7 +277,7 @@ async function vlmAsk(prompt, imagePath) {
             { type: "image_url", image_url: { url: `data:${mime};base64,${b64}` } },
           ]}],
         }),
-      });
+      }, 2);
       if (r.status === 503 || r.status === 429) { await sleep(5000 * (attempt + 1)); continue; }
       if (!r.ok) throw new Error(`HF ${r.status}: ${(await r.text()).slice(0, 300)}`);
       const j = await r.json();
@@ -266,8 +286,8 @@ async function vlmAsk(prompt, imagePath) {
       if (m) return JSON.parse(m[0]);
       return { raw: txt };
     } catch (e) {
-      log(`  VLM attempt ${attempt + 1} failed: ${e.message}`);
-      if (attempt === 4) return null;
+      log(`  VLM attempt ${attempt + 1} (${url}) failed: ${causeStr(e)}`);
+      if (attempt === 5) return null;
       await sleep(3000 * (attempt + 1));
     }
   }
@@ -439,9 +459,9 @@ async function processTrack(track) {
     result.status = audit.status;
     return result;
   } catch (e) {
-    log(`  ${id} ERROR: ${e.message}`);
-    await writeJson(`${dir}/qa.json`, { status: "blocked", trackId: id, reason: e.message, finishedAt: new Date().toISOString(), runId: CFG.runId });
-    result.status = "blocked"; result.error = e.message;
+    log(`  ${id} ERROR: ${causeStr(e)}`);
+    await writeJson(`${dir}/qa.json`, { status: "blocked", trackId: id, reason: causeStr(e), finishedAt: new Date().toISOString(), runId: CFG.runId });
+    result.status = "blocked"; result.error = causeStr(e);
     return result;
   }
 }
@@ -496,7 +516,7 @@ async function main() {
     "## RT3 scale-up batch", "",
     `**${summary.processed} tracks processed in ${summary.elapsedMin} min** | added to manifest: ${added}`,
     "", "| Track | Status | Notes |", "| --- | --- | --- |",
-    ...results.map(r => `| ${r.trackId} | ${r.status} | ${(r.error || r?.stages?.map(s => s.stage).join(" → ") || "").slice(0, 160)} |`),
+    ...results.map(r => `| ${r.trackId} | ${r.status} | ${(r.error || r?.stages?.map(s => s.stage).join(" â†’ ") || "").slice(0, 160)} |`),
     "",
     "Outputs map: see `src/github-scaleup/README.md` (also committed as `scaleup-reports/OUTPUTS.md`).",
   ];
